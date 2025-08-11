@@ -1,0 +1,1540 @@
+{
+  "search_metadata": {
+    "id": "689465081de064ad3fd43357",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/25e69cb44eb610a0/689465081de064ad3fd43357.json",
+    "created_at": "2025-08-07 08:34:16 UTC",
+    "processed_at": "2025-08-07 08:34:16 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/JP2015006505A/en",
+    "raw_html_file": "https://serpapi.com/searches/25e69cb44eb610a0/689465081de064ad3fd43357.html",
+    "total_time_taken": 0.86
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/JP2015006505A/en"
+  },
+  "title": "Game machine",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/e9/3d/32/5119caa7ce950a/JP2015006505A.pdf",
+  "publication_number": "JP2015006505A",
+  "country": "Japan",
+  "prior_art_keywords": [
+    "effect",
+    "variable display",
+    "game",
+    "special",
+    "big hit"
+  ],
+  "prior_art_date": "2014-10-01",
+  "application_number": "JP2014203443A",
+  "inventors": [
+    {
+      "name": "\u5c0f\u5009\u3000\u654f\u7537",
+      "link": "https://patents.google.com/?inventor=%E5%B0%8F%E5%80%89%E3%80%80%E6%95%8F%E7%94%B7",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E5%B0%8F%E5%80%89%E3%80%80%E6%95%8F%E7%94%B7"
+    },
+    {
+      "name": "Toshio Ogura",
+      "link": "https://patents.google.com/?inventor=Toshio+Ogura",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Toshio+Ogura"
+    },
+    {
+      "name": "\u654f\u7537 \u5c0f\u5009",
+      "link": "https://patents.google.com/?inventor=%E6%95%8F%E7%94%B7+%E5%B0%8F%E5%80%89",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E6%95%8F%E7%94%B7+%E5%B0%8F%E5%80%89"
+    }
+  ],
+  "assignees": [
+    "Sankyo Co Ltd"
+  ],
+  "priority_date": "2014-10-01",
+  "filing_date": "2014-10-01",
+  "publication_date": "2015-01-15",
+  "worldwide_applications": {
+    "2014": [
+      {
+        "filing_date": "2014-10-01",
+        "country_code": "JP",
+        "application_number": "JP2014203443A",
+        "document_id": "patent/JP5878217B2/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active",
+        "this_app": true
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2014-10-01",
+      "title": "Application filed by Sankyo Co Ltd",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "Sankyo Co Ltd"
+    },
+    {
+      "date": "2014-10-01",
+      "title": "Priority to JP2014203443A",
+      "type": "priority",
+      "critical": true,
+      "document_id": "patent/JP5878217B2/en"
+    },
+    {
+      "date": "2015-01-15",
+      "title": "Publication of JP2015006505A",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/JP2015006505A/en"
+    },
+    {
+      "date": "2016-03-08",
+      "title": "Application granted",
+      "type": "granted",
+      "critical": true
+    },
+    {
+      "date": "2016-03-08",
+      "title": "Publication of JP5878217B2",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/JP5878217B2/en"
+    },
+    {
+      "date": "Status",
+      "title": "Active",
+      "type": "legal-status",
+      "critical": true,
+      "current": true
+    },
+    {
+      "date": "2030-02-02",
+      "title": "Anticipated expiration",
+      "type": "legal-status",
+      "critical": true
+    }
+  ],
+  "external_links": [
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=JP&NR=2015006505A&KC=A&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/JP/2014203443/1"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/JP2015006505A"
+    }
+  ],
+  "abstract": "PROBLEM TO BE SOLVED: To attain enhancement of game interest with a performance using various operation means.SOLUTION: Among an operation performance A-1 or an operation performance A-2 using a stick controller formed of an operation rod capable of executing an instruction operation (tilting operation) in multiple directions and a trigger button provided at a predetermined position of the operation rod and capable of executing a predetermined instruction operation (push-pull operation) and an operation performance B or an operation performance C-1 using a push-button provided at a predetermined position separate from the operation rod and capable of executing a predetermined instruction operation (depressing operation), which operation performance is to be executed is determined in a different ratio in accordance with an operation item buffer value which is updated by a setting or operation history of a player or a variable display mode of ornamental patterns.",
+  "description_link": "https://serpapi.com/searches/689465081de064ad3fd43357/google_patents_details/description.html",
+  "claims": [
+    "\u53ef\u5909\u8868\u793a\u3092\u5b9f\u884c\u53ef\u80fd\u3067\u3042\u308a\u3001\u904a\u6280\u8005\u306b\u3068\u3063\u3066\u6709\u5229\u306a\u6709\u5229\u72b6\u614b\u306b\u5236\u5fa1\u53ef\u80fd\u306a\u904a\u6280\u6a5f\u3067\u3042\u3063\u3066\u3001\n  \u524d\u8a18\u6709\u5229\u72b6\u614b\u306b\u5236\u5fa1\u3059\u308b\u304b\u5426\u304b\u3092\u6c7a\u5b9a\u3059\u308b\u6c7a\u5b9a\u624b\u6bb5\u3068\u3001\n  \u524d\u8a18\u6c7a\u5b9a\u624b\u6bb5\u306e\u6c7a\u5b9a\u7d50\u679c\u306b\u57fa\u3065\u3044\u3066\u3001\u53ef\u5909\u8868\u793a\u30d1\u30bf\u30fc\u30f3\u3092\u6c7a\u5b9a\u3059\u308b\u53ef\u5909\u8868\u793a\u30d1\u30bf\u30fc\u30f3\u6c7a\u5b9a\u624b\u6bb5\u3068\u3001\n  \u904a\u6280\u8005\u306e\u7b2c\uff11\u52d5\u4f5c\u3092\u691c\u51fa\u53ef\u80fd\u306a\u7b2c\uff11\u691c\u51fa\u624b\u6bb5\u3068\u3001\n  \u904a\u6280\u8005\u306e\u7b2c\uff12\u52d5\u4f5c\u3092\u691c\u51fa\u53ef\u80fd\u306a\u7b2c\uff12\u691c\u51fa\u624b\u6bb5\u3068\u3001\n  \u524d\u8a18\u53ef\u5909\u8868\u793a\u30d1\u30bf\u30fc\u30f3\u6c7a\u5b9a\u624b\u6bb5\u306e\u6c7a\u5b9a\u7d50\u679c\u306b\u57fa\u3065\u3044\u3066\u3001\u524d\u8a18\u7b2c\uff11\u691c\u51fa\u624b\u6bb5\u3092\u7528\u3044\u308b\u7b2c\uff11\u6f14\u51fa\u3001\u53ca\u3073\u3001\u524d\u8a18\u7b2c\uff12\u691c\u51fa\u624b\u6bb5\u3092\u7528\u3044\u308b\u7b2c\uff12\u6f14\u51fa\u306e\u3046\u3061\u3001\u3044\u305a\u308c\u306e\u6f14\u51fa\u3092\u5b9f\u884c\u3059\u308b\u304b\u3092\u6c7a\u5b9a\u3059\u308b\u6f14\u51fa\u6c7a\u5b9a\u624b\u6bb5\u3068\u3001\n  \u524d\u8a18\u53ef\u5909\u8868\u793a\u306e\u5b9f\u884c\u4e2d\u306b\u3001\u524d\u8a18\u7b2c\uff11\u6f14\u51fa\u53ca\u3073\u524d\u8a18\u7b2c\uff12\u6f14\u51fa\u306e\u3046\u3061\u3001\u524d\u8a18\u6f14\u51fa\u6c7a\u5b9a\u624b\u6bb5\u306b\u3088\u3063\u3066\u6c7a\u5b9a\u3055\u308c\u305f\u6f14\u51fa\u3092\u5b9f\u884c\u3059\u308b\u6f14\u51fa\u5b9f\u884c\u624b\u6bb5\u3068\u3092\u5099\u3048\u3001\n  \u524d\u8a18\u6f14\u51fa\u6c7a\u5b9a\u624b\u6bb5\u306f\u3001\u524d\u8a18\u53ef\u5909\u8868\u793a\u30d1\u30bf\u30fc\u30f3\u6c7a\u5b9a\u624b\u6bb5\u306b\u3088\u308a\u540c\u4e00\u306e\u53ef\u5909\u8868\u793a\u30d1\u30bf\u30fc\u30f3\u306b\u6c7a\u5b9a\u3055\u308c\u305f\u3068\u304d\u3067\u3082\u3001\u524d\u8a18\u7b2c\uff11\u6f14\u51fa\u3092\u5b9f\u884c\u3059\u308b\u304b\u524d\u8a18\u7b2c\uff12\u6f14\u51fa\u3092\u5b9f\u884c\u3059\u308b\u304b\u3092\u9078\u629e\u7684\u306b\u6c7a\u5b9a\u3057\u3001\n  \u524d\u8a18\u7b2c\uff11\u6f14\u51fa\u3092\u5b9f\u884c\u3059\u308b\u5834\u5408\u3068\u524d\u8a18\u7b2c\uff12\u6f14\u51fa\u3092\u5b9f\u884c\u3059\u308b\u5834\u5408\u3068\u3067\u524d\u8a18\u6709\u5229\u72b6\u614b\u306b\u5236\u5fa1\u3055\u308c\u308b\u5272\u5408\u304c\u7570\u306a\u308b\u3001\n  \u3053\u3068\u3092\u7279\u5fb4\u3068\u3059\u308b\u904a\u6280\u6a5f\u3002\nA gaming machine that can execute variable display and can be controlled to an advantageous state advantageous to a player,  Determining means for determining whether to control to the advantageous state;  Variable display pattern determining means for determining a variable display pattern based on the determination result of the determining means;  First detecting means capable of detecting a first action of the player;  Second detection means capable of detecting a player's second movement;  Based on the determination result of the variable display pattern determining means, an effect that determines which of the first effects using the first detection means and the second effect using the second detection means is to be executed. A determination means;  During the execution of the variable display, an effect executing means for executing the effect determined by the effect determining means among the first effect and the second effect is provided,  The effect determining means selectively determines whether to execute the first effect or the second effect even when the variable display pattern determining means determines the same variable display pattern,  The ratio controlled to the advantageous state is different between the case where the first effect is executed and the case where the second effect is executed.  A gaming machine characterized by that."
+  ],
+  "child_applications": [
+    {
+      "application_number": "JP2016013592A",
+      "relation_type": "Division",
+      "representative_publication": "JP6427121B2",
+      "primary_language": "en",
+      "priority_date": "2016-01-27",
+      "filing_date": "2016-01-27",
+      "title": "Gaming machine"
+    }
+  ],
+  "parent_applications": [
+    {
+      "application_number": "JP2010021655A",
+      "relation_type": "Division",
+      "representative_publication": "JP5628529B2",
+      "primary_language": "en",
+      "priority_date": "2010-02-02",
+      "filing_date": "2010-02-02",
+      "title": "Game machine"
+    }
+  ],
+  "priority_applications": [
+    {
+      "application_number": "JP2014203443A",
+      "representative_publication": "JP5878217B2",
+      "primary_language": "en",
+      "priority_date": "2014-10-01",
+      "filing_date": "2014-10-01",
+      "title": "Game machine"
+    }
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "JP2014203443A",
+      "representative_publication": "JP5878217B2",
+      "primary_language": "en",
+      "priority_date": "2014-10-01",
+      "filing_date": "2014-10-01",
+      "title": "Game machine"
+    }
+  ],
+  "family_id": "52337259",
+  "patent_citations": {
+    "original": [
+      {
+        "publication_number": "JP2004195021A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2002-12-19",
+        "publication_date": "2004-07-15",
+        "assignee_original": "Newgin Corp",
+        "title": "Game machine",
+        "patent_id": "patent/JP2004195021A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2004195021A%2Fen"
+      },
+      {
+        "publication_number": "JP2007300999A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2006-05-09",
+        "publication_date": "2007-11-22",
+        "assignee_original": "Abilit Corp",
+        "title": "Game machine",
+        "patent_id": "patent/JP2007300999A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2007300999A%2Fen"
+      },
+      {
+        "publication_number": "JP2009279297A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2008-05-26",
+        "publication_date": "2009-12-03",
+        "assignee_original": "Sammy Corp",
+        "title": "Game machine",
+        "patent_id": "patent/JP2009279297A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2009279297A%2Fen"
+      },
+      {
+        "publication_number": "JP2011156238A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2010-02-02",
+        "publication_date": "2011-08-18",
+        "assignee_original": "Sankyo Co Ltd",
+        "title": "Game machine",
+        "patent_id": "patent/JP2011156238A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2011156238A%2Fen"
+      }
+    ]
+  },
+  "cited_by": {
+    "original": [
+      {
+        "publication_number": "US11081730B2",
+        "primary_language": "en",
+        "priority_date": "2017-03-17",
+        "publication_date": "2021-08-03",
+        "assignee_original": "Asahi Kasei Kabushiki Kaisha",
+        "title": "Non-aqueous electrolyte solution",
+        "patent_id": "patent/US11081730B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11081730B2%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "JP5628529B2",
+      "primary_language": "en",
+      "publication_date": "2014-11-19",
+      "title": "Game machine",
+      "patent_id": "patent/JP5628529B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5628529B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5607380B2",
+      "primary_language": "en",
+      "publication_date": "2014-10-15",
+      "title": "Game machine",
+      "patent_id": "patent/JP5607380B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5607380B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5940613B2",
+      "primary_language": "en",
+      "publication_date": "2016-06-29",
+      "title": "Game machine",
+      "patent_id": "patent/JP5940613B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5940613B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5475489B2",
+      "primary_language": "en",
+      "publication_date": "2014-04-16",
+      "title": "Game machine",
+      "patent_id": "patent/JP5475489B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5475489B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5547501B2",
+      "primary_language": "en",
+      "publication_date": "2014-07-16",
+      "title": "Game machine",
+      "patent_id": "patent/JP5547501B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5547501B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5475488B2",
+      "primary_language": "en",
+      "publication_date": "2014-04-16",
+      "title": "Game machine",
+      "patent_id": "patent/JP5475488B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5475488B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6104323B2",
+      "primary_language": "en",
+      "publication_date": "2017-03-29",
+      "title": "Game machine",
+      "patent_id": "patent/JP6104323B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6104323B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5771295B2",
+      "primary_language": "en",
+      "publication_date": "2015-08-26",
+      "title": "Game machine",
+      "patent_id": "patent/JP5771295B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5771295B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5654741B2",
+      "primary_language": "en",
+      "publication_date": "2015-01-14",
+      "title": "Game machine",
+      "patent_id": "patent/JP5654741B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5654741B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6085654B2",
+      "primary_language": "en",
+      "publication_date": "2017-02-22",
+      "title": "Game machine",
+      "patent_id": "patent/JP6085654B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6085654B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2016112451A",
+      "primary_language": "en",
+      "publication_date": "2016-06-23",
+      "title": "Game machine",
+      "patent_id": "patent/JP2016112451A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2016112451A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6188038B2",
+      "primary_language": "en",
+      "publication_date": "2017-08-30",
+      "title": "Game machine",
+      "patent_id": "patent/JP6188038B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6188038B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6437951B2",
+      "primary_language": "en",
+      "publication_date": "2018-12-12",
+      "title": "Game machine",
+      "patent_id": "patent/JP6437951B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6437951B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5878217B2",
+      "primary_language": "en",
+      "publication_date": "2016-03-08",
+      "title": "Game machine",
+      "patent_id": "patent/JP5878217B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5878217B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5771294B2",
+      "primary_language": "en",
+      "publication_date": "2015-08-26",
+      "title": "Game machine",
+      "patent_id": "patent/JP5771294B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5771294B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5627150B2",
+      "primary_language": "en",
+      "publication_date": "2014-11-19",
+      "title": "Game machine",
+      "patent_id": "patent/JP5627150B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5627150B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5680698B2",
+      "primary_language": "en",
+      "publication_date": "2015-03-04",
+      "title": "Game machine",
+      "patent_id": "patent/JP5680698B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5680698B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5823569B2",
+      "primary_language": "en",
+      "publication_date": "2015-11-25",
+      "title": "Game machine",
+      "patent_id": "patent/JP5823569B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5823569B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5202260B2",
+      "primary_language": "en",
+      "publication_date": "2013-06-05",
+      "title": "Game machine",
+      "patent_id": "patent/JP5202260B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5202260B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6437952B2",
+      "primary_language": "en",
+      "publication_date": "2018-12-12",
+      "title": "Game machine",
+      "patent_id": "patent/JP6437952B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6437952B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6104322B2",
+      "primary_language": "en",
+      "publication_date": "2017-03-29",
+      "title": "Game machine",
+      "patent_id": "patent/JP6104322B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6104322B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5891279B2",
+      "primary_language": "en",
+      "publication_date": "2016-03-22",
+      "title": "Game machine",
+      "patent_id": "patent/JP5891279B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5891279B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5680701B2",
+      "primary_language": "en",
+      "publication_date": "2015-03-04",
+      "title": "Game machine",
+      "patent_id": "patent/JP5680701B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5680701B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5298224B2",
+      "primary_language": "en",
+      "publication_date": "2013-09-25",
+      "title": "Game machine",
+      "patent_id": "patent/JP5298224B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5298224B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5680700B2",
+      "primary_language": "en",
+      "publication_date": "2015-03-04",
+      "title": "Game machine",
+      "patent_id": "patent/JP5680700B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5680700B2%2Fen"
+    }
+  ],
+  "legal_events": [
+    {
+      "date": "2014-10-02",
+      "code": "A621",
+      "title": "Written request for application examination",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: A621"
+        },
+        {
+          "label": "Effective date",
+          "value": "20141001"
+        }
+      ]
+    },
+    {
+      "date": "2015-11-02",
+      "code": "A977",
+      "title": "Report on retrieval",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: A971007"
+        },
+        {
+          "label": "Effective date",
+          "value": "20151030"
+        }
+      ]
+    },
+    {
+      "date": "2015-11-11",
+      "code": "A131",
+      "title": "Notification of reasons for refusal",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: A131"
+        },
+        {
+          "label": "Effective date",
+          "value": "20151110"
+        }
+      ]
+    },
+    {
+      "date": "2016-01-06",
+      "code": "A521",
+      "title": "Request for written amendment filed",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: A523"
+        },
+        {
+          "label": "Effective date",
+          "value": "20160106"
+        }
+      ]
+    },
+    {
+      "date": "2016-01-20",
+      "code": "TRDD",
+      "title": "Decision of grant or rejection written"
+    },
+    {
+      "date": "2016-01-27",
+      "code": "A01",
+      "title": "Written decision to grant a patent or to grant a registration (utility model)",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: A01"
+        },
+        {
+          "label": "Effective date",
+          "value": "20160126"
+        }
+      ]
+    },
+    {
+      "date": "2016-02-04",
+      "code": "A61",
+      "title": "First payment of annual fees (during grant procedure)",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: A61"
+        },
+        {
+          "label": "Effective date",
+          "value": "20160127"
+        }
+      ]
+    },
+    {
+      "date": "2016-02-05",
+      "code": "R150",
+      "title": "Certificate of patent or registration of utility model",
+      "attributes": [
+        {
+          "label": "Ref document number",
+          "value": "5878217"
+        },
+        {
+          "label": "Country of ref document",
+          "value": "JP"
+        },
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: R150"
+        }
+      ]
+    },
+    {
+      "date": "2019-01-15",
+      "code": "R250",
+      "title": "Receipt of annual fees",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: R250"
+        }
+      ]
+    },
+    {
+      "date": "2020-01-09",
+      "code": "R250",
+      "title": "Receipt of annual fees",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: R250"
+        }
+      ]
+    },
+    {
+      "date": "2021-01-07",
+      "code": "R250",
+      "title": "Receipt of annual fees",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: R250"
+        }
+      ]
+    },
+    {
+      "date": "2022-01-07",
+      "code": "R250",
+      "title": "Receipt of annual fees",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: R250"
+        }
+      ]
+    },
+    {
+      "date": "2023-01-10",
+      "code": "R250",
+      "title": "Receipt of annual fees",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: R250"
+        }
+      ]
+    },
+    {
+      "date": "2024-01-10",
+      "code": "R250",
+      "title": "Receipt of annual fees",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: R250"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-22",
+      "code": "R250",
+      "title": "Receipt of annual fees",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: R250"
+        }
+      ]
+    }
+  ],
+  "concepts": {
+    "match": [
+      {
+        "id": "230000000694",
+        "name": "effects",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 2175
+      },
+      {
+        "id": "238000001514",
+        "name": "detection method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 295
+      },
+      {
+        "id": "230000009471",
+        "name": "action",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 18
+      },
+      {
+        "id": "230000033001",
+        "name": "locomotion",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 11
+      },
+      {
+        "id": "239000000872",
+        "name": "buffer",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "abstract",
+          "description"
+        ],
+        "count": 254
+      },
+      {
+        "id": "230000000881",
+        "name": "depressing effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "abstract"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000000034",
+        "name": "method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 619
+      },
+      {
+        "id": "230000008569",
+        "name": "process",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 616
+      },
+      {
+        "id": "238000003860",
+        "name": "storage",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 234
+      },
+      {
+        "id": "230000008859",
+        "name": "change",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 225
+      },
+      {
+        "id": "230000000875",
+        "name": "corresponding effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 206
+      },
+      {
+        "id": "238000004519",
+        "name": "manufacturing process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 139
+      },
+      {
+        "id": "238000012545",
+        "name": "processing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 118
+      },
+      {
+        "id": "230000015654",
+        "name": "memory",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 106
+      },
+      {
+        "id": "238000003825",
+        "name": "pressing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 101
+      },
+      {
+        "id": "230000009467",
+        "name": "reduction",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 52
+      },
+      {
+        "id": "230000004044",
+        "name": "response",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 49
+      },
+      {
+        "id": "238000013461",
+        "name": "design",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 34
+      },
+      {
+        "id": "230000005540",
+        "name": "biological transmission",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 33
+      },
+      {
+        "id": "230000001276",
+        "name": "controlling effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 33
+      },
+      {
+        "id": "238000009877",
+        "name": "rendering",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 31
+      },
+      {
+        "id": "238000005034",
+        "name": "decoration",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 24
+      },
+      {
+        "id": "238000012790",
+        "name": "confirmation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 22
+      },
+      {
+        "id": "238000004904",
+        "name": "shortening",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 17
+      },
+      {
+        "id": "230000001965",
+        "name": "increasing effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 11
+      },
+      {
+        "id": "238000010586",
+        "name": "diagram",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 10
+      },
+      {
+        "id": "238000004458",
+        "name": "analytical method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "238000007664",
+        "name": "blowing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "230000006870",
+        "name": "function",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "101150002000",
+        "name": "hsp-3 gene",
+        "domain": "Proteins",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "238000011161",
+        "name": "development",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "230000015572",
+        "name": "biosynthetic process",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "238000003786",
+        "name": "synthesis reaction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "102100029666",
+        "name": "Serine/arginine-rich splicing factor 2",
+        "domain": "Human genes",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "239000003086",
+        "name": "colorant",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "230000001737",
+        "name": "promoting effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "101000839068",
+        "name": "Boana punctata Hylaseptin-P1",
+        "domain": "Proteins",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "230000005856",
+        "name": "abnormality",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "238000004891",
+        "name": "communication",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000002131",
+        "name": "composite material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "102100033933",
+        "name": "Endoplasmic reticulum protein SC65",
+        "domain": "Human genes",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "101000587430",
+        "name": "Homo sapiens Serine/arginine-rich splicing factor 2",
+        "domain": "Proteins",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "101000672914",
+        "name": "Saccharomyces cerevisiae (strain ATCC 204508 / S288c) 60S acidic ribosomal protein P2-beta",
+        "domain": "Proteins",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "OMFRMAHOUUJSGP-IRHGGOMRSA-N",
+        "name": "bifenthrin",
+        "domain": "Chemical compound",
+        "smiles": "C1=CC=C(C=2C=CC=CC=2)C(C)=C1COC(=O)[C@@H]1[C@H](\\C=C(/Cl)C(F)(F)F)C1(C)C",
+        "inchi_key": "OMFRMAHOUUJSGP-IRHGGOMRSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "210000003128",
+        "name": "head",
+        "domain": "Anatomy",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000007781",
+        "name": "pre-processing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "230000001105",
+        "name": "regulatory effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000009423",
+        "name": "ventilation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "101100309712",
+        "name": "Arabidopsis thaliana SD11 gene",
+        "domain": "Proteins",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "101000639962",
+        "name": "Homo sapiens Endoplasmic reticulum protein SC65",
+        "domain": "Proteins",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "101150104372",
+        "name": "SD17 gene",
+        "domain": "Proteins",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "241000722921",
+        "name": "Tulipa gesneriana",
+        "domain": "Species",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000008602",
+        "name": "contraction",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000003745",
+        "name": "diagnosis",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000002708",
+        "name": "enhancing effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000007726",
+        "name": "management method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000011159",
+        "name": "matrix material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000012986",
+        "name": "modification",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000004048",
+        "name": "modification",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000001151",
+        "name": "other effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000012805",
+        "name": "post-processing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000004065",
+        "name": "semiconductor",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000005236",
+        "name": "sound signal",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000000758",
+        "name": "substrate",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000000725",
+        "name": "suspension",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "241001125840",
+        "name": "Coryphaenidae",
+        "domain": "Species",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "241001465754",
+        "name": "Metazoa",
+        "domain": "Species",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "101100315260",
+        "name": "Picea mariana SB09 gene",
+        "domain": "Proteins",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000008033",
+        "name": "biological extinction",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000033228",
+        "name": "biological regulation",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000004397",
+        "name": "blinking",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000004364",
+        "name": "calculation method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000003990",
+        "name": "capacitor",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000004040",
+        "name": "coloring",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000002301",
+        "name": "combined effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000010924",
+        "name": "continuous production",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000001816",
+        "name": "cooling",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000013500",
+        "name": "data storage",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000003111",
+        "name": "delayed effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000009795",
+        "name": "derivation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000010304",
+        "name": "firing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000010438",
+        "name": "heat treatment",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000004973",
+        "name": "liquid crystal related substance",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000003287",
+        "name": "optical effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000002250",
+        "name": "progressing effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000010187",
+        "name": "selection method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000004088",
+        "name": "simulation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      }
+    ]
+  }
+}

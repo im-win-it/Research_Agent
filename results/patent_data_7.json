@@ -1,0 +1,2491 @@
+{
+  "search_metadata": {
+    "id": "6894654d95e9509392e4709f",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/3dd23051f7e81c26/6894654d95e9509392e4709f.json",
+    "created_at": "2025-08-07 08:35:25 UTC",
+    "processed_at": "2025-08-07 08:35:25 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/US11258060B2/en",
+    "raw_html_file": "https://serpapi.com/searches/3dd23051f7e81c26/6894654d95e9509392e4709f.html",
+    "total_time_taken": 0.72
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/US11258060B2/en"
+  },
+  "title": "Negative electrode plate, secondary battery, battery module, battery pack, and apparatus",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/d3/58/ef/d220a93e080ee4/US11258060.pdf",
+  "publication_number": "US11258060B2",
+  "country": "United States",
+  "prior_art_keywords": [
+    "active substance",
+    "negative",
+    "secondary battery",
+    "battery",
+    "electrode plate"
+  ],
+  "prior_art_date": "2018-10-31",
+  "application_number": "US17/130,787",
+  "inventors": [
+    {
+      "name": "Jianjun Ma",
+      "link": "https://patents.google.com/?inventor=Jianjun+Ma",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Jianjun+Ma"
+    },
+    {
+      "name": "Libing HE",
+      "link": "https://patents.google.com/?inventor=Libing+HE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Libing+HE"
+    }
+  ],
+  "assignees": [
+    "Contemporary Amperex Technology Hong Kong Ltd"
+  ],
+  "priority_date": "2018-10-31",
+  "filing_date": "2020-12-22",
+  "publication_date": "2022-02-22",
+  "worldwide_applications": {
+    "2018": [
+      {
+        "filing_date": "2018-10-31",
+        "country_code": "CN",
+        "application_number": "CN202110580675.8A",
+        "document_id": "patent/CN113410469B/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      },
+      {
+        "filing_date": "2018-10-31",
+        "country_code": "CN",
+        "application_number": "CN201811284002.2A",
+        "document_id": "patent/CN111129502B/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      }
+    ],
+    "2019": [
+      {
+        "filing_date": "2019-10-14",
+        "country_code": "WO",
+        "application_number": "PCT/CN2019/111050",
+        "document_id": "patent/WO2020088232A1/en",
+        "legal_status_cat": "unknown"
+      },
+      {
+        "filing_date": "2019-10-14",
+        "country_code": "EP",
+        "application_number": "EP19877955.5A",
+        "document_id": "patent/EP3796427A4/en",
+        "legal_status_cat": "active",
+        "legal_status": "Pending"
+      }
+    ],
+    "2020": [
+      {
+        "filing_date": "2020-12-22",
+        "country_code": "US",
+        "application_number": "US17/130,787",
+        "document_id": "patent/US11258060B2/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active",
+        "this_app": true
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2020-12-22",
+      "title": "Application filed by Contemporary Amperex Technology Co Ltd",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "Contemporary Amperex Technology Co Ltd"
+    },
+    {
+      "date": "2021-01-03",
+      "title": "Assigned to CONTEMPORARY AMPEREX TECHNOLOGY CO., LIMITED",
+      "type": "reassignment",
+      "assignee_search": "CONTEMPORARY AMPEREX TECHNOLOGY CO., LIMITED",
+      "description": [
+        "ASSIGNMENT OF ASSIGNORS INTEREST (SEE DOCUMENT FOR DETAILS).",
+        "Assignors: HE, LIBING, MA, JIANJUN"
+      ]
+    },
+    {
+      "date": "2021-04-15",
+      "title": "Publication of US20210111399A1",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US20210111399A1/en"
+    },
+    {
+      "date": "2022-02-22",
+      "title": "Application granted",
+      "type": "granted",
+      "critical": true
+    },
+    {
+      "date": "2022-02-22",
+      "title": "Publication of US11258060B2",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US11258060B2/en"
+    },
+    {
+      "date": "2024-08-06",
+      "title": "Assigned to CONTEMPORARY AMPEREX TECHNOLOGY (HONG KONG) LIMITED",
+      "type": "reassignment",
+      "assignee_search": "CONTEMPORARY AMPEREX TECHNOLOGY (HONG KONG) LIMITED",
+      "description": [
+        "ASSIGNMENT OF ASSIGNORS INTEREST (SEE DOCUMENT FOR DETAILS).",
+        "Assignors: CONTEMPORARY AMPEREX TECHNOLOGY CO., LIMITED"
+      ]
+    },
+    {
+      "date": "Status",
+      "title": "Active",
+      "type": "legal-status",
+      "critical": true,
+      "current": true
+    },
+    {
+      "date": "2039-10-14",
+      "title": "Anticipated expiration",
+      "type": "legal-status",
+      "critical": true
+    }
+  ],
+  "external_links": [
+    {
+      "text": "USPTO",
+      "link": "https://patft.uspto.gov/netacgi/nph-Parser?Sect1=PTO1&Sect2=HITOFF&p=1&u=/netahtml/PTO/srchnum.html&r=1&f=G&l=50&d=PALL&s1=11258060.PN."
+    },
+    {
+      "text": "USPTO PatentCenter",
+      "link": "https://patentcenter.uspto.gov/applications/17130787"
+    },
+    {
+      "text": "USPTO Assignment",
+      "link": "https://assignment.uspto.gov/patent/index.html#/patent/search/resultFilter?searchInput=11258060"
+    },
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=US&NR=11258060B2&KC=B2&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/US/17130787/1"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/US11258060"
+    }
+  ],
+  "images": [
+    "https://patentimages.storage.googleapis.com/7b/2d/4f/e74ce95899eeae/US11258060-20220222-D00000.png",
+    "https://patentimages.storage.googleapis.com/f8/7d/43/7bafa31f9e4d96/US11258060-20220222-D00001.png",
+    "https://patentimages.storage.googleapis.com/03/3c/2d/b0450c85c98878/US11258060-20220222-D00002.png",
+    "https://patentimages.storage.googleapis.com/97/8e/31/035ee72b3475b6/US11258060-20220222-D00003.png"
+  ],
+  "classifications": [
+    {
+      "code": "H01M4/667",
+      "description": "Composites in the form of layers, e.g. coatings",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/133",
+      "description": "Electrodes based on carbonaceous material, e.g. graphite-intercalation compounds or CFx",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/366",
+      "description": "Composites as layered products",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/485",
+      "description": "Selection of substances as active materials, active masses, active liquids of inorganic oxides or hydroxides of mixed oxides or hydroxides for inserting or intercalating light metals, e.g. LiTi2O4 or LiTi2OxFy",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/505",
+      "description": "Selection of substances as active materials, active masses, active liquids of inorganic oxides or hydroxides of manganese of mixed oxides or hydroxides containing manganese for inserting or intercalating light metals, e.g. LiMn2O4 or LiMn2OxFy",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/525",
+      "description": "Selection of substances as active materials, active masses, active liquids of inorganic oxides or hydroxides of nickel, cobalt or iron of mixed oxides or hydroxides containing iron, cobalt or nickel for inserting or intercalating light metals, e.g. LiNiO2, LiCoO2 or LiCoOxFy",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/587",
+      "description": "Carbonaceous material, e.g. graphite-intercalation compounds or CFx for inserting or intercalating light metals",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0525",
+      "description": "Rocking-chair batteries, i.e. batteries with lithium insertion or intercalation in both electrodes; Lithium-ion batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2004/021",
+      "description": "Physical characteristics, e.g. porosity, surface area",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2004/027",
+      "description": "Negative electrodes",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02E60/10",
+      "description": "Energy storage using batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    }
+  ],
+  "abstract": "This application provides a negative electrode plate, a secondary battery, a battery module, a battery pack, and an apparatus. The negative electrode plate includes a negative current collector and a plurality of active substance layers formed on the negative current collector, where the plurality of active substance layers include at least a first active substance layer and a second active substance layer; the first active substance layer includes a first negative active substance, and the second active substance layer includes a second negative active substance; a ratio of thickness of the negative active substance of the first active substance layer to average particle size of the first negative active substance is 2.0 to 4.0; and a ratio of thickness of the second active substance layer to average particle size of the second negative active substance is 2.2 to 5.0.",
+  "description_link": "https://serpapi.com/searches/6894654d95e9509392e4709f/google_patents_details/description.html",
+  "claims": [
+    "1. A secondary battery, comprising a negative electrode plate, wherein the negative electrode plate comprises:\na negative current collector, a first active substance layer disposed on at least one surface of the negative current collector, and a second active substance layer disposed on the first active substance layer;\nwherein the first active substance layer comprises a first negative active substance, and the second active substance layer comprises a second negative active substance; and\nthe following relationships are satisfied: 2.0\u2264B/A\u22644.0, 2.2\u2264D/C\u22645.0 and D/C \u2265B/A, wherein\nA is an average particle size of the first negative active substance;\nB is a thickness of the first active substance layer;\nC is an average particle size of the second negative active substance; and\nD is a thickness of the second active substance layer.",
+    "2. The secondary battery according to claim 1, wherein 2.5\u2264B/A\u22643.5.",
+    "3. The secondary battery according to claim 1, wherein 2.8\u2264D/C\u22644.5.",
+    "4. The secondary battery according to claim 1, wherein A \u2265C.",
+    "5. The secondary battery according to claim 4, wherein 0.4\u2264C/A\u22641.0.",
+    "6. The secondary battery according to claim 1, wherein B \u2265D.",
+    "7. The secondary battery according to claim 6, wherein 0.2\u2264D/B\u22641.0.",
+    "8. The secondary battery according to claim 1, wherein 12 \u03bcm\u2264A\u226425 \u03bcm; or 35 \u03bcm\u2264B\u2264105 \u03bcm; or 4 \u03bcm\u2264C\u226418 \u03bcm; or 10 \u03bcm\u2264D\u226445 \u03bcm.",
+    "9. The secondary battery according to claim 8, wherein 15 \u03bcm\u2264A\u226419 \u03bcm.",
+    "10. The secondary battery according to claim 8, wherein 40 \u03bcm\u2264B\u226460 \u03bcm.",
+    "11. The secondary battery according to claim 8, wherein 7 \u03bcm\u2264C\u226415 \u03bcm.",
+    "12. The secondary battery according to claim 8, wherein 20 \u03bcm\u2264D\u226440 \u03bcm.",
+    "13. The secondary battery according to claim 1, wherein the first negative active substance and the second negative active substance are respectively selected from one or more of artificial graphite, natural graphite, mesocarbon microbeads, soft carbon, and hard carbon.",
+    "14. The secondary battery according to claim 13, wherein a degree of graphitization of the first negative active substance is greater than a degree of graphitization of the second negative active substance.",
+    "15. A battery module, comprising a secondary battery, the secondary battery comprising a positive electrode plate, a negative electrode plate, a separator and electrolyte, wherein the negative electrode plate comprises:\na negative current collector, a first active substance layer disposed on at least one surface of the negative current collector, and a second active substance layer disposed on the first active substance layer;\nwherein the first active substance layer comprises a first negative active substance, and the second active substance layer comprises a second negative active substance; and\nthe following relationships are satisfied: 2.0\u2264B/A\u22644.0, 2.2\u2264D/C\u22645.0, and D/C \u2265B/A, wherein\nA is an average particle size of the first negative active substance;\nB is a thickness of the first active substance layer;\nC is an average particle size of the second negative active substance; and\nD is a thickness of the second active substance layer.",
+    "16. The battery module according to claim 15, wherein the first negative active substance and the second negative active substance are respectively selected from one or more of artificial graphite, natural graphite, mesocarbon microbeads, soft carbon, and hard carbon.",
+    "17. An apparatus, comprising a secondary battery, the secondary battery comprising a positive electrode plate, a negative electrode plate, a separator and electrolyte, wherein the negative electrode plate comprises:\na negative current collector, a first active substance layer disposed on at least one surface of the negative current collector, and a second active substance layer disposed on the first active substance layer;\nwherein the first active substance layer comprises a first negative active substance, and the second active substance layer comprises a second negative active substance; and\nthe following relationships are satisfied: 2.0\u2264B/A\u22644.0, 2.2\u2264D/C\u22645.0, and D/C \u2265B/A, wherein\nA is an average particle size of the first negative active substance;\nB is a thickness of the first active substance layer;\nC is an average particle size of the second negative active substance; and\nD is a thickness of the second active substance layer.",
+    "18. The apparatus according to claim 17, wherein the first negative active substance and the second negative active substance are respectively selected from one or more of artificial graphite, natural graphite, mesocarbon microbeads, soft carbon, and hard carbon.",
+    "19. The apparatus according to claim 17, wherein the apparatus is one selected from the group consisting of a mobile device, an electric vehicle, an electric train, a satellite, a ship, and an energy storage system."
+  ],
+  "parent_applications": [
+    {
+      "application_number": "PCT/CN2019/111050",
+      "relation_type": "Continuation",
+      "representative_publication": "WO2020088232A1",
+      "primary_language": "en",
+      "priority_date": "2018-10-31",
+      "filing_date": "2019-10-14",
+      "title": "Negative pole piece, secondary battery, battery module, battery pack, and device"
+    }
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "CN201811284002.2A",
+      "representative_publication": "CN111129502B",
+      "primary_language": "en",
+      "priority_date": "2018-10-31",
+      "filing_date": "2018-10-31",
+      "title": "A kind of negative pole piece and secondary battery"
+    },
+    {
+      "application_number": "CN201811284002.2",
+      "filing_date": "2018-10-31"
+    },
+    {
+      "application_number": "PCT/CN2019/111050",
+      "representative_publication": "WO2020088232A1",
+      "primary_language": "en",
+      "priority_date": "2018-10-31",
+      "filing_date": "2019-10-14",
+      "title": "Negative pole piece, secondary battery, battery module, battery pack, and device"
+    }
+  ],
+  "family_id": "70462937",
+  "patent_citations": {
+    "original": [
+      {
+        "publication_number": "JP2002151055A",
+        "primary_language": "en",
+        "priority_date": "2000-08-28",
+        "publication_date": "2002-05-24",
+        "assignee_original": "Nissan Motor Co Ltd",
+        "title": "Lithium ion secondary battery",
+        "patent_id": "patent/JP2002151055A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2002151055A%2Fen"
+      },
+      {
+        "publication_number": "JP2006210003A",
+        "primary_language": "en",
+        "priority_date": "2005-01-25",
+        "publication_date": "2006-08-10",
+        "assignee_original": "Nissan Motor Co Ltd",
+        "title": "Electrode for battery",
+        "patent_id": "patent/JP2006210003A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2006210003A%2Fen"
+      },
+      {
+        "publication_number": "US20110123866A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-09-03",
+        "publication_date": "2011-05-26",
+        "assignee_original": "Pan Lawrence S",
+        "title": "Methods and systems for making electrodes having at least one functional gradient therein and devices resulting therefrom",
+        "patent_id": "patent/US20110123866A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20110123866A1%2Fen"
+      },
+      {
+        "publication_number": "US20140091760A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-09-28",
+        "publication_date": "2014-04-03",
+        "assignee_original": "Gs Yuasa International Ltd.",
+        "title": "Electric storage device, and vehicle mounted electric storage system",
+        "patent_id": "patent/US20140091760A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20140091760A1%2Fen"
+      },
+      {
+        "publication_number": "US20140363736A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2013-05-23",
+        "publication_date": "2014-12-11",
+        "assignee_original": "Lg Chem, Ltd.",
+        "title": "Lithium secondary battery including multi-layered active material layers",
+        "patent_id": "patent/US20140363736A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20140363736A1%2Fen"
+      },
+      {
+        "publication_number": "US20160211554A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-01-16",
+        "publication_date": "2016-07-21",
+        "assignee_original": "Toyota Jidosha Kabushiki Kaisha",
+        "title": "Method of manufacturing nonaqueous electrolyte secondary battery and nonaqueous electrolyte secondary battery",
+        "patent_id": "patent/US20160211554A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20160211554A1%2Fen"
+      },
+      {
+        "publication_number": "CN105960726A",
+        "primary_language": "en",
+        "priority_date": "2014-01-31",
+        "publication_date": "2016-09-21",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u4e30\u7530\u81ea\u52a8\u7ec7\u673a",
+        "title": "Negative electrode for nonaqueous secondary batteries; nonaqueous secondary battery; negative electrode active material; method for producing negative electrode active material; composite body comprising nano-silicon, carbon layer and cationic polymer layer; and method for producing composite body composed of nano-silicon and carbon layer",
+        "patent_id": "patent/CN105960726A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN105960726A%2Fen"
+      },
+      {
+        "publication_number": "CN106328885A",
+        "primary_language": "en",
+        "priority_date": "2015-06-30",
+        "publication_date": "2017-01-11",
+        "assignee_original": "\u4e09\u661fSdi\u682a\u5f0f\u4f1a\u793e",
+        "title": "Negative electrode for rechargeable lithium battery and rechargeable lithium battery including same",
+        "patent_id": "patent/CN106328885A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN106328885A%2Fen"
+      },
+      {
+        "publication_number": "CN108666525A",
+        "primary_language": "en",
+        "priority_date": "2017-04-01",
+        "publication_date": "2018-10-16",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Negative pole piece, preparation method thereof and secondary battery",
+        "patent_id": "patent/CN108666525A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN108666525A%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "JP4752574B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2006-03-30",
+        "publication_date": "2011-08-17",
+        "assignee_original": "\u30bd\u30cb\u30fc\u682a\u5f0f\u4f1a\u793e",
+        "title": "Negative electrode and secondary battery",
+        "patent_id": "patent/JP4752574B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4752574B2%2Fen"
+      },
+      {
+        "publication_number": "JP5167703B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2007-06-20",
+        "publication_date": "2013-03-21",
+        "assignee_original": "\u65e5\u7523\u81ea\u52d5\u8eca\u682a\u5f0f\u4f1a\u793e",
+        "title": "Battery electrode",
+        "patent_id": "patent/JP5167703B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5167703B2%2Fen"
+      },
+      {
+        "publication_number": "JP2014199714A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-08-09",
+        "publication_date": "2014-10-23",
+        "assignee_original": "\u30d1\u30ca\u30bd\u30cb\u30c3\u30af\u682a\u5f0f\u4f1a\u793e",
+        "title": "Negative electrode for nonaqueous electrolyte secondary battery and nonaqueous electrolyte secondary battery",
+        "patent_id": "patent/JP2014199714A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2014199714A%2Fen"
+      },
+      {
+        "publication_number": "CN104401974B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2014-10-24",
+        "publication_date": "2016-06-15",
+        "assignee_original": "\u4e2d\u56fd\u6d77\u6d0b\u77f3\u6cb9\u603b\u516c\u53f8",
+        "title": "A kind of preparation method of lithium ion battery high power capacity carbon negative pole material",
+        "patent_id": "patent/CN104401974B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN104401974B%2Fen"
+      },
+      {
+        "publication_number": "CN104659365A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2014-12-30",
+        "publication_date": "2015-05-27",
+        "assignee_original": "\u4e1c\u839e\u5e02\u51ef\u91d1\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Preparation method of artificial graphite negative electrode material for lithium ion battery",
+        "patent_id": "patent/CN104659365A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN104659365A%2Fen"
+      },
+      {
+        "publication_number": "CN107681114B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-08-01",
+        "publication_date": "2020-08-14",
+        "assignee_original": "\u5317\u4eac\u597d\u98ce\u5149\u50a8\u80fd\u6280\u672f\u6709\u9650\u516c\u53f8",
+        "title": "Positive plate, preparation process and lithium slurry battery containing positive plate",
+        "patent_id": "patent/CN107681114B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN107681114B%2Fen"
+      },
+      {
+        "publication_number": "CN107230774A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-03-23",
+        "publication_date": "2017-10-03",
+        "assignee_original": "\u5b81\u5fb7\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Cathode pole piece and lithium ion battery",
+        "patent_id": "patent/CN107230774A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN107230774A%2Fen"
+      },
+      {
+        "publication_number": "CN105742613B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-04-18",
+        "publication_date": "2018-09-18",
+        "assignee_original": "\u5b81\u5fb7\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "A kind of cathode pole piece and lithium ion battery",
+        "patent_id": "patent/CN105742613B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN105742613B%2Fen"
+      },
+      {
+        "publication_number": "JP6759936B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-09-28",
+        "publication_date": "2020-09-23",
+        "assignee_original": "\u65e5\u7523\u81ea\u52d5\u8eca\u682a\u5f0f\u4f1a\u793e",
+        "title": "Non-aqueous electrolyte secondary battery and negative electrode unit",
+        "patent_id": "patent/JP6759936B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6759936B2%2Fen"
+      }
+    ]
+  },
+  "non_patent_citations": [
+    {
+      "title": "Contemporary Amperex Technology Co., Limited, International Search Report and Written Opinion, PCT/CN2019/111050, dated Jan. 16, 2020, 14 pgs."
+    }
+  ],
+  "cited_by": {
+    "family_to_family": [
+      {
+        "publication_number": "CN111490253B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-01-29",
+        "publication_date": "2021-12-10",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Negative pole piece and lithium ion secondary battery thereof",
+        "patent_id": "patent/CN111490253B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111490253B%2Fen"
+      },
+      {
+        "publication_number": "KR20220007260A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-07-10",
+        "publication_date": "2022-01-18",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc5d8\uc9c0\uc5d0\ub108\uc9c0\uc194\ub8e8\uc158",
+        "title": "Negative electrode and lithium secondary battery with improved fast charging performance",
+        "patent_id": "patent/KR20220007260A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20220007260A%2Fen"
+      },
+      {
+        "publication_number": "KR102746263B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-10-15",
+        "publication_date": "2024-12-23",
+        "assignee_original": "\ucee8\ud15c\ud3ec\ub7ec\ub9ac \uc5e0\ud37c\ub809\uc2a4 \ud14c\ud06c\ub180\ub85c\uc9c0 (\ud64d\ucf69) \ub9ac\ubbf8\ud2f0\ub4dc",
+        "title": "Secondary battery, its manufacturing method, and battery module, battery pack and device including the secondary battery",
+        "patent_id": "patent/KR102746263B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102746263B1%2Fen"
+      },
+      {
+        "publication_number": "WO2022080979A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-10-16",
+        "publication_date": "2022-04-21",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc5d8\uc9c0\uc5d0\ub108\uc9c0\uc194\ub8e8\uc158",
+        "title": "Negative electrode and method for manufacturing same",
+        "patent_id": "patent/WO2022080979A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2022080979A1%2Fen"
+      },
+      {
+        "publication_number": "CN112271270B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-10-22",
+        "publication_date": "2022-06-24",
+        "assignee_original": "\u5929\u76ee\u6e56\u5148\u8fdb\u50a8\u80fd\u6280\u672f\u7814\u7a76\u9662\u6709\u9650\u516c\u53f8",
+        "title": "Lithium ion battery electrode, preparation method thereof and lithium ion battery",
+        "patent_id": "patent/CN112271270B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN112271270B%2Fen"
+      },
+      {
+        "publication_number": "CN115917780B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-12-28",
+        "publication_date": "2025-04-01",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Negative electrode sheet and preparation method thereof, secondary battery, battery module, battery pack and device",
+        "patent_id": "patent/CN115917780B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN115917780B%2Fen"
+      },
+      {
+        "publication_number": "CN112750976B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-12-29",
+        "publication_date": "2022-08-23",
+        "assignee_original": "\u73e0\u6d77\u51a0\u5b87\u7535\u6c60\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Lithium battery core and lithium ion battery",
+        "patent_id": "patent/CN112750976B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN112750976B%2Fen"
+      },
+      {
+        "publication_number": "CN112713259B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-12-30",
+        "publication_date": "2025-06-27",
+        "assignee_original": "\u73e0\u6d77\u51a0\u5b87\u7535\u6c60\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "A pole piece and a lithium ion battery",
+        "patent_id": "patent/CN112713259B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN112713259B%2Fen"
+      },
+      {
+        "publication_number": "CN112802992B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-12-30",
+        "publication_date": "2022-10-14",
+        "assignee_original": "\u73e0\u6d77\u51a0\u5b87\u7535\u6c60\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Pole piece and lithium ion battery",
+        "patent_id": "patent/CN112802992B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN112802992B%2Fen"
+      },
+      {
+        "publication_number": "CN112614969B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-12-30",
+        "publication_date": "2023-02-24",
+        "assignee_original": "\u8702\u5de2\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "A kind of multi-layer negative electrode sheet, its preparation method and application",
+        "patent_id": "patent/CN112614969B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN112614969B%2Fen"
+      },
+      {
+        "publication_number": "CN113437252A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-06-21",
+        "publication_date": "2021-09-24",
+        "assignee_original": "\u5b81\u5fb7\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Negative electrode, electrochemical device including the same, and electronic device",
+        "patent_id": "patent/CN113437252A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN113437252A%2Fen"
+      },
+      {
+        "publication_number": "CN115911247B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-09-30",
+        "publication_date": "2024-03-22",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Positive electrode plates, secondary batteries, battery modules, battery packs and electrical devices",
+        "patent_id": "patent/CN115911247B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN115911247B%2Fen"
+      },
+      {
+        "publication_number": "EP4207372A4",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-11-11",
+        "publication_date": "2025-02-12",
+        "assignee_original": "Contemporary Amperex Technology (Hong Kong) Limited",
+        "title": "SECONDARY BATTERY AND ELECTRICAL DEVICE",
+        "patent_id": "patent/EP4207372A4/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP4207372A4%2Fen"
+      },
+      {
+        "publication_number": "CN114256442A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-12-21",
+        "publication_date": "2022-03-29",
+        "assignee_original": "\u6e56\u5317\u4ebf\u7eac\u52a8\u529b\u6709\u9650\u516c\u53f8",
+        "title": "Graphite negative pole piece and preparation method and application thereof",
+        "patent_id": "patent/CN114256442A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN114256442A%2Fen"
+      },
+      {
+        "publication_number": "CN117293267A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2023-10-25",
+        "publication_date": "2023-12-26",
+        "assignee_original": "\u73e0\u6d77\u51a0\u5b87\u7535\u6c60\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Negative plate and application thereof",
+        "patent_id": "patent/CN117293267A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN117293267A%2Fen"
+      },
+      {
+        "publication_number": "CN117293274A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2023-11-23",
+        "publication_date": "2023-12-26",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Negative electrode plate, preparation method thereof, battery and power utilization device",
+        "patent_id": "patent/CN117293274A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN117293274A%2Fen"
+      },
+      {
+        "publication_number": "CN117558918A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2024-01-12",
+        "publication_date": "2024-02-13",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Secondary batteries, electrical devices",
+        "patent_id": "patent/CN117558918A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN117558918A%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "US11258060B2",
+      "primary_language": "en",
+      "publication_date": "2022-02-22",
+      "title": "Negative electrode plate, secondary battery, battery module, battery pack, and apparatus",
+      "patent_id": "patent/US11258060B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11258060B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US11664495B2",
+      "primary_language": "en",
+      "publication_date": "2023-05-30",
+      "title": "Negative electrode plate, secondary battery, battery module, battery pack, and apparatus",
+      "patent_id": "patent/US11664495B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11664495B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20220328811A1",
+      "primary_language": "en",
+      "publication_date": "2022-10-13",
+      "title": "Electrochemical device and electronic device",
+      "patent_id": "patent/US20220328811A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20220328811A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20200212439A1",
+      "primary_language": "en",
+      "publication_date": "2020-07-02",
+      "title": "Negative electrode active material, negative electrode plate and battery",
+      "patent_id": "patent/US20200212439A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20200212439A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20220093921A1",
+      "primary_language": "en",
+      "publication_date": "2022-03-24",
+      "title": "Secondary battery and battery module, battery pack and apparatus containing the same",
+      "patent_id": "patent/US20220093921A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20220093921A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "EP4228053A1",
+      "primary_language": "en",
+      "publication_date": "2023-08-16",
+      "title": "Battery pack and electric apparatus using same",
+      "patent_id": "patent/EP4228053A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP4228053A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20220069355A1",
+      "primary_language": "en",
+      "publication_date": "2022-03-03",
+      "title": "Lithium metal battery",
+      "patent_id": "patent/US20220069355A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20220069355A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20240258529A1",
+      "primary_language": "en",
+      "publication_date": "2024-08-01",
+      "title": "Secondary battery and preparation method thereof, battery module, battery pack and powered device",
+      "patent_id": "patent/US20240258529A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20240258529A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20240055651A1",
+      "primary_language": "en",
+      "publication_date": "2024-02-15",
+      "title": "Secondary battery containing cyclic siloxane and electric apparatus",
+      "patent_id": "patent/US20240055651A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20240055651A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20230369560A1",
+      "primary_language": "en",
+      "publication_date": "2023-11-16",
+      "title": "Electrode plate and preparation method thereof",
+      "patent_id": "patent/US20230369560A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20230369560A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN113178623A",
+      "primary_language": "en",
+      "publication_date": "2021-07-27",
+      "title": "Low-temperature rate type power lithium ion battery and preparation method thereof",
+      "patent_id": "patent/CN113178623A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN113178623A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20230207938A1",
+      "primary_language": "en",
+      "publication_date": "2023-06-29",
+      "title": "Battery pack, and power consuming device thereof",
+      "patent_id": "patent/US20230207938A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20230207938A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20230136779A1",
+      "primary_language": "en",
+      "publication_date": "2023-05-04",
+      "title": "Lithium-ion battery and battery module, battery pack, and electric apparatus containing same",
+      "patent_id": "patent/US20230136779A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20230136779A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20240186479A1",
+      "primary_language": "en",
+      "publication_date": "2024-06-06",
+      "title": "Negative electrode plate, secondary battery, battery module, battery pack, and electric apparatus",
+      "patent_id": "patent/US20240186479A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20240186479A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20240266618A1",
+      "primary_language": "en",
+      "publication_date": "2024-08-08",
+      "title": "Secondary battery and preparation method thereof, battery module, battery pack, and electric apparatus",
+      "patent_id": "patent/US20240266618A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20240266618A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN115939386B",
+      "primary_language": "en",
+      "publication_date": "2024-09-13",
+      "title": "Positive electrode composition, corresponding positive electrode sheet, secondary battery and electricity utilization device",
+      "patent_id": "patent/CN115939386B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN115939386B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20240145791A1",
+      "primary_language": "en",
+      "publication_date": "2024-05-02",
+      "title": "Secondary battery and preparation method thereof, battery module, battery pack, and electric apparatus",
+      "patent_id": "patent/US20240145791A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20240145791A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20250226386A1",
+      "primary_language": "en",
+      "publication_date": "2025-07-10",
+      "title": "Negative electrode plate and preparation method thereof, battery cell, battery, and electric apparatus",
+      "patent_id": "patent/US20250226386A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20250226386A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20230395776A1",
+      "primary_language": "en",
+      "publication_date": "2023-12-07",
+      "title": "Lithium-ion battery, battery module, battery pack, and power consumption apparatus",
+      "patent_id": "patent/US20230395776A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20230395776A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20250246610A1",
+      "primary_language": "en",
+      "publication_date": "2025-07-31",
+      "title": "Battery cell, stacked-type battery, and electrical device",
+      "patent_id": "patent/US20250246610A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20250246610A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN118867435A",
+      "primary_language": "en",
+      "publication_date": "2024-10-29",
+      "title": "Secondary battery and preparation method thereof, positive electrode lithium supplement, positive electrode plate and power-using device",
+      "patent_id": "patent/CN118867435A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN118867435A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN120280444A",
+      "primary_language": "en",
+      "publication_date": "2025-07-08",
+      "title": "Negative electrode sheet, battery cell, battery and electrical device",
+      "patent_id": "patent/CN120280444A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN120280444A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN117239212A",
+      "primary_language": "en",
+      "publication_date": "2023-12-15",
+      "title": "Secondary battery, manufacturing method thereof, battery module, battery pack and power utilization device",
+      "patent_id": "patent/CN117239212A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN117239212A%2Fen"
+    }
+  ],
+  "legal_events": [
+    {
+      "date": "2020-12-22",
+      "code": "FEPP",
+      "title": "Fee payment procedure",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "ENTITY STATUS SET TO UNDISCOUNTED (ORIGINAL EVENT CODE: BIG.); ENTITY STATUS OF PATENT OWNER: LARGE ENTITY"
+        }
+      ]
+    },
+    {
+      "date": "2021-01-03",
+      "code": "AS",
+      "title": "Assignment",
+      "attributes": [
+        {
+          "label": "Owner name",
+          "value": "CONTEMPORARY AMPEREX TECHNOLOGY CO., LIMITED, CHINA"
+        },
+        {
+          "label": "Free format text",
+          "value": "ASSIGNMENT OF ASSIGNORS INTEREST;ASSIGNORS:MA, JIANJUN;HE, LIBING;REEL/FRAME:054792/0373"
+        },
+        {
+          "label": "Effective date",
+          "value": "20201212"
+        }
+      ]
+    },
+    {
+      "date": "2021-07-19",
+      "code": "STPP",
+      "title": "Information on status: patent application and granting procedure in general",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "NON FINAL ACTION MAILED"
+        }
+      ]
+    },
+    {
+      "date": "2021-10-23",
+      "code": "STPP",
+      "title": "Information on status: patent application and granting procedure in general",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "RESPONSE TO NON-FINAL OFFICE ACTION ENTERED AND FORWARDED TO EXAMINER"
+        }
+      ]
+    },
+    {
+      "date": "2021-10-29",
+      "code": "STPP",
+      "title": "Information on status: patent application and granting procedure in general",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "NOTICE OF ALLOWANCE MAILED -- APPLICATION RECEIVED IN OFFICE OF PUBLICATIONS"
+        }
+      ]
+    },
+    {
+      "date": "2022-02-02",
+      "code": "STCF",
+      "title": "Information on status: patent grant",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PATENTED CASE"
+        }
+      ]
+    },
+    {
+      "date": "2024-08-06",
+      "code": "AS",
+      "title": "Assignment",
+      "attributes": [
+        {
+          "label": "Owner name",
+          "value": "CONTEMPORARY AMPEREX TECHNOLOGY (HONG KONG) LIMITED, CHINA"
+        },
+        {
+          "label": "Free format text",
+          "value": "ASSIGNMENT OF ASSIGNORS INTEREST;ASSIGNOR:CONTEMPORARY AMPEREX TECHNOLOGY CO., LIMITED;REEL/FRAME:068338/0723"
+        },
+        {
+          "label": "Effective date",
+          "value": "20240806"
+        }
+      ]
+    }
+  ],
+  "concepts": {
+    "match": [
+      {
+        "id": "239000013543",
+        "name": "active substance",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 181
+      },
+      {
+        "id": "239000002245",
+        "name": "particle",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 47
+      },
+      {
+        "id": "239000003792",
+        "name": "electrolyte",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 14
+      },
+      {
+        "id": "238000005087",
+        "name": "graphitization",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "OKTJSMMVPCPJKN-UHFFFAOYSA-N",
+        "name": "Carbon",
+        "domain": "Chemical compound",
+        "smiles": "[C]",
+        "inchi_key": "OKTJSMMVPCPJKN-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "229910021383",
+        "name": "artificial graphite",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910021385",
+        "name": "hard carbon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000002931",
+        "name": "mesocarbon microbead",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910021382",
+        "name": "natural graphite",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910021384",
+        "name": "soft carbon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "238000004146",
+        "name": "energy storage",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "230000000052",
+        "name": "comparative effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 26
+      },
+      {
+        "id": "150000002500",
+        "name": "ions",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 23
+      },
+      {
+        "id": "238000007600",
+        "name": "charging",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 21
+      },
+      {
+        "id": "WHXSMMKQMYFTQS-UHFFFAOYSA-N",
+        "name": "Lithium",
+        "domain": "Chemical compound",
+        "smiles": "[Li]",
+        "inchi_key": "WHXSMMKQMYFTQS-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 17
+      },
+      {
+        "id": "229910052744",
+        "name": "lithium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 17
+      },
+      {
+        "id": "238000009825",
+        "name": "accumulation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "239000000654",
+        "name": "additive",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "230000000996",
+        "name": "additive effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "238000001556",
+        "name": "precipitation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "210000004027",
+        "name": "cell",
+        "domain": "Anatomy",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "238000009792",
+        "name": "diffusion process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "238000007599",
+        "name": "discharging",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "230000001351",
+        "name": "cycling effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "238000007747",
+        "name": "plating",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "239000002002",
+        "name": "slurry",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "239000007790",
+        "name": "solid phase",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "238000010280",
+        "name": "constant potential charging",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "238000011056",
+        "name": "performance test",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "238000010277",
+        "name": "constant-current charging",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "230000003247",
+        "name": "decreasing effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "238000010586",
+        "name": "diagram",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000007791",
+        "name": "liquid phase",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "230000014759",
+        "name": "maintenance of location",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000000463",
+        "name": "material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000012528",
+        "name": "membrane",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "238000000034",
+        "name": "method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "230000010287",
+        "name": "polarization",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "238000007086",
+        "name": "side reaction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "238000012360",
+        "name": "testing method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "238000012546",
+        "name": "transfer",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000002033",
+        "name": "PVDF binder",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "230000008595",
+        "name": "infiltration",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000001764",
+        "name": "infiltration",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000003960",
+        "name": "organic solvent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229920002981",
+        "name": "polyvinylidene fluoride",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000003825",
+        "name": "pressing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000012545",
+        "name": "processing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000000126",
+        "name": "substance",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "OIFBSDVPJOWBCH-UHFFFAOYSA-N",
+        "name": "Diethyl carbonate",
+        "domain": "Chemical compound",
+        "smiles": "CCOC(=O)OCC",
+        "inchi_key": "OIFBSDVPJOWBCH-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "KMTRUDSVKNLOMY-UHFFFAOYSA-N",
+        "name": "Ethylene carbonate",
+        "domain": "Chemical compound",
+        "smiles": "O=C1OCCO1",
+        "inchi_key": "KMTRUDSVKNLOMY-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910052493",
+        "name": "LiFePO4",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910015872",
+        "name": "LiNi0.8Co0.1Mn0.1O2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "HBBGRARXTFLTSG-UHFFFAOYSA-N",
+        "name": "Lithium ion",
+        "domain": "Chemical compound",
+        "smiles": "[Li+]",
+        "inchi_key": "HBBGRARXTFLTSG-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "DPXJVFZANSGRMM-UHFFFAOYSA-N",
+        "name": "acetic acid;2,3,4,5,6-pentahydroxyhexanal;sodium",
+        "domain": "Chemical compound",
+        "smiles": "[Na].CC(O)=O.OCC(O)C(O)C(O)C(O)C=O",
+        "inchi_key": "DPXJVFZANSGRMM-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000001768",
+        "name": "carboxy methyl cellulose",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000013078",
+        "name": "crystal",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "210000001787",
+        "name": "dendrite",
+        "domain": "Anatomy",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000002542",
+        "name": "deteriorative effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000000694",
+        "name": "effects",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "JBTWLSYIZRCDFO-UHFFFAOYSA-N",
+        "name": "ethyl methyl carbonate",
+        "domain": "Chemical compound",
+        "smiles": "CCOC(=O)OC",
+        "inchi_key": "JBTWLSYIZRCDFO-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000004816",
+        "name": "latex",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920000126",
+        "name": "latex",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910001416",
+        "name": "lithium ion",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000000203",
+        "name": "mixture",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000012986",
+        "name": "modification",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000004048",
+        "name": "modification",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "-1",
+        "name": "polyethylene",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "150000003839",
+        "name": "salts",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "235000019812",
+        "name": "sodium carboxymethyl cellulose",
+        "domain": "Nutrition",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920001027",
+        "name": "sodium carboxymethylcellulose",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000003756",
+        "name": "stirring",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920003048",
+        "name": "styrene butadiene rubber",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910018632",
+        "name": "Al0.05O2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "RYGMFSIKBFXOCR-UHFFFAOYSA-N",
+        "name": "Copper",
+        "domain": "Chemical compound",
+        "smiles": "[Cu]",
+        "inchi_key": "RYGMFSIKBFXOCR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910032387",
+        "name": "LiCoO2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910002993",
+        "name": "LiMnO2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910000668",
+        "name": "LiMnPO4",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910002991",
+        "name": "LiNi0.5Co0.2Mn0.3O2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910011328",
+        "name": "LiNi0.6Co0.2Mn0.2O2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910003005",
+        "name": "LiNiO2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910001290",
+        "name": "LiPF6",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910001228",
+        "name": "Li[Ni1/3Co1/3Mn1/3]O2 (NCM 111)",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910000572",
+        "name": "Lithium Nickel Cobalt Manganese Oxide (NCM)",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910002097",
+        "name": "Lithium manganese(III,IV) oxide",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "SECXISVLQFMRJM-UHFFFAOYSA-N",
+        "name": "N-Methylpyrrolidone",
+        "domain": "Chemical compound",
+        "smiles": "CN1CCCC1=O",
+        "inchi_key": "SECXISVLQFMRJM-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910019142",
+        "name": "PO4",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000004698",
+        "name": "Polyethylene",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000004743",
+        "name": "Polypropylene",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "FBDMTTNVIIVBKI-UHFFFAOYSA-N",
+        "name": "[O-2].[Mn+2].[Co+2].[Ni+2].[Li+]",
+        "domain": "Chemical compound",
+        "smiles": "[O-2].[Mn+2].[Co+2].[Ni+2].[Li+]",
+        "inchi_key": "FBDMTTNVIIVBKI-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000006230",
+        "name": "acetylene black",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "XAGFODPZIPBFFR-UHFFFAOYSA-N",
+        "name": "aluminium",
+        "domain": "Chemical compound",
+        "smiles": "[Al]",
+        "inchi_key": "XAGFODPZIPBFFR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052782",
+        "name": "aluminium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "NDPGDHBNXZOBJS-UHFFFAOYSA-N",
+        "name": "aluminum lithium cobalt(2+) nickel(2+) oxygen(2-)",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[O--].[O--].[O--].[O--].[Al+3].[Co++].[Ni++]",
+        "inchi_key": "NDPGDHBNXZOBJS-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000009286",
+        "name": "beneficial effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000005540",
+        "name": "biological transmission",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000015572",
+        "name": "biosynthetic process",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000007767",
+        "name": "bonding agent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000015556",
+        "name": "catabolic process",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000006243",
+        "name": "chemical reaction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000002131",
+        "name": "composite material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000006258",
+        "name": "conductive agent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011889",
+        "name": "copper foil",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000005520",
+        "name": "cutting process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000007547",
+        "name": "defect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000006731",
+        "name": "degradation reaction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000013461",
+        "name": "design",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000006185",
+        "name": "dispersion",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000009826",
+        "name": "distribution",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000001035",
+        "name": "drying",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011267",
+        "name": "electrode slurry",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011888",
+        "name": "foil",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000002955",
+        "name": "isolation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000007788",
+        "name": "liquid",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910000625",
+        "name": "lithium cobalt oxide",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910002102",
+        "name": "lithium manganese oxide",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "FRMOHNDAXZZWQI-UHFFFAOYSA-N",
+        "name": "lithium manganese(2+) nickel(2+) oxygen(2-)",
+        "domain": "Chemical compound",
+        "smiles": "[O-2].[Mn+2].[Ni+2].[Li+]",
+        "inchi_key": "FRMOHNDAXZZWQI-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910003002",
+        "name": "lithium salt",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "159000000002",
+        "name": "lithium salts",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "BFZPBUKRYWOWDV-UHFFFAOYSA-N",
+        "name": "lithium;oxido(oxo)cobalt",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[O-][Co]=O",
+        "inchi_key": "BFZPBUKRYWOWDV-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "VLXXBCXTUVRROQ-UHFFFAOYSA-N",
+        "name": "lithium;oxido-oxo-(oxomanganiooxy)manganese",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[O-][Mn](=O)O[Mn]=O",
+        "inchi_key": "VLXXBCXTUVRROQ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "URIIGZKXFBNRAU-UHFFFAOYSA-N",
+        "name": "lithium;oxonickel",
+        "domain": "Chemical compound",
+        "smiles": "[Li].[Ni]=O",
+        "inchi_key": "URIIGZKXFBNRAU-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000007774",
+        "name": "longterm",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000013508",
+        "name": "migration",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000005012",
+        "name": "migration",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010450",
+        "name": "olivine",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052609",
+        "name": "olivine",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000005457",
+        "name": "optimization",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000004806",
+        "name": "packaging method and process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010452",
+        "name": "phosphate",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "NBIIXXVUZAFLBC-UHFFFAOYSA-K",
+        "name": "phosphate",
+        "domain": "Chemical compound",
+        "smiles": "[O-]P([O-])([O-])=O",
+        "inchi_key": "NBIIXXVUZAFLBC-UHFFFAOYSA-K",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920000573",
+        "name": "polyethylene",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920006254",
+        "name": "polymer film",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920001155",
+        "name": "polypropylene",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000002360",
+        "name": "preparation method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000002994",
+        "name": "raw material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000009257",
+        "name": "reactivity",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000011160",
+        "name": "research",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000007493",
+        "name": "shaping process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000002904",
+        "name": "solvent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000009461",
+        "name": "vacuum packaging",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000004804",
+        "name": "winding",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      }
+    ]
+  }
+}

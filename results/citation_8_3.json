@@ -1,0 +1,1548 @@
+{
+  "search_metadata": {
+    "id": "689465663d0e4ed5e125fd00",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/f06a0429666c91e2/689465663d0e4ed5e125fd00.json",
+    "created_at": "2025-08-07 08:35:50 UTC",
+    "processed_at": "2025-08-07 08:35:50 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/WO2017061066A1/en",
+    "raw_html_file": "https://serpapi.com/searches/f06a0429666c91e2/689465663d0e4ed5e125fd00.html",
+    "total_time_taken": 0.54
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/WO2017061066A1/en"
+  },
+  "title": "Residual quantity measuring device, battery pack, electric power tool, electric-type aircraft, electric vehicle and power supply",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/7f/e2/14/8edd1874bcc9ff/WO2017061066A1.pdf",
+  "publication_number": "WO2017061066A1",
+  "country": "WIPO (PCT)",
+  "prior_art_keywords": [
+    "battery",
+    "electric",
+    "power",
+    "battery pack",
+    "voltage"
+  ],
+  "prior_art_date": "2015-10-05",
+  "application_number": "PCT/JP2016/003861",
+  "inventors": [
+    {
+      "name": "\u9756 \u68ee",
+      "link": "https://patents.google.com/?inventor=%E9%9D%96+%E6%A3%AE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E9%9D%96+%E6%A3%AE"
+    }
+  ],
+  "priority_date": "2015-10-05",
+  "filing_date": "2016-08-24",
+  "publication_date": "2017-04-13",
+  "worldwide_applications": {
+    "2016": [
+      {
+        "filing_date": "2016-08-24",
+        "country_code": "JP",
+        "application_number": "JP2017544170A",
+        "document_id": "patent/JP6838770B2/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      },
+      {
+        "filing_date": "2016-08-24",
+        "country_code": "CN",
+        "application_number": "CN201680057457.3A",
+        "document_id": "patent/CN108139445B/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      },
+      {
+        "filing_date": "2016-08-24",
+        "country_code": "WO",
+        "application_number": "PCT/JP2016/003861",
+        "document_id": "patent/WO2017061066A1/en",
+        "legal_status_cat": "active",
+        "legal_status": "Application Filing",
+        "this_app": true
+      }
+    ],
+    "2018": [
+      {
+        "filing_date": "2018-03-13",
+        "country_code": "US",
+        "application_number": "US15/919,627",
+        "document_id": "patent/US10948545B2/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2016-08-24",
+      "title": "Application filed by \u30bd\u30cb\u30fc\u682a\u5f0f\u4f1a\u793e",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "\u30bd\u30cb\u30fc\u682a\u5f0f\u4f1a\u793e"
+    },
+    {
+      "date": "2016-08-24",
+      "title": "Priority to JP2017544170A",
+      "type": "priority",
+      "critical": true,
+      "document_id": "patent/JP6838770B2/en"
+    },
+    {
+      "date": "2016-08-24",
+      "title": "Priority to CN201680057457.3A",
+      "type": "priority",
+      "document_id": "patent/CN108139445B/en"
+    },
+    {
+      "date": "2017-04-13",
+      "title": "Publication of WO2017061066A1",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/WO2017061066A1/en"
+    },
+    {
+      "date": "2018-03-13",
+      "title": "Priority to US15/919,627",
+      "type": "priority",
+      "document_id": "patent/US10948545B2/en"
+    }
+  ],
+  "external_links": [
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=WO&NR=2017061066A1&KC=A1&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/WIPO/PCTJP2016003861/1"
+    },
+    {
+      "text": "PatentScope",
+      "link": "https://patentscope.wipo.int/search/en/WO2017061066"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/WO2017061066A1"
+    }
+  ],
+  "images": [
+    "https://patentimages.storage.googleapis.com/0a/54/b4/17e699417e8800/JPOXMLDOC01-appb-D000001.png",
+    "https://patentimages.storage.googleapis.com/c8/89/ca/ff30ea66fc4897/JPOXMLDOC01-appb-D000002.png",
+    "https://patentimages.storage.googleapis.com/11/0f/fa/69fc22a8f0c5b1/JPOXMLDOC01-appb-D000003.png",
+    "https://patentimages.storage.googleapis.com/eb/a2/2d/173aa690abe922/JPOXMLDOC01-appb-D000004.png",
+    "https://patentimages.storage.googleapis.com/6e/30/d3/4920e961f9f539/JPOXMLDOC01-appb-D000005.png",
+    "https://patentimages.storage.googleapis.com/2d/46/01/c879fe9ae4187e/JPOXMLDOC01-appb-D000006.png",
+    "https://patentimages.storage.googleapis.com/36/4d/cc/174116ef7de963/JPOXMLDOC01-appb-D000007.png",
+    "https://patentimages.storage.googleapis.com/4d/0c/5e/d971c6247321c5/JPOXMLDOC01-appb-D000008.png",
+    "https://patentimages.storage.googleapis.com/2a/9c/2e/975a85766a8abe/JPOXMLDOC01-appb-D000009.png",
+    "https://patentimages.storage.googleapis.com/11/e0/e4/19bc3d58768c01/JPOXMLDOC01-appb-D000010.png",
+    "https://patentimages.storage.googleapis.com/ab/15/06/395f91aeddaff6/JPOXMLDOC01-appb-D000011.png",
+    "https://patentimages.storage.googleapis.com/6b/1d/fd/52f707fbcbff5d/JPOXMLDOC01-appb-D000012.png",
+    "https://patentimages.storage.googleapis.com/1d/d4/0c/72114d17cff216/JPOXMLDOC01-appb-D000013.png",
+    "https://patentimages.storage.googleapis.com/0b/74/0d/e3307bc530ddf5/JPOXMLDOC01-appb-D000014.png"
+  ],
+  "classifications": [
+    {
+      "code": "G01R31/3835",
+      "description": "Arrangements for monitoring battery or accumulator variables, e.g. SoC involving only voltage measurements",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "B64U10/13",
+      "description": "Flying platforms",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "B64U30/20",
+      "description": "Rotors; Rotor supports",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "B64U50/19",
+      "description": "Propulsion using electrically powered motors",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "G01R15/202",
+      "description": "Adaptations providing voltage or current isolation, e.g. for high-voltage or high-current networks using galvano-magnetic devices, e.g. Hall-effect devices, i.e. measuring a magnetic field via the interaction between a current and a magnetic field, e.g. magneto resistive or Hall effect devices using Hall-effect devices",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "G01R31/008",
+      "description": "Testing of electric installations on transport means on air- or spacecraft, railway rolling stock or sea-going vessels",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "G01R31/3828",
+      "description": "Arrangements for monitoring battery or accumulator variables, e.g. SoC using current integration",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "G01R31/396",
+      "description": "Acquisition or processing of data for testing or for monitoring individual cells or groups of cells within a battery",
+      "leaf": true,
+      "is_cpc": true
+    }
+  ],
+  "abstract": "The residual quantity measuring device according to the present invention is provided with a Hall element (12) inserted in a path (11) of a current flowing through a battery unit (2a, 2b) that outputs a voltage induced corresponding to the current, and a coulomb counter (14) for detecting the total amount of the current flowing into the battery unit (2a, 2b) and the current flowing out from the battery unit (2a, 2b), the coulomb counter being supplied with the output voltage of the Hall element (12) through a voltage conversion circuit (13).",
+  "description_link": "https://serpapi.com/searches/689465663d0e4ed5e125fd00/google_patents_details/description.html",
+  "claims": [
+    "\u3000\u96fb\u6c60\u90e8\u3092\u6d41\u308c\u308b\u96fb\u6d41\u306e\u7d4c\u8def\u4e2d\u306b\u633f\u5165\u3055\u308c\u3001\u524d\u8a18\u96fb\u6d41\u306b\u5bfe\u5fdc\u3057\u3066\u8a98\u8d77\u3055\u308c\u308b\u96fb\u5727\u3092\u51fa\u529b\u3059\u308b\u30db\u30fc\u30eb\u7d20\u5b50\u3068\u3001\n\u3000\u524d\u8a18\u30db\u30fc\u30eb\u7d20\u5b50\u306e\u51fa\u529b\u96fb\u5727\u304c\u96fb\u5727\u5909\u63db\u56de\u8def\u3092\u4ecb\u3057\u3066\u4f9b\u7d66\u3055\u308c\u3001\u524d\u8a18\u96fb\u6c60\u90e8\u306b\u6d41\u5165\u3057\u305f\u96fb\u6d41\u53ca\u3073\u524d\u8a18\u96fb\u6c60\u90e8\u304b\u3089\u6d41\u51fa\u3057\u305f\u96fb\u6d41\u306e\u7dcf\u91cf\u3092\u691c\u51fa\u3059\u308b\u30af\u30fc\u30ed\u30f3\u30ab\u30a6\u30f3\u30bf\u3068\n\u3000\u3092\u5099\u3048\u308b\u6b8b\u91cf\u6e2c\u5b9a\u88c5\u7f6e\u3002\nA Hall element that is inserted into a path of current flowing through the battery unit and outputs a voltage induced in response to the current;  A remaining amount measuring device comprising: a coulomb counter that is supplied with an output voltage of the Hall element through a voltage conversion circuit and detects a total amount of current flowing into the battery unit and current flowing out of the battery unit.",
+    "\u3000\u524d\u8a18\u96fb\u5727\u5909\u63db\u56de\u8def\u306f\u3001\u524d\u8a18\u30db\u30fc\u30eb\u7d20\u5b50\u306e\u51fa\u529b\u96fb\u5727\u306b\u4fc2\u6570\u3092\u4e57\u3058\u305f\u96fb\u5727\u3092\u524d\u8a18\u30af\u30fc\u30ed\u30f3\u30ab\u30a6\u30f3\u30bf\u306b\u4f9b\u7d66\u3057\u3001\u524d\u8a18\u51fa\u529b\u96fb\u5727\u306e\u5927\u304d\u3055\u306b\u5fdc\u3058\u3066\u4fc2\u6570\u304c\u5236\u5fa1\u3055\u308c\u308b\u8acb\u6c42\u9805\uff11\u306b\u8a18\u8f09\u306e\u6b8b\u91cf\u6e2c\u5b9a\u88c5\u7f6e\u3002\n\n2. The remaining amount measuring device according to claim 1, wherein the voltage conversion circuit supplies a voltage obtained by multiplying an output voltage of the Hall element by a coefficient to the coulomb counter, and the coefficient is controlled according to the magnitude of the output voltage. .",
+    "\u3000\u524d\u8a18\u30af\u30fc\u30ed\u30f3\u30ab\u30a6\u30f3\u30bf\u306e\u51fa\u529b\u304b\u3089\u6c42\u3081\u3089\u308c\u305f\u524d\u8a18\u96fb\u6c60\u90e8\u306e\u6b8b\u91cf\u3092\u8868\u793a\u3059\u308b\u8868\u793a\u90e8\u3092\u6709\u3059\u308b\u8acb\u6c42\u9805\uff11\u306b\u8a18\u8f09\u306e\u6b8b\u91cf\u6e2c\u5b9a\u88c5\u7f6e\u3002\n\nThe remaining amount measuring apparatus according to claim 1, further comprising a display unit that displays a remaining amount of the battery unit obtained from an output of the coulomb counter.",
+    "\u3000\u4e8c\u6b21\u96fb\u6c60\u3092\u6709\u3059\u308b\u96fb\u6c60\u90e8\u3068\u3001\n\u3000\u524d\u8a18\u96fb\u6c60\u90e8\u3092\u6d41\u308c\u308b\u96fb\u6d41\u306e\u7d4c\u8def\u4e2d\u306b\u633f\u5165\u3055\u308c\u3001\u524d\u8a18\u96fb\u6d41\u306b\u5bfe\u5fdc\u3057\u3066\u8a98\u8d77\u3055\u308c\u308b\u96fb\u5727\u3092\u51fa\u529b\u3059\u308b\u30db\u30fc\u30eb\u7d20\u5b50\u3068\u3001\n\u3000\u524d\u8a18\u30db\u30fc\u30eb\u7d20\u5b50\u306e\u51fa\u529b\u96fb\u5727\u304c\u96fb\u5727\u5909\u63db\u56de\u8def\u3092\u4ecb\u3057\u3066\u4f9b\u7d66\u3055\u308c\u3001\u524d\u8a18\u96fb\u6c60\u90e8\u306b\u6d41\u5165\u3057\u305f\u96fb\u6d41\u53ca\u3073\u524d\u8a18\u96fb\u6c60\u90e8\u304b\u3089\u6d41\u51fa\u3057\u305f\u96fb\u6d41\u306e\u7dcf\u91cf\u3092\u691c\u51fa\u3059\u308b\u30af\u30fc\u30ed\u30f3\u30ab\u30a6\u30f3\u30bf\u3068\n\u3000\u3092\u5099\u3048\u308b\u96fb\u6c60\u30d1\u30c3\u30af\u3002\nA battery unit having a secondary battery;  A Hall element that is inserted into a path of current flowing through the battery unit and outputs a voltage induced in response to the current;  A battery pack comprising: a coulomb counter that is supplied with an output voltage of the Hall element through a voltage conversion circuit and detects a total amount of current flowing into the battery unit and current flowing out of the battery unit.",
+    "\u3000\u8acb\u6c42\u9805\uff14\u306b\u8a18\u8f09\u306e\u96fb\u6c60\u30d1\u30c3\u30af\u3092\u96fb\u6e90\u3068\u3057\u3066\u4f7f\u7528\u3059\u308b\u96fb\u52d5\u5de5\u5177\u3002\n\nAn electric tool that uses the battery pack according to claim 4 as a power source.",
+    "\u3000\u8acb\u6c42\u9805\uff14\u306b\u8a18\u8f09\u306e\u96fb\u6c60\u30d1\u30c3\u30af\u3068\u3001\n\u3000\u8907\u6570\u306e\u56de\u8ee2\u7ffc\u3068\u3001\n\u3000\u524d\u8a18\u56de\u8ee2\u7ffc\u3092\u305d\u308c\u305e\u308c\u56de\u8ee2\u3055\u305b\u308b\u30e2\u30fc\u30bf\u3068\u3001\n\u3000\u524d\u8a18\u56de\u8ee2\u7ffc\u53ca\u3073\u30e2\u30fc\u30bf\u3092\u305d\u308c\u305e\u308c\u652f\u6301\u3059\u308b\u652f\u6301\u8ef8\u3068\u3001\n\u3000\u524d\u8a18\u30e2\u30fc\u30bf\u306e\u56de\u8ee2\u3092\u5236\u5fa1\u3059\u308b\u30e2\u30fc\u30bf\u5236\u5fa1\u90e8\u3068\u3001\n\u3000\u524d\u8a18\u30e2\u30fc\u30bf\u306e\u5bfe\u6bce\u306b\u96fb\u529b\u3092\u4f9b\u7d66\u3059\u308b\u8907\u6570\u306e\u96fb\u529b\u4f9b\u7d66\u30e9\u30a4\u30f3\u3068\u3092\u5099\u3048\u3001\n\u3000\u8907\u6570\u306e\u524d\u8a18\u96fb\u6c60\u30d1\u30c3\u30af\u304c\u524d\u8a18\u96fb\u529b\u4f9b\u7d66\u30e9\u30a4\u30f3\u6bce\u306b\u63a5\u7d9a\u3055\u308c\u308b\u96fb\u52d5\u5f0f\u822a\u7a7a\u6a5f\u3002\nThe battery pack according to claim 4,  A plurality of rotor blades,  A motor for rotating each of the rotor blades;  A support shaft for supporting each of the rotor blades and the motor;  A motor control unit for controlling rotation of the motor;  A plurality of power supply lines for supplying power for each pair of the motors,  An electric aircraft in which a plurality of the battery packs are connected to each power supply line.",
+    "\u3000\u5bfe\u5411\u3059\u308b\u524d\u8a18\u56de\u8ee2\u7ffc\u306e\u5bfe\u3092\u8907\u6570\u6709\u3057\u3001\n\u3000\u524d\u8a18\u56de\u8ee2\u7ffc\u306e\u8907\u6570\u306e\u5bfe\u3068\u8907\u6570\u306e\u524d\u8a18\u96fb\u6c60\u30d1\u30c3\u30af\u3068\u304c\u7b49\u3057\u3044\u6570\u3068\u3055\u308c\u305f\u8acb\u6c42\u9805\uff16\u306b\u8a18\u8f09\u306e\u96fb\u52d5\u5f0f\u822a\u7a7a\u6a5f\u3002\nA plurality of opposed pairs of rotor blades,  The electric aircraft according to claim 6, wherein the plurality of pairs of rotor blades and the plurality of battery packs have the same number.",
+    "\u3000\u8acb\u6c42\u9805\uff14\u306b\u8a18\u8f09\u306e\u96fb\u6c60\u30d1\u30c3\u30af\u3068\u3001\n\u3000\u524d\u8a18\u4e8c\u6b21\u96fb\u6c60\u88c5\u7f6e\u304b\u3089\u96fb\u529b\u306e\u4f9b\u7d66\u3092\u53d7\u3051\u3066\u8eca\u4e21\u306e\u99c6\u52d5\u529b\u306b\u5909\u63db\u3059\u308b\u5909\u63db\u88c5\u7f6e\u3068\u3001\n\u3000\u524d\u8a18\u4e8c\u6b21\u96fb\u6c60\u88c5\u7f6e\u306b\u95a2\u3059\u308b\u60c5\u5831\u306b\u57fa\u3065\u3044\u3066\u8eca\u4e21\u5236\u5fa1\u306b\u95a2\u3059\u308b\u60c5\u5831\u51e6\u7406\u3092\u884c\u3046\u5236\u5fa1\u88c5\u7f6e\u3068\u3092\u6709\u3059\u308b\u96fb\u52d5\u8eca\u4e21\u3002\nThe battery pack according to claim 4,  A conversion device that receives supply of electric power from the secondary battery device and converts it into driving force of a vehicle;  An electric vehicle comprising: a control device that performs information processing related to vehicle control based on information related to the secondary battery device.",
+    "\u3000\u8acb\u6c42\u9805\uff14\u306b\u8a18\u8f09\u306e\u96fb\u6c60\u30d1\u30c3\u30af\u3092\u6709\u3057\u3001\u524d\u8a18\u96fb\u6c60\u30d1\u30c3\u30af\u306b\u63a5\u7d9a\u3055\u308c\u308b\u96fb\u5b50\u6a5f\u5668\u306b\u96fb\u529b\u3092\u4f9b\u7d66\u3059\u308b\u96fb\u6e90\u88c5\u7f6e\u3002\n\n5. A power supply device that has the battery pack according to claim 4 and supplies power to an electronic device connected to the battery pack.",
+    "\u3000\u8acb\u6c42\u9805\uff14\u306b\u8a18\u8f09\u306e\u96fb\u6c60\u30d1\u30c3\u30af\u3092\u6709\u3057\u3001\u524d\u8a18\u96fb\u6c60\u30d1\u30c3\u30af\u306b\u63a5\u7d9a\u3055\u308c\u308b\u96fb\u5b50\u6a5f\u5668\u306b\u96fb\u529b\u3092\u4f9b\u7d66\u3059\u308b\u7121\u505c\u96fb\u96fb\u6e90\u88c5\u7f6e\u3002\n\nAn uninterruptible power supply that has the battery pack according to claim 4 and supplies electric power to an electronic device connected to the battery pack."
+  ],
+  "child_applications": [
+    {
+      "application_number": "US15/919,627",
+      "relation_type": "Continuation",
+      "representative_publication": "US10948545B2",
+      "primary_language": "en",
+      "priority_date": "2015-10-05",
+      "filing_date": "2018-03-13",
+      "title": "Residual quantity measuring device, battery pack, electric power tool, electric aircraft, electric vehicle, and power supply device"
+    }
+  ],
+  "priority_applications": [
+    {
+      "application_number": "JP2017544170A",
+      "representative_publication": "JP6838770B2",
+      "primary_language": "en",
+      "priority_date": "2015-10-05",
+      "filing_date": "2016-08-24",
+      "title": "Fuel gauge, battery pack, power tool, electric aircraft, electric vehicle, power supply and uninterruptible power supply"
+    },
+    {
+      "application_number": "CN201680057457.3A",
+      "representative_publication": "CN108139445B",
+      "primary_language": "en",
+      "priority_date": "2015-10-05",
+      "filing_date": "2016-08-24",
+      "title": "Residual amount measuring device, battery pack, electric tool, electric aircraft, electric vehicle, and power supply device"
+    },
+    {
+      "application_number": "US15/919,627",
+      "representative_publication": "US10948545B2",
+      "primary_language": "en",
+      "priority_date": "2015-10-05",
+      "filing_date": "2018-03-13",
+      "title": "Residual quantity measuring device, battery pack, electric power tool, electric aircraft, electric vehicle, and power supply device"
+    }
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "JP2015197467",
+      "filing_date": "2015-10-05"
+    },
+    {
+      "application_number": "JP2015-197467",
+      "filing_date": "2015-10-05"
+    }
+  ],
+  "family_id": "58487367",
+  "patent_citations": {
+    "original": [
+      {
+        "publication_number": "JP2007520180A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2003-10-14",
+        "publication_date": "2007-07-19",
+        "assignee_original": "\u30d6\u30e9\u30c3\u30af\u3000\u30a2\u30f3\u30c9\u3000\u30c7\u30c3\u30ab\u30fc\u3000\u30a4\u30f3\u30af",
+        "title": "Secondary battery, power tool, charger, and protection method, protection circuit, and protection device for battery pack adapted to provide protection from battery pack failure conditions",
+        "patent_id": "patent/JP2007520180A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2007520180A%2Fen"
+      },
+      {
+        "publication_number": "JP2007327823A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2006-06-07",
+        "publication_date": "2007-12-20",
+        "assignee_original": "Denso Corp",
+        "title": "Current measurement method and current measuring apparatus for vehicle-mounted battery",
+        "patent_id": "patent/JP2007327823A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2007327823A%2Fen"
+      },
+      {
+        "publication_number": "US20130045404A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-08-18",
+        "publication_date": "2013-02-21",
+        "assignee_original": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+        "title": "Battery Fuel Gauge Apparatus",
+        "patent_id": "patent/US20130045404A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20130045404A1%2Fen"
+      },
+      {
+        "publication_number": "US20140115858A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-10-25",
+        "publication_date": "2014-05-01",
+        "assignee_original": "Bayerische Motoren Werke Aktiengesellschaft",
+        "title": "Systems and Methods to Determine the Condition of a Battery",
+        "patent_id": "patent/US20140115858A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20140115858A1%2Fen"
+      },
+      {
+        "publication_number": "US20140354213A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2013-05-31",
+        "publication_date": "2014-12-04",
+        "assignee_original": "Raytheon Company",
+        "title": "Intelligent independent battery management system and method",
+        "patent_id": "patent/US20140354213A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20140354213A1%2Fen"
+      },
+      {
+        "publication_number": "US20150066262A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2013-08-30",
+        "publication_date": "2015-03-05",
+        "assignee_original": "Ford Global Technologies, Llc",
+        "title": "In-range current sensor fault detection",
+        "patent_id": "patent/US20150066262A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20150066262A1%2Fen"
+      },
+      {
+        "publication_number": "US9205922B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2013-07-17",
+        "publication_date": "2015-12-08",
+        "assignee_original": "The Boeing Company",
+        "title": "Systems and methods for implementing a payload distribution system",
+        "patent_id": "patent/US9205922B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9205922B1%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "DE1933261A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1969-07-01",
+        "publication_date": "1971-02-04",
+        "assignee_original": "Zachariae Oelsch Meier",
+        "title": "Metal weight counter",
+        "patent_id": "patent/DE1933261A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FDE1933261A1%2Fen"
+      },
+      {
+        "publication_number": "US4382227A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1980-06-05",
+        "publication_date": "1983-05-03",
+        "assignee_original": "Motorola Inc.",
+        "title": "Multipurpose test equipment input circuitry",
+        "patent_id": "patent/US4382227A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS4382227A%2Fen"
+      },
+      {
+        "publication_number": "JPH01143984A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1987-11-30",
+        "publication_date": "1989-06-06",
+        "assignee_original": "Aisin Aw Co Ltd",
+        "title": "Device for monitoring battery state",
+        "patent_id": "patent/JPH01143984A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPH01143984A%2Fen"
+      },
+      {
+        "publication_number": "JPH01117774U",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1988-01-27",
+        "publication_date": "1989-08-09",
+        "patent_id": "patent/JPH01117774U/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPH01117774U%2Fen"
+      },
+      {
+        "publication_number": "JPH01168877U",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1988-05-20",
+        "publication_date": "1989-11-28",
+        "patent_id": "patent/JPH01168877U/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPH01168877U%2Fen"
+      },
+      {
+        "publication_number": "JPH0438573A",
+        "primary_language": "en",
+        "priority_date": "1990-06-04",
+        "publication_date": "1992-02-07",
+        "assignee_original": "Toshiba Corp",
+        "title": "Picture display device",
+        "patent_id": "patent/JPH0438573A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPH0438573A%2Fen"
+      },
+      {
+        "publication_number": "JPH0438573U",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1990-07-27",
+        "publication_date": "1992-03-31",
+        "patent_id": "patent/JPH0438573U/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPH0438573U%2Fen"
+      },
+      {
+        "publication_number": "JP3309380B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1995-01-09",
+        "publication_date": "2002-07-29",
+        "assignee_original": "\u6a2a\u6cb3\u96fb\u6a5f\u682a\u5f0f\u4f1a\u793e",
+        "title": "Digital measuring instrument",
+        "patent_id": "patent/JP3309380B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP3309380B2%2Fen"
+      },
+      {
+        "publication_number": "US5648717A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1995-12-22",
+        "publication_date": "1997-07-15",
+        "assignee_original": "Motorola, Inc.",
+        "title": "Battery charge gauge with current integrator and method for guaging battery charge",
+        "patent_id": "patent/US5648717A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS5648717A%2Fen"
+      },
+      {
+        "publication_number": "JP3516556B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1996-08-02",
+        "publication_date": "2004-04-05",
+        "assignee_original": "\u6c96\u96fb\u6c17\u5de5\u696d\u682a\u5f0f\u4f1a\u793e",
+        "title": "Internal power supply circuit",
+        "patent_id": "patent/JP3516556B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP3516556B2%2Fen"
+      },
+      {
+        "publication_number": "JPH1172544A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1997-06-20",
+        "publication_date": "1999-03-16",
+        "assignee_original": "Fuji Elelctrochem Co Ltd",
+        "title": "Method and apparatus for monitoring remaining capacity of secondary battery",
+        "patent_id": "patent/JPH1172544A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPH1172544A%2Fen"
+      },
+      {
+        "publication_number": "US6380726B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1998-05-08",
+        "publication_date": "2002-04-30",
+        "assignee_original": "Tektronix, Inc.",
+        "title": "Smart auto-ranging RMS measurement method and apparatus",
+        "patent_id": "patent/US6380726B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS6380726B1%2Fen"
+      },
+      {
+        "publication_number": "US6385547B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1999-09-22",
+        "publication_date": "2002-05-07",
+        "assignee_original": "Otis Elevator Company",
+        "title": "Automatic monitoring of high voltage signals",
+        "patent_id": "patent/US6385547B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS6385547B1%2Fen"
+      },
+      {
+        "publication_number": "JP2003004822A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2001-06-15",
+        "publication_date": "2003-01-08",
+        "assignee_original": "Matsushita Electric Ind Co Ltd",
+        "title": "Battery power unit",
+        "patent_id": "patent/JP2003004822A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2003004822A%2Fen"
+      },
+      {
+        "publication_number": "WO2003008134A2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2001-07-16",
+        "publication_date": "2003-01-30",
+        "assignee_original": "Denki Kagaku Kogyo Kabushiki Kaisha",
+        "title": "Surface protection film",
+        "patent_id": "patent/WO2003008134A2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2003008134A2%2Fen"
+      },
+      {
+        "publication_number": "US7049813B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2004-01-09",
+        "publication_date": "2006-05-23",
+        "assignee_original": "Hr Textron Inc.",
+        "title": "Motor state counting",
+        "patent_id": "patent/US7049813B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS7049813B2%2Fen"
+      },
+      {
+        "publication_number": "DE102005016127B4",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2005-04-08",
+        "publication_date": "2014-02-20",
+        "assignee_original": "Robert Bosch Gmbh",
+        "title": "sensor system",
+        "patent_id": "patent/DE102005016127B4/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FDE102005016127B4%2Fen"
+      },
+      {
+        "publication_number": "JP4241787B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2006-09-06",
+        "publication_date": "2009-03-18",
+        "assignee_original": "\u65e5\u7acb\u30d3\u30fc\u30af\u30eb\u30a8\u30ca\u30b8\u30fc\u682a\u5f0f\u4f1a\u793e",
+        "title": "Total battery voltage detection and leak detection device",
+        "patent_id": "patent/JP4241787B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4241787B2%2Fen"
+      },
+      {
+        "publication_number": "EP2017917B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2007-06-07",
+        "publication_date": "2013-04-10",
+        "assignee_original": "Black & Decker, Inc.",
+        "title": "Software-implemented overcurrent protection embedded in a battery pack",
+        "patent_id": "patent/EP2017917B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP2017917B1%2Fen"
+      },
+      {
+        "publication_number": "EP2056115A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2007-11-03",
+        "publication_date": "2009-05-06",
+        "assignee_original": "Quaere Novum Enterprises",
+        "title": "Autoranging Power Measurements for Smart Metering in Households, Small Business and Appliances",
+        "patent_id": "patent/EP2056115A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP2056115A1%2Fen"
+      },
+      {
+        "publication_number": "US8183834B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-01-28",
+        "publication_date": "2012-05-22",
+        "assignee_original": "Atmel Corporation",
+        "title": "Current to frequency conversion, apparatus and methods",
+        "patent_id": "patent/US8183834B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8183834B2%2Fen"
+      },
+      {
+        "publication_number": "JP4825890B2",
+        "primary_language": "en",
+        "priority_date": "2009-03-24",
+        "publication_date": "2011-11-30",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6771\u829d",
+        "title": "Current integrating circuit device and secondary battery pack using the same",
+        "patent_id": "patent/JP4825890B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4825890B2%2Fen"
+      },
+      {
+        "publication_number": "CN101594053B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-03-27",
+        "publication_date": "2011-08-17",
+        "assignee_original": "\u5e7f\u5dde\u91d1\u5347\u9633\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Power supply converter with wide-range voltage input",
+        "patent_id": "patent/CN101594053B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN101594053B%2Fen"
+      },
+      {
+        "publication_number": "DE102009021153A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-05-13",
+        "publication_date": "2010-11-18",
+        "assignee_original": "Atmel Automotive Gmbh",
+        "title": "Method for obtaining a field strength information",
+        "patent_id": "patent/DE102009021153A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FDE102009021153A1%2Fen"
+      },
+      {
+        "publication_number": "US20140061376A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2010-05-26",
+        "publication_date": "2014-03-06",
+        "assignee_original": "Aerovironment Inc",
+        "title": "Reconfigurable battery-operated vehicle system",
+        "patent_id": "patent/US20140061376A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20140061376A1%2Fen"
+      },
+      {
+        "publication_number": "CN102594173B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-12-13",
+        "publication_date": "2014-08-13",
+        "assignee_original": "\u5367\u9f99\u7535\u6c14\u96c6\u56e2\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Converting device and method of alternating voltage for intensive flue-cured tobacco controller",
+        "patent_id": "patent/CN102594173B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN102594173B%2Fen"
+      },
+      {
+        "publication_number": "US9316695B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-12-28",
+        "publication_date": "2016-04-19",
+        "assignee_original": "Semiconductor Energy Laboratory Co., Ltd.",
+        "title": "Semiconductor device",
+        "patent_id": "patent/US9316695B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9316695B2%2Fen"
+      },
+      {
+        "publication_number": "US9081396B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2013-03-14",
+        "publication_date": "2015-07-14",
+        "assignee_original": "Qualcomm Incorporated",
+        "title": "Low power and dynamic voltage divider and monitoring circuit",
+        "patent_id": "patent/US9081396B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9081396B2%2Fen"
+      },
+      {
+        "publication_number": "TWM483601U",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2014-04-09",
+        "publication_date": "2014-08-01",
+        "assignee_original": "Tech United Corp C",
+        "title": "Automobile emergency rescue starting device",
+        "patent_id": "patent/TWM483601U/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FTWM483601U%2Fen"
+      },
+      {
+        "publication_number": "CN104901747A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-06-08",
+        "publication_date": "2015-09-09",
+        "assignee_original": "\u4e1c\u5357\u5927\u5b66",
+        "title": "Adaptive gain adjustment method based on avalanche photo diode (APD) amplifier at front end of visible light receiver",
+        "patent_id": "patent/CN104901747A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN104901747A%2Fen"
+      }
+    ]
+  },
+  "non_patent_citations": [
+    {
+      "title": "\"MATRICE 100\", DJI, 28 August 2015 (2015-08-28), Retrieved from the Internet <URL:http://web.archive.org/web/20150828201431/http://developer.dji.com/matrice-100/features> [retrieved on 20161107]",
+      "examiner_cited": "*"
+    }
+  ],
+  "cited_by": {
+    "original": [
+      {
+        "publication_number": "JPWO2018199311A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-04-28",
+        "publication_date": "2020-03-12",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\uff27\uff53\u30e6\u30a2\u30b5",
+        "title": "Management device, power storage device, and power storage system",
+        "patent_id": "patent/JPWO2018199311A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPWO2018199311A1%2Fen"
+      },
+      {
+        "publication_number": "JP2020142798A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-09-03",
+        "publication_date": "2020-09-10",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\uff21\uff0e\uff2c\uff0e\uff29\uff0e\uff34\uff45\uff43\uff48\uff4e\uff4f\uff4c\uff4f\uff47\uff49\uff45\uff53",
+        "title": "Aerial vehicle",
+        "patent_id": "patent/JP2020142798A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2020142798A%2Fen"
+      },
+      {
+        "publication_number": "WO2020213450A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-04-19",
+        "publication_date": "2020-10-22",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6751\u7530\u88fd\u4f5c\u6240",
+        "title": "Battery pack, non-combustion-type inhaler, electronic equipment, electric tool and unmanned aerial vehicle",
+        "patent_id": "patent/WO2020213450A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2020213450A1%2Fen"
+      },
+      {
+        "publication_number": "WO2021020237A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-07-30",
+        "publication_date": "2021-02-04",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6751\u7530\u88fd\u4f5c\u6240",
+        "title": "Secondary battery, battery pack, electronic device, electric tool, electric airplane and electric vehicle",
+        "patent_id": "patent/WO2021020237A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2021020237A1%2Fen"
+      },
+      {
+        "publication_number": "JPWO2021020117A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-07-30",
+        "publication_date": "2021-02-04",
+        "patent_id": "patent/JPWO2021020117A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPWO2021020117A1%2Fen"
+      },
+      {
+        "publication_number": "JPWO2021020277A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-07-30",
+        "publication_date": "2021-02-04",
+        "patent_id": "patent/JPWO2021020277A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPWO2021020277A1%2Fen"
+      },
+      {
+        "publication_number": "WO2021020235A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-07-30",
+        "publication_date": "2021-02-04",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6751\u7530\u88fd\u4f5c\u6240",
+        "title": "Secondary battery, battery pack, electric tool, electric aircraft and electric vehicle",
+        "patent_id": "patent/WO2021020235A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2021020235A1%2Fen"
+      },
+      {
+        "publication_number": "JPWO2021020119A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-07-30",
+        "publication_date": "2021-02-04",
+        "patent_id": "patent/JPWO2021020119A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPWO2021020119A1%2Fen"
+      },
+      {
+        "publication_number": "WO2021049376A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-09-13",
+        "publication_date": "2021-03-18",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6751\u7530\u88fd\u4f5c\u6240",
+        "title": "Battery, electronic device, and electric tool",
+        "patent_id": "patent/WO2021049376A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2021049376A1%2Fen"
+      },
+      {
+        "publication_number": "WO2021215427A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-04-21",
+        "publication_date": "2021-10-28",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u30b9\u30ea\u30fc\u30c0\u30e0",
+        "title": "Battery and method for controlling same",
+        "patent_id": "patent/WO2021215427A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2021215427A1%2Fen"
+      },
+      {
+        "publication_number": "KR20220051707A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-10-19",
+        "publication_date": "2022-04-26",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc5d8\uc9c0\uc5d0\ub108\uc9c0\uc194\ub8e8\uc158",
+        "title": "Diagnostic circuit of parallel structure FET comprising LDO and Shunt resistor, and diagnostic method using the same",
+        "patent_id": "patent/KR20220051707A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20220051707A%2Fen"
+      },
+      {
+        "publication_number": "WO2022085561A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-10-23",
+        "publication_date": "2022-04-28",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6751\u7530\u88fd\u4f5c\u6240",
+        "title": "Secondary battery, electronic device, and power tool",
+        "patent_id": "patent/WO2022085561A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2022085561A1%2Fen"
+      },
+      {
+        "publication_number": "US12259435B2",
+        "primary_language": "en",
+        "priority_date": "2021-02-19",
+        "publication_date": "2025-03-25",
+        "assignee_original": "Lilium Eaircraft Gmbh",
+        "title": "Battery management system for an electric air vehicle",
+        "patent_id": "patent/US12259435B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS12259435B2%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "WO2016170565A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-04-18",
+        "publication_date": "2016-10-27",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u30a2\u30c9\u30c6\u30c3\u30af\u30b9",
+        "title": "Unmanned flying body and control apparatus therefor",
+        "patent_id": "patent/WO2016170565A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2016170565A1%2Fen"
+      },
+      {
+        "publication_number": "DE102018126046A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-10-19",
+        "publication_date": "2020-04-23",
+        "assignee_original": "Vorwerk & Co. Interholding Gmbh",
+        "title": "Electrically operated cleaning device with an accumulator",
+        "patent_id": "patent/DE102018126046A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FDE102018126046A1%2Fen"
+      },
+      {
+        "publication_number": "WO2020204692A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-04-01",
+        "publication_date": "2020-10-08",
+        "assignee_original": "Universiti Putra Malaysia",
+        "title": "System and method for charging unmanned aerial vehicle",
+        "patent_id": "patent/WO2020204692A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2020204692A1%2Fen"
+      },
+      {
+        "publication_number": "WO2021024942A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-08-06",
+        "publication_date": "2021-02-11",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6751\u7530\u88fd\u4f5c\u6240",
+        "title": "Secondary battery, battery pack, electronic device, power tool, electrically powered aircraft, and electric vehicle",
+        "patent_id": "patent/WO2021024942A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2021024942A1%2Fen"
+      },
+      {
+        "publication_number": "EP3878613B1",
+        "primary_language": "en",
+        "priority_date": "2020-03-09",
+        "publication_date": "2024-06-26",
+        "assignee_original": "Braun GmbH",
+        "title": "Electrical shaver",
+        "patent_id": "patent/EP3878613B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3878613B1%2Fen"
+      },
+      {
+        "publication_number": "KR102163447B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-05-19",
+        "publication_date": "2020-10-12",
+        "assignee_original": "\uae40\uacbd\uc784",
+        "title": "Unmanned aerial vehicle with improved battery efficiency",
+        "patent_id": "patent/KR102163447B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102163447B1%2Fen"
+      },
+      {
+        "publication_number": "US12221008B2",
+        "primary_language": "en",
+        "priority_date": "2021-04-27",
+        "publication_date": "2025-02-11",
+        "assignee_original": "Beta Air, Llc",
+        "title": "System and method for state determination of a battery module configured for use in an electric aircraft",
+        "patent_id": "patent/US12221008B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS12221008B2%2Fen"
+      },
+      {
+        "publication_number": "US11340308B1",
+        "primary_language": "en",
+        "priority_date": "2021-04-27",
+        "publication_date": "2022-05-24",
+        "assignee_original": "Beta Air, Llc",
+        "title": "System and method for state determination of a battery module configured for used in an electric vehicle",
+        "patent_id": "patent/US11340308B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11340308B1%2Fen"
+      },
+      {
+        "publication_number": "US12291118B2",
+        "primary_language": "en",
+        "priority_date": "2021-10-30",
+        "publication_date": "2025-05-06",
+        "assignee_original": "Beta Air, Llc",
+        "title": "System and method for managing residual energy in a charging component",
+        "patent_id": "patent/US12291118B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS12291118B2%2Fen"
+      },
+      {
+        "publication_number": "US11648848B1",
+        "primary_language": "en",
+        "priority_date": "2021-10-30",
+        "publication_date": "2023-05-16",
+        "assignee_original": "Beta Air, Llc",
+        "title": "System and method for managing residual energy for an electric aircraft",
+        "patent_id": "patent/US11648848B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11648848B1%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "WO2017061066A1",
+      "primary_language": "en",
+      "publication_date": "2017-04-13",
+      "title": "Residual quantity measuring device, battery pack, electric power tool, electric-type aircraft, electric vehicle and power supply",
+      "patent_id": "patent/WO2017061066A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2017061066A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6264162B2",
+      "primary_language": "en",
+      "publication_date": "2018-01-24",
+      "title": "Charging device, charging control method, power storage device, power storage device, power system, and electric vehicle",
+      "patent_id": "patent/JP6264162B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6264162B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "EP3018791B1",
+      "primary_language": "en",
+      "publication_date": "2019-04-10",
+      "title": "Power storage device and power storage device control method",
+      "patent_id": "patent/EP3018791B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3018791B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CA2923375C",
+      "primary_language": "en",
+      "publication_date": "2020-08-25",
+      "title": "Power storage device and method of controlling power storage device",
+      "patent_id": "patent/CA2923375C/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCA2923375C%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6665826B2",
+      "primary_language": "en",
+      "publication_date": "2020-03-13",
+      "title": "Battery device",
+      "patent_id": "patent/JP6665826B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6665826B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5830971B2",
+      "primary_language": "en",
+      "publication_date": "2015-12-09",
+      "title": "Battery monitor circuit, power storage device, electric vehicle, and power system",
+      "patent_id": "patent/JP5830971B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5830971B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN103987564B",
+      "primary_language": "en",
+      "publication_date": "2017-03-01",
+      "title": "Electric energy storage device, electronic equipment, power system and electric vehicle",
+      "patent_id": "patent/CN103987564B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN103987564B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5794104B2",
+      "primary_language": "en",
+      "publication_date": "2015-10-14",
+      "title": "Battery pack, power storage system, electronic device, electric vehicle and power system",
+      "patent_id": "patent/JP5794104B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5794104B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2012239357A",
+      "primary_language": "en",
+      "publication_date": "2012-12-06",
+      "title": "Battery pack, electronic apparatus, electric power system and electric vehicle",
+      "patent_id": "patent/JP2012239357A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2012239357A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2014206803A",
+      "primary_language": "en",
+      "publication_date": "2014-10-30",
+      "title": "Power supply circuit, power supply system, and electric storage device",
+      "patent_id": "patent/JP2014206803A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2014206803A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2018016231A1",
+      "primary_language": "en",
+      "publication_date": "2018-01-25",
+      "title": "Cell device, electronic device, electrically driven vehicle, storage system, and control method",
+      "patent_id": "patent/WO2018016231A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2018016231A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20190296564A1",
+      "primary_language": "en",
+      "publication_date": "2019-09-26",
+      "title": "Battery pack, electronic device, and method of controlling battery pack",
+      "patent_id": "patent/US20190296564A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20190296564A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2013207834A",
+      "primary_language": "en",
+      "publication_date": "2013-10-07",
+      "title": "Measuring apparatus, measuring method, transmitter, battery pack, electronic apparatus, electric vehicle, power storage device, and electric power system",
+      "patent_id": "patent/JP2013207834A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2013207834A%2Fen"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "10387964174069557800",
+      "scholar_authors": "Ean",
+      "publication_date": "2016",
+      "title": "Real-time capacity monitoring for lithium polymer batteries",
+      "patent_id": "scholar/10387964174069557800",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F10387964174069557800"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "13419847354659645167",
+      "scholar_authors": "Aye et al.",
+      "publication_date": "2010",
+      "title": "Development of Constant Current Charge Controller for 3KW Wind Turbine",
+      "patent_id": "scholar/13419847354659645167",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F13419847354659645167"
+    }
+  ],
+  "legal_events": [
+    {
+      "date": "2017-05-31",
+      "code": "121",
+      "title": "Ep: the epo has been informed by wipo that ep was designated in this application",
+      "attributes": [
+        {
+          "label": "Ref document number",
+          "value": "16853225"
+        },
+        {
+          "label": "Country of ref document",
+          "value": "EP"
+        },
+        {
+          "label": "Kind code of ref document",
+          "value": "A1"
+        }
+      ]
+    },
+    {
+      "date": "2018-01-05",
+      "code": "ENP",
+      "title": "Entry into the national phase",
+      "attributes": [
+        {
+          "label": "Ref document number",
+          "value": "2017544170"
+        },
+        {
+          "label": "Country of ref document",
+          "value": "JP"
+        },
+        {
+          "label": "Kind code of ref document",
+          "value": "A"
+        }
+      ]
+    },
+    {
+      "date": "2018-04-06",
+      "code": "NENP",
+      "title": "Non-entry into the national phase",
+      "attributes": [
+        {
+          "label": "Ref country code",
+          "value": "DE"
+        }
+      ]
+    },
+    {
+      "date": "2018-10-31",
+      "code": "122",
+      "title": "Ep: pct application non-entry in european phase",
+      "attributes": [
+        {
+          "label": "Ref document number",
+          "value": "16853225"
+        },
+        {
+          "label": "Country of ref document",
+          "value": "EP"
+        },
+        {
+          "label": "Kind code of ref document",
+          "value": "A1"
+        }
+      ]
+    }
+  ],
+  "concepts": {
+    "match": [
+      {
+        "id": "238000006243",
+        "name": "chemical reaction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 44
+      },
+      {
+        "id": "230000010365",
+        "name": "information processing",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "230000004044",
+        "name": "response",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "238000005516",
+        "name": "engineering process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 33
+      },
+      {
+        "id": "238000010248",
+        "name": "power generation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 16
+      },
+      {
+        "id": "238000000034",
+        "name": "method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 15
+      },
+      {
+        "id": "238000010586",
+        "name": "diagram",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 10
+      },
+      {
+        "id": "238000005259",
+        "name": "measurement",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "238000004891",
+        "name": "communication",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "238000001514",
+        "name": "detection method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "238000007599",
+        "name": "discharging",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "230000005484",
+        "name": "gravity",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "HBBGRARXTFLTSG-UHFFFAOYSA-N",
+        "name": "Lithium ion",
+        "domain": "Chemical compound",
+        "smiles": "[Li+]",
+        "inchi_key": "HBBGRARXTFLTSG-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "229910001416",
+        "name": "lithium ion",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "230000006870",
+        "name": "function",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "238000012545",
+        "name": "processing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000003990",
+        "name": "capacitor",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "230000008859",
+        "name": "change",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000000463",
+        "name": "material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "230000005540",
+        "name": "biological transmission",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000004364",
+        "name": "calculation method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000000694",
+        "name": "effects",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000000446",
+        "name": "fuel",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000005001",
+        "name": "laminate film",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000004048",
+        "name": "modification",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000012986",
+        "name": "modification",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000008569",
+        "name": "process",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000001133",
+        "name": "acceleration",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000008901",
+        "name": "benefit",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000008033",
+        "name": "biological extinction",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000007423",
+        "name": "decrease",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000005265",
+        "name": "energy consumption",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000010354",
+        "name": "integration",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000004973",
+        "name": "liquid crystal related substance",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000007246",
+        "name": "mechanism",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000013021",
+        "name": "overheating",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000013139",
+        "name": "quantization",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000001172",
+        "name": "regenerating effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000005070",
+        "name": "sampling",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000005406",
+        "name": "washing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+        "name": "water",
+        "domain": "Substances",
+        "smiles": "O",
+        "inchi_key": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      }
+    ]
+  }
+}

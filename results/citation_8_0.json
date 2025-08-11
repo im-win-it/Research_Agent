@@ -1,0 +1,827 @@
+{
+  "search_metadata": {
+    "id": "6894656065f701a4149b5ec3",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/9b508828419ebcff/6894656065f701a4149b5ec3.json",
+    "created_at": "2025-08-07 08:35:44 UTC",
+    "processed_at": "2025-08-07 08:35:44 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/JP2007335156A/en",
+    "raw_html_file": "https://serpapi.com/searches/9b508828419ebcff/6894656065f701a4149b5ec3.html",
+    "total_time_taken": 1.15
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/JP2007335156A/en"
+  },
+  "title": "Electricity storage element",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/1e/d7/18/dc40096d1bbc1c/JP2007335156A.pdf",
+  "publication_number": "JP2007335156A",
+  "country": "Japan",
+  "prior_art_keywords": [
+    "foil",
+    "current collector",
+    "plate",
+    "side joint",
+    "collector plate"
+  ],
+  "prior_art_date": "2006-06-13",
+  "application_number": "JP2006163627A",
+  "inventors": [
+    {
+      "name": "Yoshinori Mita",
+      "link": "https://patents.google.com/?inventor=Yoshinori+Mita",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Yoshinori+Mita"
+    },
+    {
+      "name": "\u7fa9\u8a13 \u4e09\u7530",
+      "link": "https://patents.google.com/?inventor=%E7%BE%A9%E8%A8%93+%E4%B8%89%E7%94%B0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E7%BE%A9%E8%A8%93+%E4%B8%89%E7%94%B0"
+    },
+    {
+      "name": "Takanori Aiba",
+      "link": "https://patents.google.com/?inventor=Takanori+Aiba",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Takanori+Aiba"
+    },
+    {
+      "name": "\u9686\u5178 \u76f8\u5834",
+      "link": "https://patents.google.com/?inventor=%E9%9A%86%E5%85%B8+%E7%9B%B8%E5%A0%B4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E9%9A%86%E5%85%B8+%E7%9B%B8%E5%A0%B4"
+    }
+  ],
+  "assignees": [
+    "Honda Motor Co Ltd"
+  ],
+  "priority_date": "2006-06-13",
+  "filing_date": "2006-06-13",
+  "publication_date": "2007-12-27",
+  "worldwide_applications": {
+    "2006": [
+      {
+        "filing_date": "2006-06-13",
+        "country_code": "JP",
+        "application_number": "JP2006163627A",
+        "document_id": "patent/JP2007335156A/en",
+        "legal_status_cat": "active",
+        "legal_status": "Pending",
+        "this_app": true
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2006-06-13",
+      "title": "Application filed by Honda Motor Co Ltd",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "Honda Motor Co Ltd"
+    },
+    {
+      "date": "2006-06-13",
+      "title": "Priority to JP2006163627A",
+      "type": "priority",
+      "critical": true,
+      "document_id": "patent/JP2007335156A/en"
+    },
+    {
+      "date": "2007-12-27",
+      "title": "Publication of JP2007335156A",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/JP2007335156A/en"
+    },
+    {
+      "date": "Status",
+      "title": "Pending",
+      "type": "legal-status",
+      "critical": true,
+      "current": true
+    }
+  ],
+  "external_links": [
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=JP&NR=2007335156A&KC=A&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/JP/2006163627/1"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/JP2007335156A"
+    }
+  ],
+  "images": [
+    "https://patentimages.storage.googleapis.com/c5/67/0b/fe6c77954165e5/2007335156-3.png",
+    "https://patentimages.storage.googleapis.com/58/b5/e4/43837bdd909aa2/2007335156-4.png",
+    "https://patentimages.storage.googleapis.com/2a/a9/03/974c4c88f500e4/2007335156-5.png",
+    "https://patentimages.storage.googleapis.com/05/b5/db/428e2b3479456e/2007335156-6.png",
+    "https://patentimages.storage.googleapis.com/fb/2b/6b/e1228382016083/2007335156-7.png",
+    "https://patentimages.storage.googleapis.com/32/59/ab/f44638fb3bdd7c/2007335156-8.png",
+    "https://patentimages.storage.googleapis.com/b2/56/ea/8efabb52876256/2007335156-9.png",
+    "https://patentimages.storage.googleapis.com/e3/9a/29/14bc6927d62632/2007335156-10.png",
+    "https://patentimages.storage.googleapis.com/76/cd/cb/14a649ef8eb6d2/2007335156-11.png",
+    "https://patentimages.storage.googleapis.com/64/23/37/18c1be5a2f4f97/2007335156-12.png",
+    "https://patentimages.storage.googleapis.com/eb/63/81/ec5a3e63075ad0/2007335156-13.png",
+    "https://patentimages.storage.googleapis.com/41/a5/21/0bf1df6f0f742f/2007335156-14.png"
+  ],
+  "classifications": [
+    {
+      "code": "Y02E60/10",
+      "description": "Energy storage using batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    }
+  ],
+  "abstract": "A power storage element capable of stably welding a current collector plate and a current collector foil.  SOLUTION: A wound body 8 in which a positive electrode portion and a negative electrode portion are arranged so as to sandwich a separator, and a plurality of current collector foils 11 drawn from each of the positive electrode portion and the negative electrode portion are covered. In the electricity storage device having the current collector plate 9 arranged and welded to the plurality of current collector foils 11, the plurality of current collector foils 11 are provided with a plurality of slits 17 provided at an end facing the current collector plate, and a plurality of slits. 17 and a foil side joint 18 that is bent along the current collector plate 9 and welded to the current collector plate 9 at an end portion sandwiched between the current collector plate 9 and the current collector plate 9.  [Selection] Figure 4",
+  "abstract_original": "\u3010\u8ab2\u984c\u3011\u96c6\u96fb\u677f\u3068\u96c6\u96fb\u7b94\u3068\u306e\u6eb6\u63a5\u304c\u5b89\u5b9a\u3057\u3066\u3067\u304d\u308b\u84c4\u96fb\u7d20\u5b50\u3092\u63d0\u4f9b\u3059\u308b\u3002\u3010\u89e3\u6c7a\u624b\u6bb5\u3011\u6b63\u96fb\u6975\u90e8\u3068\u8ca0\u96fb\u6975\u90e8\u3068\u304c\u30bb\u30d1\u30ec\u30fc\u30bf\u3092\u631f\u3080\u3088\u3046\u306b\u914d\u7f6e\u3055\u308c\u3066\u306a\u308b\u6372\u56de\u4f53\uff18\u3068\u3001\u6b63\u96fb\u6975\u90e8\u3068\u8ca0\u96fb\u6975\u90e8\u305d\u308c\u305e\u308c\u304b\u3089\u5f15\u304d\u51fa\u3055\u308c\u305f\u8907\u6570\u5c64\u306e\u96c6\u96fb\u7b94\uff11\uff11\u3092\u8986\u3046\u3088\u3046\u306b\u914d\u7f6e\u3057\u3066\u6eb6\u63a5\u63a5\u7d9a\u3059\u308b\u96c6\u96fb\u677f\uff19\u3068\u3092\u6709\u3059\u308b\u84c4\u96fb\u7d20\u5b50\u306b\u304a\u3044\u3066\u3001\u8907\u6570\u5c64\u306e\u96c6\u96fb\u7b94\uff11\uff11\u306f\u3001\u96c6\u96fb\u677f\u306b\u9762\u3059\u308b\u7aef\u90e8\u306b\u8a2d\u3051\u3089\u308c\u305f\u8907\u6570\u6761\u306e\u5207\u308c\u8fbc\u307f\uff11\uff17\u3068\u3001\u8907\u6570\u6761\u306e\u5207\u308c\u8fbc\u307f\uff11\uff17\u306b\u631f\u307e\u308c\u305f\u7aef\u90e8\u306b\u304a\u3044\u3066\u3001\u96c6\u96fb\u677f\uff19\u306b\u6cbf\u3046\u3088\u3046\u306b\u66f2\u3052\u3089\u308c\u3001\u96c6\u96fb\u677f\uff19\u306b\u6eb6\u63a5\u63a5\u5408\u3055\u308c\u305f\u7b94\u5074\u63a5\u5408\u90e8\uff11\uff18\u3068\u3092\u6709\u3059\u308b\u3002\u3010\u9078\u629e\u56f3\u3011\u56f3\uff14",
+  "description_link": "https://serpapi.com/searches/6894656065f701a4149b5ec3/google_patents_details/description.html",
+  "claims": [
+    "\u6b63\u96fb\u6975\u90e8\u3068\u8ca0\u96fb\u6975\u90e8\u3068\u304c\u30bb\u30d1\u30ec\u30fc\u30bf\u3092\u631f\u3080\u3088\u3046\u306b\u914d\u7f6e\u3055\u308c\u3066\u306a\u308b\u6372\u56de\u4f53\u307e\u305f\u306f\u7a4d\u5c64\u4f53\u3068\u3001\u524d\u8a18\u6b63\u96fb\u6975\u90e8\u3068\u524d\u8a18\u8ca0\u96fb\u6975\u90e8\u305d\u308c\u305e\u308c\u304b\u3089\u5f15\u304d\u51fa\u3055\u308c\u305f\u8907\u6570\u5c64\u306e\u96c6\u96fb\u7b94\u3092\u8986\u3046\u3088\u3046\u306b\u914d\u7f6e\u3057\u3066\u6eb6\u63a5\u63a5\u7d9a\u3059\u308b\u96c6\u96fb\u677f\u3068\u3092\u6709\u3059\u308b\u84c4\u96fb\u7d20\u5b50\u306b\u304a\u3044\u3066\u3001\n  \u524d\u8a18\u8907\u6570\u5c64\u306e\u96c6\u96fb\u7b94\u306f\u3001\n  \u524d\u8a18\u96c6\u96fb\u677f\u306b\u9762\u3059\u308b\u7aef\u90e8\u306b\u8a2d\u3051\u3089\u308c\u305f\u8907\u6570\u6761\u306e\u5207\u308c\u8fbc\u307f\u3068\u3001\n  \u524d\u8a18\u8907\u6570\u6761\u306e\u5207\u308c\u8fbc\u307f\u306b\u631f\u307e\u308c\u305f\u524d\u8a18\u7aef\u90e8\u306b\u304a\u3044\u3066\u3001\u524d\u8a18\u96c6\u96fb\u677f\u306b\u6cbf\u3046\u3088\u3046\u306b\u66f2\u3052\u3089\u308c\u3001\u524d\u8a18\u96c6\u96fb\u677f\u306b\u6eb6\u63a5\u63a5\u5408\u3055\u308c\u305f\u7b94\u5074\u63a5\u5408\u90e8\u3068\u3092\u6709\u3059\u308b\u3053\u3068\u3092\u7279\u5fb4\u3068\u3059\u308b\u84c4\u96fb\u7d20\u5b50\u3002\nA wound body or laminated body in which a positive electrode part and a negative electrode part are arranged so as to sandwich a separator, and a plurality of layers of current collector foils drawn from the positive electrode part and the negative electrode part, respectively. In a storage element having a current collector plate that is arranged and welded,  The multiple layers of current collector foil are:  A plurality of notches provided at an end facing the current collector plate;  A power storage element, comprising: a foil side joint portion bent at the end portion sandwiched between the plurality of slits and bent along the current collector plate and welded to the current collector plate.",
+    "\u524d\u8a18\u5207\u308c\u8fbc\u307f\u306e\u6df1\u3055\u306f\u3001\u524d\u8a18\u8907\u6570\u5c64\u306e\u96c6\u96fb\u7b94\u306e\u7a4d\u5c64\u30d4\u30c3\u30c1\u4ee5\u4e0a\u3067\u3042\u308a\u3001\n  \u524d\u8a18\u8907\u6570\u5c64\u6bce\u306e\u524d\u8a18\u7b94\u5074\u63a5\u5408\u90e8\u304c\u4e92\u3044\u306b\u91cd\u306a\u3063\u3066\u3044\u308b\u3053\u3068\u3092\u7279\u5fb4\u3068\u3059\u308b\u8acb\u6c42\u9805\uff11\u306b\u8a18\u8f09\u306e\u84c4\u96fb\u7d20\u5b50\u3002\nThe depth of the cut is not less than the stacking pitch of the current collector foils of the plurality of layers,  The electric storage element according to claim 1, wherein the foil-side joint portions of the plurality of layers overlap each other.",
+    "\u524d\u8a18\u96c6\u96fb\u677f\u306f\u3001\n  \u57fa\u677f\u3068\u3001\n  \u5e95\u9762\u304c\u524d\u8a18\u57fa\u677f\u306e\u5e95\u9762\u304b\u3089\u524d\u8a18\u7a4d\u5c64\u30d4\u30c3\u30c1\u4ee5\u4e0a\u4f4e\u304f\u3001\u524d\u8a18\u7b94\u5074\u63a5\u5408\u90e8\u3068\u6eb6\u63a5\u63a5\u5408\u3059\u308b\u677f\u5074\u63a5\u5408\u90e8\u3068\u3092\u6709\u3059\u308b\u3053\u3068\u3092\u7279\u5fb4\u3068\u3059\u308b\u8acb\u6c42\u9805\uff12\u306b\u8a18\u8f09\u306e\u84c4\u96fb\u7d20\u5b50\u3002\nThe current collector plate is  A substrate,  The electric storage element according to claim 2, wherein a bottom surface is lower than the stacking pitch from the bottom surface of the substrate by at least the plate-side joint portion that is welded to the foil side joint portion.",
+    "\u524d\u8a18\u677f\u5074\u63a5\u5408\u90e8\u306e\u5e45\u306f\u3001\u524d\u8a18\u7b94\u5074\u63a5\u5408\u90e8\u306e\u5e45\u3068\u524d\u8a18\u7b94\u5074\u63a5\u5408\u90e8\u306e\u4e21\u5074\u306e\u5207\u308c\u8fbc\u307f\u306e\u5e45\u3068\u306e\u548c\u3088\u308a\u72ed\u3044\u304b\u7b49\u3057\u3044\u3053\u3068\u3092\u7279\u5fb4\u3068\u3059\u308b\u8acb\u6c42\u9805\uff13\u306b\u8a18\u8f09\u306e\u84c4\u96fb\u7d20\u5b50\u3002\n\n\u00a0\u00a04. The power storage device according to claim 3, wherein the width of the plate-side bonding portion is smaller than or equal to the sum of the width of the foil-side bonding portion and the width of notches on both sides of the foil-side bonding portion."
+  ],
+  "priority_applications": [
+    {
+      "application_number": "JP2006163627A",
+      "representative_publication": "JP2007335156A",
+      "primary_language": "en",
+      "priority_date": "2006-06-13",
+      "filing_date": "2006-06-13",
+      "title": "Electricity storage element"
+    }
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "JP2006163627A",
+      "representative_publication": "JP2007335156A",
+      "primary_language": "en",
+      "priority_date": "2006-06-13",
+      "filing_date": "2006-06-13",
+      "title": "Electricity storage element"
+    }
+  ],
+  "family_id": "38934430",
+  "cited_by": {
+    "original": [
+      {
+        "publication_number": "JP2010161244A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-01-08",
+        "publication_date": "2010-07-22",
+        "assignee_original": "Fdk Corp",
+        "title": "Electric storage device and method of manufacturing the same",
+        "patent_id": "patent/JP2010161244A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2010161244A%2Fen"
+      },
+      {
+        "publication_number": "JP2011054378A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-09-01",
+        "publication_date": "2011-03-17",
+        "assignee_original": "Hitachi Vehicle Energy Ltd",
+        "title": "Nonaqueous electrolyte secondary battery",
+        "patent_id": "patent/JP2011054378A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2011054378A%2Fen"
+      },
+      {
+        "publication_number": "WO2012023289A1",
+        "primary_language": "en",
+        "priority_date": "2010-08-18",
+        "publication_date": "2012-02-23",
+        "assignee_original": "\u65e5\u672c\u30b1\u30df\u30b3\u30f3\u682a\u5f0f\u4f1a\u793e",
+        "title": "Capacitor, and method and program for manufacturing same",
+        "patent_id": "patent/WO2012023289A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2012023289A1%2Fen"
+      },
+      {
+        "publication_number": "JP2012104621A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2010-11-09",
+        "publication_date": "2012-05-31",
+        "assignee_original": "Nippon Chemicon Corp",
+        "title": "Capacitor and manufacturing method thereof",
+        "patent_id": "patent/JP2012104621A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2012104621A%2Fen"
+      },
+      {
+        "publication_number": "JP2012104620A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2010-11-09",
+        "publication_date": "2012-05-31",
+        "assignee_original": "Nippon Chemicon Corp",
+        "title": "Capacitor and manufacturing method thereof",
+        "patent_id": "patent/JP2012104620A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2012104620A%2Fen"
+      },
+      {
+        "publication_number": "JP2012104622A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2010-11-09",
+        "publication_date": "2012-05-31",
+        "assignee_original": "Nippon Chemicon Corp",
+        "title": "Capacitor and manufacturing method thereof",
+        "patent_id": "patent/JP2012104622A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2012104622A%2Fen"
+      },
+      {
+        "publication_number": "JP2012104623A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2010-11-09",
+        "publication_date": "2012-05-31",
+        "assignee_original": "Nippon Chemicon Corp",
+        "title": "Capacitor and manufacturing method thereof",
+        "patent_id": "patent/JP2012104623A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2012104623A%2Fen"
+      },
+      {
+        "publication_number": "KR101159652B1",
+        "primary_language": "en",
+        "priority_date": "2011-03-28",
+        "publication_date": "2012-06-26",
+        "assignee_original": "\uc5d8\uc5d0\uc2a4\uc5e0\ud2b8\ub860 \uc8fc\uc2dd\ud68c\uc0ac",
+        "title": "Ultra-capacitor improved in electrolyte impregnation property and internal terminal structure for the same",
+        "patent_id": "patent/KR101159652B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101159652B1%2Fen"
+      },
+      {
+        "publication_number": "JP2012174886A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-02-22",
+        "publication_date": "2012-09-10",
+        "assignee_original": "Nippon Chemicon Corp",
+        "title": "Capacitor and terminal connection method thereof",
+        "patent_id": "patent/JP2012174886A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2012174886A%2Fen"
+      },
+      {
+        "publication_number": "JP2012178235A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-02-25",
+        "publication_date": "2012-09-13",
+        "assignee_original": "Hitachi Vehicle Energy Ltd",
+        "title": "Secondary battery",
+        "patent_id": "patent/JP2012178235A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2012178235A%2Fen"
+      },
+      {
+        "publication_number": "WO2013001821A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-06-28",
+        "publication_date": "2013-01-03",
+        "assignee_original": "\u65e5\u672c\u30b1\u30df\u30b3\u30f3\u682a\u5f0f\u4f1a\u793e",
+        "title": "Electricity storage device and method for manufacturing electricity storage device",
+        "patent_id": "patent/WO2013001821A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2013001821A1%2Fen"
+      },
+      {
+        "publication_number": "JP2013042048A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-08-18",
+        "publication_date": "2013-02-28",
+        "assignee_original": "Nippon Chemicon Corp",
+        "title": "Capacitor and manufacturing method of the same",
+        "patent_id": "patent/JP2013042048A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2013042048A%2Fen"
+      },
+      {
+        "publication_number": "JP2013207026A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-03-28",
+        "publication_date": "2013-10-07",
+        "assignee_original": "Panasonic Corp",
+        "title": "Capacitor and capacitor module using the same",
+        "patent_id": "patent/JP2013207026A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2013207026A%2Fen"
+      },
+      {
+        "publication_number": "US9287059B2",
+        "primary_language": "en",
+        "priority_date": "2011-12-15",
+        "publication_date": "2016-03-15",
+        "assignee_original": "Panasonic Intellectual Property Management Co., Ltd.",
+        "title": "Electric storage device and method of manufacture thereof",
+        "patent_id": "patent/US9287059B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9287059B2%2Fen"
+      },
+      {
+        "publication_number": "JP2016115434A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2014-12-11",
+        "publication_date": "2016-06-23",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\uff27\uff53\u30e6\u30a2\u30b5",
+        "title": "Power storage element",
+        "patent_id": "patent/JP2016115434A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2016115434A%2Fen"
+      },
+      {
+        "publication_number": "US9672985B2",
+        "primary_language": "en",
+        "priority_date": "2010-11-09",
+        "publication_date": "2017-06-06",
+        "assignee_original": "Nippon Chemi-Con Corporation",
+        "title": "Capacitor and method for manufacturing the same",
+        "patent_id": "patent/US9672985B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9672985B2%2Fen"
+      },
+      {
+        "publication_number": "JP2018507541A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-01-14",
+        "publication_date": "2018-03-15",
+        "assignee_original": "\u30a8\u30eb \u30a8\u30b9 \u30a8\u30e0\u30c8\u30ed\u30f3 \u30ea\u30df\u30c6\u30c3\u30c9\uff2c\uff33 \uff2d\uff54\uff52\uff4f\uff4e \uff2c\uff54\uff44\uff0e",
+        "title": "Electrical energy storage device with improved internal terminal coupling structure",
+        "patent_id": "patent/JP2018507541A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2018507541A%2Fen"
+      },
+      {
+        "publication_number": "WO2019185652A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-03-27",
+        "publication_date": "2019-10-03",
+        "assignee_original": "Tdk Electronics Ag",
+        "title": "Capacitor and method for producing a capacitor",
+        "patent_id": "patent/WO2019185652A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2019185652A1%2Fen"
+      },
+      {
+        "publication_number": "WO2021020117A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-07-30",
+        "publication_date": "2021-02-04",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6751\u7530\u88fd\u4f5c\u6240",
+        "title": "Secondary battery, battery pack, electronic apparatus, power tool, electric aircraft, and electric vehicle",
+        "patent_id": "patent/WO2021020117A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2021020117A1%2Fen"
+      },
+      {
+        "publication_number": "JPWO2021020139A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-07-30",
+        "publication_date": "2021-02-04",
+        "patent_id": "patent/JPWO2021020139A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPWO2021020139A1%2Fen"
+      },
+      {
+        "publication_number": "WO2021020119A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-07-30",
+        "publication_date": "2021-02-04",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6751\u7530\u88fd\u4f5c\u6240",
+        "title": "Secondary battery, battery pack, electronic device, electrically-powered tool, electrically-powered aircraft, and electrically-powered vehicle",
+        "patent_id": "patent/WO2021020119A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2021020119A1%2Fen"
+      },
+      {
+        "publication_number": "WO2021149555A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-01-23",
+        "publication_date": "2021-07-29",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6751\u7530\u88fd\u4f5c\u6240",
+        "title": "Secondary battery, electronic device, and electric tool",
+        "patent_id": "patent/WO2021149555A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2021149555A1%2Fen"
+      },
+      {
+        "publication_number": "WO2021153230A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-01-31",
+        "publication_date": "2021-08-05",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6751\u7530\u88fd\u4f5c\u6240",
+        "title": "Secondary battery, electronic device, and electric tool",
+        "patent_id": "patent/WO2021153230A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2021153230A1%2Fen"
+      },
+      {
+        "publication_number": "WO2021166546A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-02-17",
+        "publication_date": "2021-08-26",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6751\u7530\u88fd\u4f5c\u6240",
+        "title": "Secondary battery, electronic apparatus, and power tool",
+        "patent_id": "patent/WO2021166546A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2021166546A1%2Fen"
+      },
+      {
+        "publication_number": "WO2022071079A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-09-30",
+        "publication_date": "2022-04-07",
+        "assignee_original": "\u65e5\u672c\u30b1\u30df\u30b3\u30f3\u682a\u5f0f\u4f1a\u793e",
+        "title": "Storage cell and method for manufacturing same",
+        "patent_id": "patent/WO2022071079A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2022071079A1%2Fen"
+      },
+      {
+        "publication_number": "WO2022163482A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-01-29",
+        "publication_date": "2022-08-04",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6751\u7530\u88fd\u4f5c\u6240",
+        "title": "Secondary battery, electronic device, and electric tool",
+        "patent_id": "patent/WO2022163482A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2022163482A1%2Fen"
+      },
+      {
+        "publication_number": "WO2022163480A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-01-26",
+        "publication_date": "2022-08-04",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6751\u7530\u88fd\u4f5c\u6240",
+        "title": "Secondary battery, electronic device, and electric tool",
+        "patent_id": "patent/WO2022163480A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2022163480A1%2Fen"
+      },
+      {
+        "publication_number": "JPWO2022168622A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-02-02",
+        "publication_date": "2022-08-11",
+        "patent_id": "patent/JPWO2022168622A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPWO2022168622A1%2Fen"
+      },
+      {
+        "publication_number": "KR20220118897A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-02-19",
+        "publication_date": "2022-08-26",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc5d8\uc9c0\uc5d0\ub108\uc9c0\uc194\ub8e8\uc158",
+        "title": "Electrode Assembly and Method for Manufacturing the same, Cylindrical battery cell including the Electrode Assembly, and Battery pack and Vehicle including the Cylindrical batter Cell",
+        "patent_id": "patent/KR20220118897A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20220118897A%2Fen"
+      },
+      {
+        "publication_number": "US20220393253A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-03-19",
+        "publication_date": "2022-12-08",
+        "assignee_original": "Murata Manufacturing Co., Ltd.",
+        "title": "Secondary battery, electronic device, and power tool",
+        "patent_id": "patent/US20220393253A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20220393253A1%2Fen"
+      },
+      {
+        "publication_number": "WO2023286600A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-07-14",
+        "publication_date": "2023-01-19",
+        "assignee_original": "\u4e09\u6d0b\u96fb\u6a5f\u682a\u5f0f\u4f1a\u793e",
+        "title": "Cylindrical battery and method for manufacturing cylindrical battery",
+        "patent_id": "patent/WO2023286600A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2023286600A1%2Fen"
+      },
+      {
+        "publication_number": "WO2023075520A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-10-29",
+        "publication_date": "2023-05-04",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc5d8\uc9c0\uc5d0\ub108\uc9c0\uc194\ub8e8\uc158",
+        "title": "Cylindrical secondary battery comprising improved current collector plate, and battery pack and vehicle including same",
+        "patent_id": "patent/WO2023075520A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2023075520A1%2Fen"
+      },
+      {
+        "publication_number": "US11646164B2",
+        "primary_language": "en",
+        "priority_date": "2018-03-27",
+        "publication_date": "2023-05-09",
+        "assignee_original": "Tdk Electronics Ag",
+        "title": "Capacitor and method for producing a capacitor",
+        "patent_id": "patent/US11646164B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11646164B2%2Fen"
+      },
+      {
+        "publication_number": "JP2023523913A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-02-19",
+        "publication_date": "2023-06-08",
+        "assignee_original": "\u30a8\u30eb\u30b8\u30fc \u30a8\u30ca\u30b8\u30fc \u30bd\u30ea\u30e5\u30fc\u30b7\u30e7\u30f3 \u30ea\u30df\u30c6\u30c3\u30c9",
+        "title": "Electrode assembly and manufacturing method thereof, cylindrical battery cell including electrode assembly, and battery pack and automobile including cylindrical battery cell",
+        "patent_id": "patent/JP2023523913A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2023523913A%2Fen"
+      },
+      {
+        "publication_number": "WO2023145680A1",
+        "primary_language": "en",
+        "priority_date": "2022-01-28",
+        "publication_date": "2023-08-03",
+        "assignee_original": "\u30d1\u30ca\u30bd\u30cb\u30c3\u30af\u30a8\u30ca\u30b8\u30fc\u682a\u5f0f\u4f1a\u793e",
+        "title": "Battery and current collector",
+        "patent_id": "patent/WO2023145680A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2023145680A1%2Fen"
+      },
+      {
+        "publication_number": "JP2024503459A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-11-24",
+        "publication_date": "2024-01-25",
+        "assignee_original": "\u30a8\u30eb\u30b8\u30fc \u30a8\u30ca\u30b8\u30fc \u30bd\u30ea\u30e5\u30fc\u30b7\u30e7\u30f3 \u30ea\u30df\u30c6\u30c3\u30c9",
+        "title": "Electrode assembly, method and apparatus for manufacturing the same, cylindrical battery including the electrode assembly, battery pack and automobile including the same",
+        "patent_id": "patent/JP2024503459A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2024503459A%2Fen"
+      },
+      {
+        "publication_number": "EP4318699A2",
+        "primary_language": "en",
+        "priority_date": "2021-01-19",
+        "publication_date": "2024-02-07",
+        "assignee_original": "LG Energy Solution, Ltd.",
+        "title": "Electrode assembly, battery, battery pack and vehicle",
+        "patent_id": "patent/EP4318699A2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP4318699A2%2Fen"
+      },
+      {
+        "publication_number": "JP2024506306A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-10-22",
+        "publication_date": "2024-02-13",
+        "assignee_original": "\u30a8\u30eb\u30b8\u30fc \u30a8\u30ca\u30b8\u30fc \u30bd\u30ea\u30e5\u30fc\u30b7\u30e7\u30f3 \u30ea\u30df\u30c6\u30c3\u30c9",
+        "title": "Electrode assembly, battery, battery pack including the same, and automobile",
+        "patent_id": "patent/JP2024506306A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2024506306A%2Fen"
+      },
+      {
+        "publication_number": "WO2024070516A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2022-09-29",
+        "publication_date": "2024-04-04",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6751\u7530\u88fd\u4f5c\u6240",
+        "title": "Secondary battery and method for manufacturing same, and battery pack",
+        "patent_id": "patent/WO2024070516A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2024070516A1%2Fen"
+      },
+      {
+        "publication_number": "US12374762B2",
+        "primary_language": "en",
+        "priority_date": "2021-10-29",
+        "publication_date": "2025-07-29",
+        "assignee_original": "Lg Energy Solution, Ltd.",
+        "title": "Cylindrical secondary battery comprising improved current collector plate, battery pack and vehicle including the same",
+        "patent_id": "patent/US12374762B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS12374762B2%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "JP2007335156A",
+      "primary_language": "en",
+      "publication_date": "2007-12-27",
+      "title": "Electricity storage element",
+      "patent_id": "patent/JP2007335156A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2007335156A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR101351654B1",
+      "primary_language": "en",
+      "publication_date": "2014-01-15",
+      "title": "Electrode unit and method of manufacturing the same, secondary battery having the same",
+      "patent_id": "patent/KR101351654B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101351654B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "EP3073542B1",
+      "primary_language": "en",
+      "publication_date": "2018-11-14",
+      "title": "Pouch type secondary battery and method for manufacturing same",
+      "patent_id": "patent/EP3073542B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3073542B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5408292B2",
+      "primary_language": "en",
+      "publication_date": "2014-02-05",
+      "title": "Power storage device",
+      "patent_id": "patent/JP5408292B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5408292B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2018055858A1",
+      "primary_language": "en",
+      "publication_date": "2018-03-29",
+      "title": "Electricity storage device and method for manufacturing electricity storage device",
+      "patent_id": "patent/WO2018055858A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2018055858A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5333617B2",
+      "primary_language": "en",
+      "publication_date": "2013-11-06",
+      "title": "Electrode storage separator, power storage device, and vehicle",
+      "patent_id": "patent/JP5333617B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5333617B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5691959B2",
+      "primary_language": "en",
+      "publication_date": "2015-04-01",
+      "title": "Secondary battery electrode assembly, secondary battery and vehicle",
+      "patent_id": "patent/JP5691959B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5691959B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2007335150A",
+      "primary_language": "en",
+      "publication_date": "2007-12-27",
+      "title": "Electricity storage element",
+      "patent_id": "patent/JP2007335150A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2007335150A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102689862B1",
+      "primary_language": "en",
+      "publication_date": "2024-07-31",
+      "title": "Secondary battery",
+      "patent_id": "patent/KR102689862B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102689862B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2019061925A",
+      "primary_language": "en",
+      "publication_date": "2019-04-18",
+      "title": "Secondary battery",
+      "patent_id": "patent/JP2019061925A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2019061925A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR101147241B1",
+      "primary_language": "en",
+      "publication_date": "2012-05-18",
+      "title": "Electrode assembly, rechargeable battery, and fabricating methode of electrode used thereof",
+      "patent_id": "patent/KR101147241B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101147241B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2014141640A1",
+      "primary_language": "en",
+      "publication_date": "2014-09-18",
+      "title": "Laminate exterior cell",
+      "patent_id": "patent/WO2014141640A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2014141640A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5229440B2",
+      "primary_language": "en",
+      "publication_date": "2013-07-03",
+      "title": "Electrochemical devices",
+      "patent_id": "patent/JP5229440B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5229440B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2013243083A",
+      "primary_language": "en",
+      "publication_date": "2013-12-05",
+      "title": "Power storage device and secondary battery",
+      "patent_id": "patent/JP2013243083A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2013243083A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2017076576A",
+      "primary_language": "en",
+      "publication_date": "2017-04-20",
+      "title": "Battery cell and manufacturing method for the same",
+      "patent_id": "patent/JP2017076576A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2017076576A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2007335814A",
+      "primary_language": "en",
+      "publication_date": "2007-12-27",
+      "title": "Electricity storage element",
+      "patent_id": "patent/JP2007335814A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2007335814A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6274461B2",
+      "primary_language": "en",
+      "publication_date": "2018-02-07",
+      "title": "Electrochemical cell and method for producing electrochemical cell",
+      "patent_id": "patent/JP6274461B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6274461B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2011014493A",
+      "primary_language": "en",
+      "publication_date": "2011-01-20",
+      "title": "Battery",
+      "patent_id": "patent/JP2011014493A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2011014493A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5724956B2",
+      "primary_language": "en",
+      "publication_date": "2015-05-27",
+      "title": "Power storage device",
+      "patent_id": "patent/JP5724956B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5724956B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP7010904B2",
+      "primary_language": "en",
+      "publication_date": "2022-02-10",
+      "title": "Manufacturing method of power storage element",
+      "patent_id": "patent/JP7010904B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP7010904B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2019207768A",
+      "primary_language": "en",
+      "publication_date": "2019-12-05",
+      "title": "Power storage device, and manufacturing method of power storage device",
+      "patent_id": "patent/JP2019207768A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2019207768A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102765366B1",
+      "primary_language": "en",
+      "publication_date": "2025-02-11",
+      "title": "Secondary battery and method of manufacturing the same",
+      "patent_id": "patent/KR102765366B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102765366B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6340925B2",
+      "primary_language": "en",
+      "publication_date": "2018-06-13",
+      "title": "Power storage device",
+      "patent_id": "patent/JP6340925B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6340925B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5878307B2",
+      "primary_language": "en",
+      "publication_date": "2016-03-08",
+      "title": "Battery and battery manufacturing method",
+      "patent_id": "patent/JP5878307B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5878307B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20250014960A",
+      "primary_language": "en",
+      "publication_date": "2025-02-03",
+      "title": "Pouch type secondary battery and manufacturing method thereof",
+      "patent_id": "patent/KR20250014960A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20250014960A%2Fen"
+    }
+  ]
+}

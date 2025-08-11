@@ -1,0 +1,3287 @@
+{
+  "search_metadata": {
+    "id": "6894654303b1361717bef5cb",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/ba0bea2002b92c2d/6894654303b1361717bef5cb.json",
+    "created_at": "2025-08-07 08:35:15 UTC",
+    "processed_at": "2025-08-07 08:35:15 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/WO2015185129A1/en",
+    "raw_html_file": "https://serpapi.com/searches/ba0bea2002b92c2d/6894654303b1361717bef5cb.html",
+    "total_time_taken": 1.39
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/WO2015185129A1/en"
+  },
+  "title": "Lithium-ion conductive ceramics",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/b6/b8/1e/5ae3fc9ad0a6d4/WO2015185129A1.pdf",
+  "publication_number": "WO2015185129A1",
+  "country": "WIPO (PCT)",
+  "prior_art_keywords": [
+    "lithium",
+    "mixed oxide",
+    "niobium",
+    "tantalum",
+    "solid electrolyte"
+  ],
+  "prior_art_date": "2014-06-04",
+  "application_number": "PCT/EP2014/061603",
+  "inventors": [
+    {
+      "name": "Chihiro Yada",
+      "link": "https://patents.google.com/?inventor=Chihiro+Yada",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Chihiro+Yada"
+    },
+    {
+      "name": "Christopher E. Lee",
+      "link": "https://patents.google.com/?inventor=Christopher+E.+Lee",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Christopher+E.+Lee"
+    },
+    {
+      "name": "David LAUGHMAN",
+      "link": "https://patents.google.com/?inventor=David+LAUGHMAN",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=David+LAUGHMAN"
+    },
+    {
+      "name": "Louise HANNAH",
+      "link": "https://patents.google.com/?inventor=Louise+HANNAH",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Louise+HANNAH"
+    },
+    {
+      "name": "Brian E. HAYDEN",
+      "link": "https://patents.google.com/?inventor=Brian+E.+HAYDEN",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Brian+E.+HAYDEN"
+    }
+  ],
+  "priority_date": "2014-06-04",
+  "filing_date": "2014-06-04",
+  "publication_date": "2015-12-10",
+  "worldwide_applications": {
+    "2014": [
+      {
+        "filing_date": "2014-06-04",
+        "country_code": "WO",
+        "application_number": "PCT/EP2014/061603",
+        "document_id": "patent/WO2015185129A1/en",
+        "legal_status_cat": "active",
+        "legal_status": "Application Filing",
+        "this_app": true
+      },
+      {
+        "filing_date": "2014-06-04",
+        "country_code": "EP",
+        "application_number": "EP14730115.4A",
+        "document_id": "patent/EP3152183B1/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2014-06-04",
+      "title": "Application filed by Toyota Motor Europe Nv/Sa",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "Toyota Motor Europe Nv/Sa"
+    },
+    {
+      "date": "2014-06-04",
+      "title": "Priority to PCT/EP2014/061603",
+      "type": "priority",
+      "critical": true,
+      "document_id": "patent/WO2015185129A1/en"
+    },
+    {
+      "date": "2014-06-04",
+      "title": "Priority to EP14730115.4A",
+      "type": "priority",
+      "document_id": "patent/EP3152183B1/en"
+    },
+    {
+      "date": "2015-12-10",
+      "title": "Publication of WO2015185129A1",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/WO2015185129A1/en"
+    }
+  ],
+  "external_links": [
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=WO&NR=2015185129A1&KC=A1&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/WIPO/PCTEP2014061603/1"
+    },
+    {
+      "text": "PatentScope",
+      "link": "https://patentscope.wipo.int/search/en/WO2015185129"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/WO2015185129A1"
+    }
+  ],
+  "classifications": [
+    {
+      "code": "C04B35/495",
+      "description": "Shaped ceramic products characterised by their composition; Ceramics compositions; Processing powders of inorganic compounds preparatory to the manufacturing of ceramic products based on oxide ceramics based on vanadium, niobium, tantalum, molybdenum or tungsten oxides or solid solutions thereof with other oxides, e.g. vanadates, niobates, tantalates, molybdates or tungstates",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C01G35/006",
+      "description": "Compounds containing tantalum, with or without oxygen or hydrogen, and containing two or more other elements",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C04B35/62218",
+      "description": "Forming processes; Processing powders of inorganic compounds preparatory to the manufacturing of ceramic products obtaining ceramic films, e.g. by using temporary supports",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C04B35/624",
+      "description": "Sol-gel processing",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C23C14/08",
+      "description": "Oxides",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/052",
+      "description": "Li-accumulators",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0562",
+      "description": "Solid materials",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/131",
+      "description": "Electrodes based on mixed oxides or hydroxides, or on mixtures of oxides or hydroxides, e.g. LiCoOx",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/366",
+      "description": "Composites as layered products",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/485",
+      "description": "Selection of substances as active materials, active masses, active liquids of inorganic oxides or hydroxides of mixed oxides or hydroxides for inserting or intercalating light metals, e.g. LiTi2O4 or LiTi2OxFy",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C01P2002/02",
+      "description": "Amorphous compounds",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C01P2002/50",
+      "description": "Solid solutions",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C01P2002/72",
+      "description": "Crystal-structural characteristics defined by measured X-ray, neutron or electron diffraction data by d-values or two theta-values, e.g. as X-ray diagram",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C01P2002/82",
+      "description": "Crystal-structural characteristics defined by measured data other than those specified in group C01P2002/70 by IR- or Raman-data",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C01P2006/40",
+      "description": "Electric properties",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C04B2235/3203",
+      "description": "Lithium oxide or oxide-forming salts thereof",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C04B2235/3251",
+      "description": "Niobium oxides, niobates, tantalum oxides, tantalates, or oxide-forming salts thereof",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C04B2235/786",
+      "description": "Micrometer sized grains, i.e. from 1 to 100 micron",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C04B2235/79",
+      "description": "Non-stoichiometric products, e.g. perovskites (ABO3) with an A/B-ratio other than 1",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2300/0094",
+      "description": "Composites in the form of layered products, e.g. coatings",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02E60/10",
+      "description": "Energy storage using batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    }
+  ],
+  "abstract": "The present invention relates to mixed oxides of lithium, niobium and tantalum, as well as to a process for making the mixed oxides, and also to all-solid-state lithium batteries comprising the mixed oxides. The invention describes the use of the mixed oxides as buffer layers between a positive electrode active material and a solid electrolyte, in a battery, and the use of the mixed oxides as solid electrolyte materials.",
+  "description_link": "https://serpapi.com/searches/6894654303b1361717bef5cb/google_patents_details/description.html",
+  "claims": [
+    "1. Mixed oxide of lithium, niobium and tantalum of formula (I): \n      LixNbyTaA, (I) wherein: \n       - 0.50 < x\u2264 0.59 \n       - 0.06 < y < 0.49, and \n       - 0.01 < z\u2264 0.41, wherein x + y + z = 1.00, and \n      a is < 3.00.",
+    "2. Mixed oxide of lithium, niobium and tantalum according to claim 1 wherein 0.51 < x\u2264 0.57, 0.09 < y\u2264 0.45, and 0.02\u2264 z < 0.40.",
+    "3. Mixed oxide of lithium, niobium and tantalum according to claim 1 wherein 0.53 < x < 0.56, 0.15\u2264 y < 0.30, and 0.17 < z\u2264 0.29.",
+    "4. Mixed oxide of lithium, niobium and tantalum according to any of claims 1 to 3 wherein 2.50 < a < 3.00.",
+    "5. Mixed oxide of lithium, niobium and tantalum, wherein said mixed oxide shows: \n       - an ionic conductivity of at least 2.0 x 10\"6 S/cm, and \n       - a permittivity of at least 100.",
+    "6. Mixed oxide according to claim 5, wherein said mixed oxide shows an ionic conductivity of at least 3.5 x 10\"6 S/cm.",
+    "7. Mixed oxide according to claim 5 or 6, wherein said mixed oxide shows a permittivity of at least 150.",
+    "8. Mixed oxide of lithium, niobium and tantalum, wherein said mixed oxide is partially amorphous.",
+    "9. Process for preparing a mixed oxide of lithium, niobium and tantalum, wherein the process comprises the following steps: \n       - a thin film of Li, Nb and Ta oxide is prepared; \n       - an annealing process is carried out at a temperature of at least 300\u00b0C.",
+    "10. Process according to claim 9, wherein the film has a thickness of at least 5 nm and at most 1000 nm, more preferably at least 10 nm and at most 500 nm.",
+    "11. Process according to claim 9 or 10, wherein the thin film is prepared by a sol-gel process, by physical vapour deposition or by chemical vapour deposition.",
+    "12. Process according to any of claims 9 to 11, wherein the annealing process is carried out in an argon atmosphere.",
+    "13. An all-solid-state lithium battery comprising the following elements: \n       - a positive electrode active material layer; \n       - a buffer layer; \n       - a solid electrolyte; \n\n - a negative electrode active material layer, \n      wherein the buffer layer, acting as an interface between the positive electrode active material and the solid electrolyte, contains a mixed oxide of lithium, niobium and tantalum as defined in any of claims 1 to 8.",
+    "14. An all-solid-state lithium battery according to claim 13, wherein the buffer layer has a thickness of at least 1 nanometre and at most 1 micrometre.",
+    "15. An all-solid-state lithium battery according to claim 13 or 14, wherein the buffer layer comprises particles of the said mixed oxide of lithium, niobium and tantalum, with a mean particle size of at most 0.5 micrometres.",
+    "16. An all-solid-state lithium battery comprising the following elements: \n       - a positive electrode active material layer; \n       - a solid electrolyte; \n       - a negative electrode active material layer, \n      wherein the solid electrolyte contains a mixed oxide of lithium, niobium and tantalum as defined in any of claims 1 to 8.",
+    "17. An all-solid-state lithium battery according to claim 16, wherein the solid electrolyte comprises particles of the said mixed oxide of lithium, niobium and tantalum, with a mean particle size of at most 10 micrometres.",
+    "18. Use of a mixed oxide of lithium, niobium and tantalum as defined in any of claims 1 to 8 as a buffer layer between a positive electrode active material and a solid electrolyte, in a battery.",
+    "19. Use of a mixed oxide of lithium, niobium and tantalum as defined in any of claims 1 to 8 as a solid electrolyte material in a battery."
+  ],
+  "priority_applications": [
+    {
+      "application_number": "PCT/EP2014/061603",
+      "representative_publication": "WO2015185129A1",
+      "primary_language": "en",
+      "priority_date": "2014-06-04",
+      "filing_date": "2014-06-04",
+      "title": "Lithium-ion conductive ceramics"
+    },
+    {
+      "application_number": "EP14730115.4A",
+      "representative_publication": "EP3152183B1",
+      "primary_language": "en",
+      "priority_date": "2014-06-04",
+      "filing_date": "2014-06-04",
+      "title": "Lithium-ion conductive ceramics"
+    }
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "PCT/EP2014/061603",
+      "representative_publication": "WO2015185129A1",
+      "primary_language": "en",
+      "priority_date": "2014-06-04",
+      "filing_date": "2014-06-04",
+      "title": "Lithium-ion conductive ceramics"
+    }
+  ],
+  "family_id": "50942667",
+  "patent_citations": {
+    "original": [
+      {
+        "publication_number": "US4001076A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1974-12-11",
+        "publication_date": "1977-01-04",
+        "assignee_original": "Gte Laboratories Incorporated",
+        "title": "Method for growing thin epitaxial layers of a non-linear, optically active material",
+        "patent_id": "patent/US4001076A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS4001076A%2Fen"
+      },
+      {
+        "publication_number": "US4951293A",
+        "primary_language": "en",
+        "priority_date": "1988-05-26",
+        "publication_date": "1990-08-21",
+        "assignee_original": "Matsushita Electric Industrial Co., Ltd",
+        "title": "Frequency doubled laser apparatus",
+        "patent_id": "patent/US4951293A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS4951293A%2Fen"
+      },
+      {
+        "publication_number": "US7993782B2",
+        "primary_language": "en",
+        "priority_date": "2005-07-01",
+        "publication_date": "2011-08-09",
+        "assignee_original": "National Institute For Materials Science",
+        "title": "All-solid lithium battery",
+        "patent_id": "patent/US7993782B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS7993782B2%2Fen"
+      },
+      {
+        "publication_number": "JP2013062133A",
+        "primary_language": "en",
+        "priority_date": "2011-09-13",
+        "publication_date": "2013-04-04",
+        "assignee_original": "Toyota Motor Corp",
+        "title": "All-solid-state battery",
+        "patent_id": "patent/JP2013062133A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2013062133A%2Fen"
+      }
+    ]
+  },
+  "non_patent_citations": [
+    {
+      "title": "A. M. GLASS; K. NASSAU; T. J. NEGRAN, JOURNAL OF PPLIED PHYSICS, vol. 49, 1978, pages 4808"
+    },
+    {
+      "title": "C. YADA; A. OHMORI; K. IDE; H. YAMASAKI; T. KATO; T. SAITO; F. SAGANE; Y. IRIYAMA, ADV. ENERGY MAT., 2014, pages 1301416"
+    },
+    {
+      "title": "CHIA-LIANG KUO ET AL: \"Thermal behavior of the nonstoichiometric lithium niobate powders synthesized via a combustion method\", CERAMICS INTERNATIONAL, ELSEVIER, AMSTERDAM, NL, vol. 38, no. 5, 7 January 2012 (2012-01-07), pages 3729 - 3733, XP028409705, ISSN: 0272-8842, [retrieved on 20120115], DOI: 10.1016/J.CERAMINT.2012.01.017",
+      "examiner_cited": "*"
+    },
+    {
+      "title": "J. ROSS MACDONALD: \"Impedance Spectroscopy: Theory, Experiment and Applications\", 2005, WILEY"
+    },
+    {
+      "title": "K. Y. BAK ET AL: \"Structural and electrical properties of Nb-substituted LiTa1-xNbxO3\", SAINS MALAYSIANA, vol. 43, no. 10, 1 February 2014 (2014-02-01), pages 1573 - 1582, XP055163878",
+      "examiner_cited": "*"
+    },
+    {
+      "title": "KULINICH S A ET AL: \"Effect of the substrate temperature and deposition rate on the initial growth of thin lithium niobate-tantalate films deposited from a thermal plasma\", PHYSICS OF THE SOLID STATE, NAUKA/INTERPERIODICA, MO, vol. 48, no. 5, 16 May 2006 (2006-05-16), pages 904 - 911, XP019412540, ISSN: 1090-6460, DOI: 10.1134/S1063783406050155",
+      "examiner_cited": "*"
+    },
+    {
+      "title": "KULINICH S A ET AL: \"Lithium niobate-tantalate thin films on Si by thermal plasma spray CVD\", THIN SOLID FILMS, ELSEVIER-SEQUOIA S.A. LAUSANNE, CH, vol. 407, no. 1-2, 22 March 2002 (2002-03-22), pages 60 - 66, XP004352897, ISSN: 0040-6090, DOI: 10.1016/S0040-6090(02)00013-5",
+      "examiner_cited": "*"
+    },
+    {
+      "title": "KULINICH S A ET AL: \"Thermal plasma fabricated lithium niobate-tantalate films on sapphire substrate\", JOURNAL OF VACUUM SCIENCE AND TECHNOLOGY: PART A, AVS /AIP, MELVILLE, NY., US, vol. 21, no. 4, 1 July 2003 (2003-07-01), pages 994 - 1003, XP012006502, ISSN: 0734-2101, DOI: 10.1116/1.1582451",
+      "examiner_cited": "*"
+    },
+    {
+      "title": "MASANOBU NAKAYAMA ET AL: \"Ionic conduction of lithium in B-site substituted perovskite compounds, (Li0.1La0.3)yMxNb1 - xO3 (M = Zr, Ti, Ta)\", JOURNAL OF MATERIALS CHEMISTRY, vol. 12, no. 5, 17 April 2002 (2002-04-17), pages 1500 - 1504, XP055164418, ISSN: 0959-9428, DOI: 10.1039/b200310d",
+      "examiner_cited": "*"
+    },
+    {
+      "title": "N. OHTA; K. TAKADA; I. SAKAGUCHI; L. ZHANG; R. MA; K. FUKUDA; M. OSADA; T. SASAKI, ELECTROCHEM. COMMUN., vol. 9, 2007, pages 1486 - 1490"
+    }
+  ],
+  "cited_by": {
+    "original": [
+      {
+        "publication_number": "JP2017152347A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-02-26",
+        "publication_date": "2017-08-31",
+        "assignee_original": "\u30c8\u30e8\u30bf\u81ea\u52d5\u8eca\u682a\u5f0f\u4f1a\u793e",
+        "title": "Composite active material, solid battery and method for manufacturing composite active material",
+        "patent_id": "patent/JP2017152347A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2017152347A%2Fen"
+      },
+      {
+        "publication_number": "WO2019035745A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-08-14",
+        "publication_date": "2019-02-21",
+        "assignee_original": "Thinika, Llc",
+        "title": "Solid-state thin film hybrid electrochemical cell",
+        "patent_id": "patent/WO2019035745A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2019035745A1%2Fen"
+      },
+      {
+        "publication_number": "CN110002875A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-05-09",
+        "publication_date": "2019-07-12",
+        "assignee_original": "\u5357\u660c\u822a\u7a7a\u5927\u5b66",
+        "title": "A method of utilizing tantalum modified sodium niobate-calcium zirconate based antiferroelectric ceramics energy storage",
+        "patent_id": "patent/CN110002875A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110002875A%2Fen"
+      },
+      {
+        "publication_number": "RU2709487C1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-08-14",
+        "publication_date": "2019-12-18",
+        "assignee_original": "\u041e\u0431\u0449\u0435\u0441\u0442\u0432\u043e \u0441 \u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u043d\u043e\u0439 \u043e\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u0435\u043d\u043d\u043e\u0441\u0442\u044c\u044e \"\u0424\u0438\u043d\u0438\u043a\u0430\"",
+        "title": "Solid-state thin-film hybrid electrochemical current source",
+        "patent_id": "patent/RU2709487C1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FRU2709487C1%2Fen"
+      },
+      {
+        "publication_number": "WO2020016609A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-07-20",
+        "publication_date": "2020-01-23",
+        "assignee_original": "Dyson Technology Limited",
+        "title": "Stack for an energy storage device",
+        "patent_id": "patent/WO2020016609A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2020016609A1%2Fen"
+      },
+      {
+        "publication_number": "CN111106392A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-12-30",
+        "publication_date": "2020-05-05",
+        "assignee_original": "\u534e\u5357\u5e08\u8303\u5927\u5b66",
+        "title": "Preparation method of all-solid-state electrolyte battery",
+        "patent_id": "patent/CN111106392A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111106392A%2Fen"
+      },
+      {
+        "publication_number": "US10734674B2",
+        "primary_language": "en",
+        "priority_date": "2017-08-14",
+        "publication_date": "2020-08-04",
+        "assignee_original": "Thinika, Llc",
+        "title": "Solid-state thin film hybrid electrochemical cell",
+        "patent_id": "patent/US10734674B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10734674B2%2Fen"
+      },
+      {
+        "publication_number": "EP3793003A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-09-13",
+        "publication_date": "2021-03-17",
+        "assignee_original": "Kabushiki Kaisha Toshiba",
+        "title": "Composite oxide, active material composite material, electrode, battery, battery pack, and vehicle",
+        "patent_id": "patent/EP3793003A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3793003A1%2Fen"
+      },
+      {
+        "publication_number": "US11271251B2",
+        "primary_language": "en",
+        "priority_date": "2017-06-09",
+        "publication_date": "2022-03-08",
+        "assignee_original": "Robert Bosch Gmbh",
+        "title": "Battery cell with anode protective layer",
+        "patent_id": "patent/US11271251B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11271251B2%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "WO2015185129A1",
+      "primary_language": "en",
+      "publication_date": "2015-12-10",
+      "title": "Lithium-ion conductive ceramics",
+      "patent_id": "patent/WO2015185129A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2015185129A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP7435452B2",
+      "primary_language": "en",
+      "publication_date": "2024-02-21",
+      "title": "Method for producing sulfide solid electrolyte, sulfide solid electrolyte, all-solid-state battery, and method for selecting raw material compounds used for producing sulfide solid electrolyte",
+      "patent_id": "patent/JP7435452B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP7435452B2%2Fen"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "8576158731810566196",
+      "scholar_authors": "Du et al.",
+      "publication_date": "2019",
+      "title": "Recent advances in the interface engineering of solid-state Li-ion batteries with artificial buffer layers: challenges, materials, construction, and characterization",
+      "patent_id": "scholar/8576158731810566196",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F8576158731810566196"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6580197B2",
+      "primary_language": "en",
+      "publication_date": "2019-09-25",
+      "title": "Deposition method for producing lithium-containing thin film layered structure",
+      "patent_id": "patent/JP6580197B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6580197B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US7416815B2",
+      "primary_language": "en",
+      "publication_date": "2008-08-26",
+      "title": "Negative electrode member for lithium battery and process for producing the same",
+      "patent_id": "patent/US7416815B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS7416815B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN101395754B",
+      "primary_language": "en",
+      "publication_date": "2011-04-20",
+      "title": "Battery structure and lithium secondary battery using the same",
+      "patent_id": "patent/CN101395754B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN101395754B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN102859761B",
+      "primary_language": "en",
+      "publication_date": "2015-06-10",
+      "title": "Positive Electrode Active Material",
+      "patent_id": "patent/CN102859761B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN102859761B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN112020787A",
+      "primary_language": "en",
+      "publication_date": "2020-12-01",
+      "title": "Sulfide solid electrolyte and all-solid-state battery",
+      "patent_id": "patent/CN112020787A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN112020787A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US11851742B2",
+      "primary_language": "en",
+      "publication_date": "2023-12-26",
+      "title": "Vapor deposition method for preparing an amorphous lithium borosilicate",
+      "patent_id": "patent/US11851742B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11851742B2%2Fen"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "5421757544461973317",
+      "scholar_authors": "Mousavi et al.",
+      "publication_date": "2020",
+      "title": "Fabrication of Li1+ xAlxGe2-x (PO4) 3 thin films by sputtering for solid electrolytes",
+      "patent_id": "scholar/5421757544461973317",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F5421757544461973317"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP3716833B2",
+      "primary_language": "en",
+      "publication_date": "2005-11-16",
+      "title": "Lithium secondary battery negative electrode member and manufacturing method thereof",
+      "patent_id": "patent/JP3716833B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP3716833B2%2Fen"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "10508792339562343504",
+      "scholar_authors": "Dai et al.",
+      "publication_date": "2022",
+      "title": "All-solid-state thin-film batteries based on lithium phosphorus oxynitrides",
+      "patent_id": "scholar/10508792339562343504",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F10508792339562343504"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2006156284A",
+      "primary_language": "en",
+      "publication_date": "2006-06-15",
+      "title": "Lithium ion conductor and secondary battery using the same",
+      "patent_id": "patent/JP2006156284A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2006156284A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US11161740B2",
+      "primary_language": "en",
+      "publication_date": "2021-11-02",
+      "title": "Method of synthesis of LiTi2(PS4)3",
+      "patent_id": "patent/US11161740B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11161740B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US9379415B2",
+      "primary_language": "en",
+      "publication_date": "2016-06-28",
+      "title": "Entire solid lithium secondary battery",
+      "patent_id": "patent/US9379415B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9379415B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20150244022A1",
+      "primary_language": "en",
+      "publication_date": "2015-08-27",
+      "title": "Entire solid lithium secondary battery",
+      "patent_id": "patent/US20150244022A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20150244022A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "EP4070395B1",
+      "primary_language": "en",
+      "publication_date": "2023-10-11",
+      "title": "Method",
+      "patent_id": "patent/EP4070395B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP4070395B1%2Fen"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "14965767619721504899",
+      "scholar_authors": "Terrones",
+      "publication_date": "2021",
+      "title": "Growth and characterization of an all solid-state high voltage Li-ion thin film battery",
+      "patent_id": "scholar/14965767619721504899",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F14965767619721504899"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "6241581475393384398",
+      "scholar_authors": "Turrell",
+      "publication_date": "2022",
+      "title": "Fabrication routes for thin-film solid-state batteries",
+      "patent_id": "scholar/6241581475393384398",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F6241581475393384398"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "EP3649082B1",
+      "primary_language": "en",
+      "publication_date": "2021-06-02",
+      "title": "New lithium mixed metal sulfide with high ionic conductivity",
+      "patent_id": "patent/EP3649082B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3649082B1%2Fen"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "4463913790029037585",
+      "scholar_authors": "Madinabeitia Terrones",
+      "publication_date": "2022",
+      "title": "Growth and characterization of an all solid-state high voltage Li-ion thin film battery.",
+      "patent_id": "scholar/4463913790029037585",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F4463913790029037585"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "8826773030199499926",
+      "scholar_authors": "Luo",
+      "publication_date": "0",
+      "title": "Interface effects in solid electrolytes for Li-ion batteries",
+      "patent_id": "scholar/8826773030199499926",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F8826773030199499926"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "HK1126573A",
+      "primary_language": "en",
+      "publication_date": "2009-09-04",
+      "title": "Battery structure and lithium secondary battery using the same",
+      "patent_id": "patent/HK1126573A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FHK1126573A%2Fen"
+    }
+  ],
+  "legal_events": [
+    {
+      "date": "2016-01-20",
+      "code": "121",
+      "title": "Ep: the epo has been informed by wipo that ep was designated in this application",
+      "attributes": [
+        {
+          "label": "Ref document number",
+          "value": "14730115"
+        },
+        {
+          "label": "Country of ref document",
+          "value": "EP"
+        },
+        {
+          "label": "Kind code of ref document",
+          "value": "A1"
+        }
+      ]
+    },
+    {
+      "date": "2016-11-22",
+      "code": "REEP",
+      "title": "Request for entry into the european phase",
+      "attributes": [
+        {
+          "label": "Ref document number",
+          "value": "2014730115"
+        },
+        {
+          "label": "Country of ref document",
+          "value": "EP"
+        }
+      ]
+    },
+    {
+      "date": "2016-11-22",
+      "code": "WWE",
+      "title": "Wipo information: entry into national phase",
+      "attributes": [
+        {
+          "label": "Ref document number",
+          "value": "2014730115"
+        },
+        {
+          "label": "Country of ref document",
+          "value": "EP"
+        }
+      ]
+    },
+    {
+      "date": "2016-12-05",
+      "code": "NENP",
+      "title": "Non-entry into the national phase",
+      "attributes": [
+        {
+          "label": "Ref country code",
+          "value": "DE"
+        }
+      ]
+    }
+  ],
+  "concepts": {
+    "match": [
+      {
+        "id": "229910001416",
+        "name": "lithium ion",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "title",
+          "description"
+        ],
+        "count": 16
+      },
+      {
+        "id": "HBBGRARXTFLTSG-UHFFFAOYSA-N",
+        "name": "Lithium ion",
+        "domain": "Chemical compound",
+        "smiles": "[Li+]",
+        "inchi_key": "HBBGRARXTFLTSG-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "title",
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "239000000919",
+        "name": "ceramic",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "title",
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000000463",
+        "name": "material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 59
+      },
+      {
+        "id": "239000007784",
+        "name": "solid electrolyte",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 59
+      },
+      {
+        "id": "239000010955",
+        "name": "niobium",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 56
+      },
+      {
+        "id": "229910052744",
+        "name": "lithium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 55
+      },
+      {
+        "id": "WHXSMMKQMYFTQS-UHFFFAOYSA-N",
+        "name": "Lithium",
+        "domain": "Chemical compound",
+        "smiles": "[Li]",
+        "inchi_key": "WHXSMMKQMYFTQS-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 46
+      },
+      {
+        "id": "229910052758",
+        "name": "niobium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 44
+      },
+      {
+        "id": "229910052715",
+        "name": "tantalum",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 43
+      },
+      {
+        "id": "239000007774",
+        "name": "positive electrode material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 38
+      },
+      {
+        "id": "GUCVJGMIXFAOAE-UHFFFAOYSA-N",
+        "name": "niobium atom",
+        "domain": "Chemical compound",
+        "smiles": "[Nb]",
+        "inchi_key": "GUCVJGMIXFAOAE-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 31
+      },
+      {
+        "id": "GUVRBAGPIYLISA-UHFFFAOYSA-N",
+        "name": "tantalum atom",
+        "domain": "Chemical compound",
+        "smiles": "[Ta]",
+        "inchi_key": "GUVRBAGPIYLISA-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 31
+      },
+      {
+        "id": "238000000034",
+        "name": "method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 30
+      },
+      {
+        "id": "230000008569",
+        "name": "process",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 20
+      },
+      {
+        "id": "238000000137",
+        "name": "annealing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 22
+      },
+      {
+        "id": "239000007773",
+        "name": "negative electrode material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 15
+      },
+      {
+        "id": "239000002245",
+        "name": "particle",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 14
+      },
+      {
+        "id": "239000010409",
+        "name": "thin film",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 14
+      },
+      {
+        "id": "238000004519",
+        "name": "manufacturing process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "239000010408",
+        "name": "film",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "238000005240",
+        "name": "physical vapour deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "238000005229",
+        "name": "chemical vapour deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000003980",
+        "name": "solgel method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000012300",
+        "name": "argon atmosphere",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000000203",
+        "name": "mixture",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 26
+      },
+      {
+        "id": "239000000523",
+        "name": "sample",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 23
+      },
+      {
+        "id": "229910003192",
+        "name": "Nb\u2013Ta",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 15
+      },
+      {
+        "id": "PXHVJJICTQNCMI-UHFFFAOYSA-N",
+        "name": "nickel",
+        "domain": "Substances",
+        "smiles": "[Ni]",
+        "inchi_key": "PXHVJJICTQNCMI-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 13
+      },
+      {
+        "id": "125000004429",
+        "name": "atom",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 12
+      },
+      {
+        "id": "BASFCYQUMIYNBI-UHFFFAOYSA-N",
+        "name": "platinum",
+        "domain": "Substances",
+        "smiles": "[Pt]",
+        "inchi_key": "BASFCYQUMIYNBI-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 12
+      },
+      {
+        "id": "239000000758",
+        "name": "substrate",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 10
+      },
+      {
+        "id": "230000001747",
+        "name": "exhibiting effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "229910052759",
+        "name": "nickel",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "239000000126",
+        "name": "substance",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "150000001875",
+        "name": "compounds",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "238000000151",
+        "name": "deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "230000000694",
+        "name": "effects",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "239000012298",
+        "name": "atmosphere",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "230000008021",
+        "name": "deposition",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "229910052760",
+        "name": "oxygen",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "QVGXLLKOCUKJST-UHFFFAOYSA-N",
+        "name": "atomic oxygen",
+        "domain": "Chemical compound",
+        "smiles": "[O]",
+        "inchi_key": "QVGXLLKOCUKJST-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "238000002524",
+        "name": "electron diffraction data",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "238000005259",
+        "name": "measurement",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "229910052751",
+        "name": "metal",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "239000001301",
+        "name": "oxygen",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "-1",
+        "name": "L1C0PO4",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "238000004458",
+        "name": "analytical method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "230000004888",
+        "name": "barrier function",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "239000013078",
+        "name": "crystal",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "229910052748",
+        "name": "manganese",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "239000011572",
+        "name": "manganese",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "239000002184",
+        "name": "metal",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "GWEVSGVZZGPLCZ-UHFFFAOYSA-N",
+        "name": "titanium dioxide",
+        "domain": "Inorganic materials",
+        "smiles": "O=[Ti]=O",
+        "inchi_key": "GWEVSGVZZGPLCZ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "229910052723",
+        "name": "transition metal",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "OKTJSMMVPCPJKN-UHFFFAOYSA-N",
+        "name": "Carbon",
+        "domain": "Chemical compound",
+        "smiles": "[C]",
+        "inchi_key": "OKTJSMMVPCPJKN-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910003327",
+        "name": "LiNbO3",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "238000003917",
+        "name": "TEM image",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000011230",
+        "name": "binding agent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "230000002950",
+        "name": "deficient",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "230000002349",
+        "name": "favourable effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910052697",
+        "name": "platinum",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910052710",
+        "name": "silicon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "VYPSYNLAJGMNEJ-UHFFFAOYSA-N",
+        "name": "silicon dioxide",
+        "domain": "Inorganic materials",
+        "smiles": "O=[Si]=O",
+        "inchi_key": "VYPSYNLAJGMNEJ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000010936",
+        "name": "titanium",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+        "name": "Ethanol",
+        "domain": "Chemical compound",
+        "smiles": "CCO",
+        "inchi_key": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229910012463",
+        "name": "LiTaO3",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000002228",
+        "name": "NASICON",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000001069",
+        "name": "Raman spectroscopy",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000002441",
+        "name": "X-ray diffraction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000011149",
+        "name": "active material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229910052782",
+        "name": "aluminium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "230000008859",
+        "name": "change",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000006258",
+        "name": "conductive agent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000003792",
+        "name": "electrolyte",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000011521",
+        "name": "glass",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000010438",
+        "name": "heat treatment",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000001095",
+        "name": "inductively coupled plasma mass spectrometry",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000002360",
+        "name": "preparation method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000006104",
+        "name": "solid solution",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000002203",
+        "name": "sulfidic glass",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229910052719",
+        "name": "titanium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+        "name": "Argon",
+        "domain": "Chemical compound",
+        "smiles": "[Ar]",
+        "inchi_key": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "PZNSFCLAULLKQX-UHFFFAOYSA-N",
+        "name": "Boron nitride",
+        "domain": "Chemical compound",
+        "smiles": "N#B",
+        "inchi_key": "PZNSFCLAULLKQX-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "XEEYBQQBJWHFJM-UHFFFAOYSA-N",
+        "name": "Iron",
+        "domain": "Chemical compound",
+        "smiles": "[Fe]",
+        "inchi_key": "XEEYBQQBJWHFJM-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000002033",
+        "name": "PVDF binder",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000001237",
+        "name": "Raman spectrum",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "XAGFODPZIPBFFR-UHFFFAOYSA-N",
+        "name": "aluminium",
+        "domain": "Chemical compound",
+        "smiles": "[Al]",
+        "inchi_key": "XAGFODPZIPBFFR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910002113",
+        "name": "barium titanate",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910052796",
+        "name": "boron",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910052799",
+        "name": "carbon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000002388",
+        "name": "carbon-based active material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910052804",
+        "name": "chromium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000011651",
+        "name": "chromium",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910052681",
+        "name": "coesite",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910052906",
+        "name": "cristobalite",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000002484",
+        "name": "cyclic voltammetry",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000010894",
+        "name": "electron beam technology",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000002474",
+        "name": "experimental method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910052732",
+        "name": "germanium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000002847",
+        "name": "impedance measurement",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000001453",
+        "name": "impedance spectrum",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "150000002500",
+        "name": "ions",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000002931",
+        "name": "mesocarbon microbead",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000002105",
+        "name": "nanoparticle",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000003287",
+        "name": "optical effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920001343",
+        "name": "polytetrafluoroethylene",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000004810",
+        "name": "polytetrafluoroethylene",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920002981",
+        "name": "polyvinylidene fluoride",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000007787",
+        "name": "solid",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000000243",
+        "name": "solution",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910052682",
+        "name": "stishovite",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "XOLBLPGZBRYERU-UHFFFAOYSA-N",
+        "name": "tin dioxide",
+        "domain": "Chemical compound",
+        "smiles": "O=[Sn]=O",
+        "inchi_key": "XOLBLPGZBRYERU-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910001887",
+        "name": "tin oxide",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910052905",
+        "name": "tridymite",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "101100317222",
+        "name": "Borrelia hermsii vsp3 gene",
+        "domain": "Proteins",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910001369",
+        "name": "Brass",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920000049",
+        "name": "Carbon (fiber)",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "RYGMFSIKBFXOCR-UHFFFAOYSA-N",
+        "name": "Copper",
+        "domain": "Chemical compound",
+        "smiles": "[Cu]",
+        "inchi_key": "RYGMFSIKBFXOCR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910002483",
+        "name": "Cu Ka",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "YCKRFDGAMUMZLT-UHFFFAOYSA-N",
+        "name": "Fluorine atom",
+        "domain": "Chemical compound",
+        "smiles": "[F]",
+        "inchi_key": "YCKRFDGAMUMZLT-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "206010021143",
+        "name": "Hypoxia",
+        "domain": "Diseases",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910000733",
+        "name": "Li alloy",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910010500",
+        "name": "Li2.9PO3.3N0.46",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910001216",
+        "name": "Li2S",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910009292",
+        "name": "Li2S-GeS2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910009311",
+        "name": "Li2S-SiS2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910009320",
+        "name": "Li2S-SiS2-LiBr",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910009322",
+        "name": "Li2S-SiS2-LiCI",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910009313",
+        "name": "Li2S-SiS2-LixMOy",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910009351",
+        "name": "Li2S\u2014GeS2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910009176",
+        "name": "Li2S\u2014P2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910009433",
+        "name": "Li2S\u2014SiS2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910007284",
+        "name": "Li2S\u2014SiS2-LixMOy",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910007291",
+        "name": "Li2S\u2014SiS2\u2014LiBr",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910007296",
+        "name": "Li2S\u2014SiS2\u2014LixMOy",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910007306",
+        "name": "Li2S\u2014SiS2\u2014P2S5LiI",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910013936",
+        "name": "Li3.25P0.95S4",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910002984",
+        "name": "Li7La3Zr2O12",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910011642",
+        "name": "LiCrMnO4",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910010584",
+        "name": "LiFeO2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910010923",
+        "name": "LiLaTiO",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910011116",
+        "name": "LiM2O4",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910013191",
+        "name": "LiMO2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910000668",
+        "name": "LiMnPO4",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910012752",
+        "name": "LiNi0.5Mn0.5O2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910016104",
+        "name": "LiNi1",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910013084",
+        "name": "LiNiPO4",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910012305",
+        "name": "LiPON",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910020807",
+        "name": "Sn-Co-C",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910018759",
+        "name": "Sn\u2014Co\u2014C",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "RTAQQCXQSZGOHL-UHFFFAOYSA-N",
+        "name": "Titanium",
+        "domain": "Chemical compound",
+        "smiles": "[Ti]",
+        "inchi_key": "RTAQQCXQSZGOHL-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "IBXOPEGTOZQGQO-UHFFFAOYSA-N",
+        "name": "[Li].[Nb]",
+        "domain": "Chemical compound",
+        "smiles": "[Li].[Nb]",
+        "inchi_key": "IBXOPEGTOZQGQO-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "OGCCXYAKZKSSGZ-UHFFFAOYSA-N",
+        "name": "[Ni]=O.[Mn].[Li]",
+        "domain": "Chemical compound",
+        "smiles": "[Ni]=O.[Mn].[Li]",
+        "inchi_key": "OGCCXYAKZKSSGZ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000006230",
+        "name": "acetylene black",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000004703",
+        "name": "alkoxides",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000000956",
+        "name": "alloy",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910045601",
+        "name": "alloy",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000013459",
+        "name": "approach",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052786",
+        "name": "argon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000015572",
+        "name": "biosynthetic process",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010951",
+        "name": "brass",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000004917",
+        "name": "carbon fiber",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000006182",
+        "name": "cathode active material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010406",
+        "name": "cathode material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000012512",
+        "name": "characterization method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000000295",
+        "name": "complement effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000004020",
+        "name": "conductor",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010949",
+        "name": "copper",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052802",
+        "name": "copper",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000002425",
+        "name": "crystallisation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000001627",
+        "name": "detrimental effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000003989",
+        "name": "dielectric material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000002003",
+        "name": "electron diffraction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000012776",
+        "name": "electronic material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000000572",
+        "name": "ellipsometry",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000008020",
+        "name": "evaporation",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000001704",
+        "name": "evaporation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011737",
+        "name": "fluorine",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052731",
+        "name": "fluorine",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000004907",
+        "name": "flux",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052733",
+        "name": "gallium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000007789",
+        "name": "gas",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000009477",
+        "name": "glass transition",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052737",
+        "name": "gold",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000008187",
+        "name": "granular material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010439",
+        "name": "graphite",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910002804",
+        "name": "graphite",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910021385",
+        "name": "hard carbon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000001566",
+        "name": "impedance spectroscopy",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000010348",
+        "name": "incorporation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052738",
+        "name": "indium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011261",
+        "name": "inert gas",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000012212",
+        "name": "insulator",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052742",
+        "name": "iron",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000003273",
+        "name": "ketjen black",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000010030",
+        "name": "laminating",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000000095",
+        "name": "laser ablation inductively coupled plasma mass spectrometry",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000001989",
+        "name": "lithium alloy",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910001386",
+        "name": "lithium phosphate",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000001755",
+        "name": "magnetron sputter deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000013507",
+        "name": "mapping",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000012528",
+        "name": "membrane",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "VNWKTOKETHGBQD-UHFFFAOYSA-N",
+        "name": "methane",
+        "domain": "Chemical compound",
+        "smiles": "C",
+        "inchi_key": "VNWKTOKETHGBQD-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000012986",
+        "name": "modification",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000004048",
+        "name": "modification",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "ZTILUDNICMILKJ-UHFFFAOYSA-N",
+        "name": "niobium(v) ethoxide",
+        "domain": "Chemical compound",
+        "smiles": "CCO[Nb](OCC)(OCC)(OCC)OCC",
+        "inchi_key": "ZTILUDNICMILKJ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010450",
+        "name": "olivine",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052609",
+        "name": "olivine",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000003647",
+        "name": "oxidation",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000007254",
+        "name": "oxidation reaction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000004430",
+        "name": "oxygen atom",
+        "domain": "Chemical group",
+        "smiles": "O*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000008188",
+        "name": "pellet",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052698",
+        "name": "phosphorus",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000010287",
+        "name": "polarization",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000010248",
+        "name": "power generation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000012545",
+        "name": "processing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010453",
+        "name": "quartz",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000010791",
+        "name": "quenching",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000000171",
+        "name": "quenching effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000005855",
+        "name": "radiation",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000003254",
+        "name": "radicals",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000001552",
+        "name": "radio frequency sputter deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000009467",
+        "name": "reduction",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000012925",
+        "name": "reference material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052594",
+        "name": "sapphire",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010980",
+        "name": "sapphire",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000000377",
+        "name": "silicon dioxide",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910021384",
+        "name": "soft carbon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011029",
+        "name": "spinel",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052596",
+        "name": "spinel",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "HSXKFDGTKKAEHL-UHFFFAOYSA-N",
+        "name": "tantalum(v) ethoxide",
+        "domain": "Chemical compound",
+        "smiles": "[Ta+5].CC[O-].CC[O-].CC[O-].CC[O-].CC[O-]",
+        "inchi_key": "HSXKFDGTKKAEHL-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000000101",
+        "name": "thioether group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052718",
+        "name": "tin",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000012546",
+        "name": "transfer",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000007704",
+        "name": "transition",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "WFKWXMTUELFFGS-UHFFFAOYSA-N",
+        "name": "tungsten",
+        "domain": "Chemical compound",
+        "smiles": "[W]",
+        "inchi_key": "WFKWXMTUELFFGS-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052721",
+        "name": "tungsten",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010937",
+        "name": "tungsten",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052720",
+        "name": "vanadium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "235000012431",
+        "name": "wafers",
+        "domain": "Nutrition",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052725",
+        "name": "zinc",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      }
+    ]
+  }
+}

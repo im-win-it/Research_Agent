@@ -1,0 +1,4683 @@
+{
+  "search_metadata": {
+    "id": "6894652f8681800387acfa5c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/289563860abd1c67/6894652f8681800387acfa5c.json",
+    "created_at": "2025-08-07 08:34:55 UTC",
+    "processed_at": "2025-08-07 08:34:55 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/US20030036000A1/en",
+    "raw_html_file": "https://serpapi.com/searches/289563860abd1c67/6894652f8681800387acfa5c.html",
+    "total_time_taken": 0.64
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/US20030036000A1/en"
+  },
+  "title": "Negative electrode for rechargeable battery",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/fb/c0/14/cc9e179fa774be/US20030036000A1.pdf",
+  "publication_number": "US20030036000A1",
+  "country": "United States",
+  "prior_art_keywords": [
+    "layer",
+    "lithium",
+    "negative electrode",
+    "rechargeable battery",
+    "current collector"
+  ],
+  "prior_art_date": "2001-07-31",
+  "application_number": "US10/208,962",
+  "inventors": [
+    {
+      "name": "Mitsuhiro Mori",
+      "link": "https://patents.google.com/?inventor=Mitsuhiro+Mori",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Mitsuhiro+Mori"
+    },
+    {
+      "name": "Hironori Yamamoto",
+      "link": "https://patents.google.com/?inventor=Hironori+Yamamoto",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Hironori+Yamamoto"
+    },
+    {
+      "name": "Koji Utsugi",
+      "link": "https://patents.google.com/?inventor=Koji+Utsugi",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Koji+Utsugi"
+    },
+    {
+      "name": "Jiro Iriyama",
+      "link": "https://patents.google.com/?inventor=Jiro+Iriyama",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Jiro+Iriyama"
+    },
+    {
+      "name": "Tamaki Miura",
+      "link": "https://patents.google.com/?inventor=Tamaki+Miura",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Tamaki+Miura"
+    },
+    {
+      "name": "Mariko Miyachi",
+      "link": "https://patents.google.com/?inventor=Mariko+Miyachi",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Mariko+Miyachi"
+    }
+  ],
+  "assignees": [
+    "NEC Corp"
+  ],
+  "priority_date": "2001-07-31",
+  "filing_date": "2002-07-31",
+  "publication_date": "2003-02-20",
+  "worldwide_applications": {
+    "2001": [
+      {
+        "filing_date": "2001-07-31",
+        "country_code": "JP",
+        "application_number": "JP2001232716A",
+        "document_id": "patent/JP2003045415A/en",
+        "legal_status_cat": "active",
+        "legal_status": "Pending"
+      }
+    ],
+    "2002": [
+      {
+        "filing_date": "2002-07-31",
+        "country_code": "EP",
+        "application_number": "EP02017241A",
+        "document_id": "patent/EP1282179A3/en",
+        "legal_status_cat": "not_active",
+        "legal_status": "Withdrawn"
+      },
+      {
+        "filing_date": "2002-07-31",
+        "country_code": "US",
+        "application_number": "US10/208,962",
+        "document_id": "patent/US6777134B2/en",
+        "legal_status_cat": "not_active",
+        "legal_status": "Expired - Lifetime",
+        "this_app": true
+      },
+      {
+        "filing_date": "2002-07-31",
+        "country_code": "CN",
+        "application_number": "CNB021429200A",
+        "document_id": "patent/CN1184705C/en",
+        "legal_status_cat": "not_active",
+        "legal_status": "Expired - Lifetime"
+      },
+      {
+        "filing_date": "2002-07-31",
+        "country_code": "KR",
+        "application_number": "KR10-2002-0045406A",
+        "document_id": "patent/KR100450166B1/en",
+        "legal_status_cat": "not_active",
+        "legal_status": "Expired - Lifetime"
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2002-07-31",
+      "title": "Application filed by NEC Corp",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "NEC Corp"
+    },
+    {
+      "date": "2002-07-31",
+      "title": "Assigned to NEC CORPORATION",
+      "type": "reassignment",
+      "assignee_search": "NEC CORPORATION",
+      "description": [
+        "ASSIGNMENT OF ASSIGNORS INTEREST (SEE DOCUMENT FOR DETAILS).",
+        "Assignors: IRIYAMA, JIRO, MIURA, TAMAKI, MIYACHI, MARIKO, MORI, MITSUHIRO, UTSUGI, KOJI, YAMAMOTO, HIRONORI"
+      ]
+    },
+    {
+      "date": "2003-02-20",
+      "title": "Publication of US20030036000A1",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US20030036000A1/en"
+    },
+    {
+      "date": "2004-08-17",
+      "title": "Application granted",
+      "type": "granted",
+      "critical": true
+    },
+    {
+      "date": "2004-08-17",
+      "title": "Publication of US6777134B2",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US6777134B2/en"
+    },
+    {
+      "date": "2022-11-07",
+      "title": "Adjusted expiration",
+      "type": "legal-status",
+      "critical": true
+    },
+    {
+      "date": "Status",
+      "title": "Expired - Lifetime",
+      "type": "legal-status",
+      "critical": true,
+      "current": true
+    }
+  ],
+  "external_links": [
+    {
+      "text": "USPTO",
+      "link": "https://appft.uspto.gov/netacgi/nph-Parser?Sect1=PTO1&Sect2=HITOFF&p=1&u=/netahtml/PTO/srchnum.html&r=1&f=G&l=50&d=PG01&s1=20030036000.PGNR."
+    },
+    {
+      "text": "USPTO PatentCenter",
+      "link": "https://patentcenter.uspto.gov/applications/10208962"
+    },
+    {
+      "text": "USPTO Assignment",
+      "link": "https://assignment.uspto.gov/patent/index.html#/patent/search/resultFilter?searchInput=20030036000"
+    },
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=US&NR=2003036000A1&KC=A1&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/US/10208962/1"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/US20030036000"
+    }
+  ],
+  "images": [
+    "https://patentimages.storage.googleapis.com/c2/7c/51/58b53316509091/US20030036000A1-20030220-D00000.png",
+    "https://patentimages.storage.googleapis.com/4a/53/2b/be4bfb066e3df6/US20030036000A1-20030220-D00001.png",
+    "https://patentimages.storage.googleapis.com/62/dc/af/b3b1ceca358625/US20030036000A1-20030220-D00002.png"
+  ],
+  "classifications": [
+    {
+      "code": "H01M4/13",
+      "description": "Electrodes for accumulators with non-aqueous electrolyte, e.g. for lithium-accumulators; Processes of manufacture thereof",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/133",
+      "description": "Electrodes based on carbonaceous material, e.g. graphite-intercalation compounds or CFx",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/137",
+      "description": "Electrodes based on electro-active polymers",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/366",
+      "description": "Composites as layered products",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/602",
+      "description": "Polymers",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/64",
+      "description": "Carriers or collectors",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2004/027",
+      "description": "Negative electrodes",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/04",
+      "description": "Processes of manufacture in general",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/587",
+      "description": "Carbonaceous material, e.g. graphite-intercalation compounds or CFx for inserting or intercalating light metals",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02E60/10",
+      "description": "Energy storage using batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    }
+  ],
+  "abstract": "A negative electrode for a rechargeable battery including: a current collector, a first layer containing a conductive material to occlude and release lithium ion, the first layer formed on the current collector, a second layer containing a metal selected from lithium and lithium alloy, the second layer formed on the first layer, and a third layer containing a lithium ion. conductive material, the third layer formed on the second layer. The third layer prevents the lithium and/or the lithium alloy in the second layer from being in contact with the electrolyte and smoothly feeds the lithium to the second layer to improve the efficiency of the negative electrode. The first layer can occlude and release the part of the lithium to be occluded and released, thereby reducing the volume change of the second layer. Such a structure of the negative electrode enables us to enhance cycling efficiency, and to attain long cycle life and good safety.",
+  "description_link": "https://serpapi.com/searches/6894652f8681800387acfa5c/google_patents_details/description.html",
+  "claims": [
+    "1. A negative electrode for a rechargeable battery comprising: \na current collector;  a first layer containing a conductive material to occlude and release lithium ion, the first layer formed on the current collector;  a second layer containing a metal selected from lithium and lithium alloy, the second layer formed on the first layer; and  a third layer containing a lithium ion conductive material, the third layer formed on the second layer",
+    "2. The negative electrode as defined in claim 1, wherein the second layer is an amorphous layer.",
+    "3. The negative electrode as defined in claim 1, wherein the first layer includes a carbon material as a main component.",
+    "4. The negative electrode as defined in claim 3, wherein the carbon material is one selected from a group consisting of graphite and amorphous carbon.",
+    "5. The negative electrode as defined in claim 1, wherein the third layer contains at least one compound selected from a group consisting of lithium carbonate, lithium oxide, lithium sulfide and lithium halide.",
+    "6. The negative electrode as defined in claim 1, wherein the third layer is an amorphous layer.",
+    "7. The negative electrode as defined in claim 1, wherein the third layer is a film formed by one method selected from a group consisting of an evaporation, a sputtering, a chemical vapor deposition, and a sol-gel deposition.",
+    "8. A lithium rechargeable battery comprising the negative electrode as defined in claim 1.",
+    "9. A negative electrode for a rechargeable battery comprising: \na current collector;  a first layer containing a conductive polymer, the first layer formed on the current collector;  a second layer containing a metal selected from lithium and lithium alloy, the second layer formed on the first layer; and  a third layer containing a lithium ion conductive material, the third layer formed on the second layer.",
+    "10. The negative electrode as defined in claim 9, wherein the conductive polymer is selected from a group consisting of polyacetylene, its derivative, polythiophene, its derivative and a condensate of quinone-based compound.",
+    "11. The negative electrode as defined in claim 9, wherein the conductive polymer is a mixture of an electron-conductive material and a rubber-like material.",
+    "12. The negative electrode as defined in claim 9, wherein the second layer is an amorphous layer.",
+    "13. The negative electrode as defined in claim 9, wherein the first layer includes a carbon material as a main component.",
+    "14. The negative electrode as defined in claim 13, wherein the carbon material is one selected from a croup consisting of graphite and amorphous carbon.",
+    "15. The negative electrode as defined in claim 9, wherein the third layer contains at least one compound selected from a group consisting of lithium carbonate, lithium oxide, lithium sulfide and lithium halide.",
+    "16. The negative electrode as defined in claim 9, wherein the third layer is an amorphous layer.",
+    "17. The negative electrode as defined in claim 9, wherein the third layer is a film formed by one method selected from a group consisting of an evaporation, a sputtering, a chemical vapor deposition and a sol-gel deposition.",
+    "18. A lithium rechargeable battery comprising the negative electrode as defined in claim 9."
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "JP2001-232716",
+      "filing_date": "2001-07-31"
+    },
+    {
+      "application_number": "JP2001232716A",
+      "representative_publication": "JP2003045415A",
+      "primary_language": "en",
+      "priority_date": "2001-07-31",
+      "filing_date": "2001-07-31",
+      "title": "Negative electrode for secondary battery"
+    }
+  ],
+  "family_id": "19064594",
+  "patent_citations": {
+    "original": [
+      {
+        "publication_number": "US6025094A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1994-11-23",
+        "publication_date": "2000-02-15",
+        "assignee_original": "Polyplus Battery Company, Inc.",
+        "title": "Protective coatings for negative electrodes",
+        "patent_id": "patent/US6025094A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS6025094A%2Fen"
+      },
+      {
+        "publication_number": "US6159635A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1998-09-29",
+        "publication_date": "2000-12-12",
+        "assignee_original": "Electrofuel Inc.",
+        "title": "Composite electrode including current collector",
+        "patent_id": "patent/US6159635A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS6159635A%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "US4547443A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1983-11-14",
+        "publication_date": "1985-10-15",
+        "assignee_original": "Atlantic-Richfield Company",
+        "title": "Unitary plate electrode",
+        "patent_id": "patent/US4547443A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS4547443A%2Fen"
+      },
+      {
+        "publication_number": "JPH0473862A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1990-07-06",
+        "publication_date": "1992-03-09",
+        "assignee_original": "Yuasa Corp",
+        "title": "Lithium secondary battery",
+        "patent_id": "patent/JPH0473862A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPH0473862A%2Fen"
+      },
+      {
+        "publication_number": "JPH07296812A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1994-04-28",
+        "publication_date": "1995-11-10",
+        "assignee_original": "Mitsubishi Cable Ind Ltd",
+        "title": "Negative electrode and li secondary battery",
+        "patent_id": "patent/JPH07296812A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPH07296812A%2Fen"
+      },
+      {
+        "publication_number": "JP3417054B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1994-04-28",
+        "publication_date": "2003-06-16",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u30c7\u30f3\u30bd\u30fc",
+        "title": "Manufacturing method of non-aqueous electrolyte secondary battery",
+        "patent_id": "patent/JP3417054B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP3417054B2%2Fen"
+      },
+      {
+        "publication_number": "JPH07326342A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1994-05-30",
+        "publication_date": "1995-12-12",
+        "assignee_original": "Mitsubishi Cable Ind Ltd",
+        "title": "Negative electrode for lithium secondary battery, and lithium secondary battery using the same",
+        "patent_id": "patent/JPH07326342A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPH07326342A%2Fen"
+      },
+      {
+        "publication_number": "JPH08250108A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1995-03-10",
+        "publication_date": "1996-09-27",
+        "assignee_original": "Toshiba Battery Co Ltd",
+        "title": "Manufacture of negative electrode for lithium secondary battery, and lithium secondary battery",
+        "patent_id": "patent/JPH08250108A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPH08250108A%2Fen"
+      },
+      {
+        "publication_number": "JPH10112307A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1996-10-07",
+        "publication_date": "1998-04-28",
+        "assignee_original": "Haibaru:Kk",
+        "title": "Nonaqueous electrolyte secondary battery",
+        "patent_id": "patent/JPH10112307A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPH10112307A%2Fen"
+      },
+      {
+        "publication_number": "US5846675A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1997-02-21",
+        "publication_date": "1998-12-08",
+        "assignee_original": "Samsung Display Devices Co., Ltd.",
+        "title": "Current collector for lithium ion batteries",
+        "patent_id": "patent/US5846675A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS5846675A%2Fen"
+      },
+      {
+        "publication_number": "JPH10284076A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1997-04-01",
+        "publication_date": "1998-10-23",
+        "assignee_original": "Matsushita Electric Ind Co Ltd",
+        "title": "Alkaline storage battery and method for manufacturing electrode thereof",
+        "patent_id": "patent/JPH10284076A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPH10284076A%2Fen"
+      },
+      {
+        "publication_number": "US6402795B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1998-02-18",
+        "publication_date": "2002-06-11",
+        "assignee_original": "Polyplus Battery Company, Inc.",
+        "title": "Plating metal negative electrodes under protective coatings",
+        "patent_id": "patent/US6402795B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS6402795B1%2Fen"
+      },
+      {
+        "publication_number": "JP3428428B2",
+        "primary_language": "en",
+        "priority_date": "1998-04-03",
+        "publication_date": "2003-07-22",
+        "assignee_original": "\u677e\u4e0b\u96fb\u5668\u7523\u696d\u682a\u5f0f\u4f1a\u793e",
+        "title": "Negative electrode for non-aqueous electrolyte battery and method for producing the same",
+        "patent_id": "patent/JP3428428B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP3428428B2%2Fen"
+      },
+      {
+        "publication_number": "CN1212682C",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1999-11-23",
+        "publication_date": "2005-07-27",
+        "assignee_original": "\u5206\u5b50\u6280\u672f\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Lithium anodes for electrochemical cells",
+        "patent_id": "patent/CN1212682C/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN1212682C%2Fen"
+      },
+      {
+        "publication_number": "JP3812324B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2000-11-06",
+        "publication_date": "2006-08-23",
+        "assignee_original": "\u65e5\u672c\u96fb\u6c17\u682a\u5f0f\u4f1a\u793e",
+        "title": "Lithium secondary battery and manufacturing method thereof",
+        "patent_id": "patent/JP3812324B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP3812324B2%2Fen"
+      }
+    ]
+  },
+  "cited_by": {
+    "original": [
+      {
+        "publication_number": "US20060051674A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2004-09-03",
+        "publication_date": "2006-03-09",
+        "assignee_original": "The Hong Kong University Of Science And Technology",
+        "title": "Lithium-ion battery incorporating carbon nanostructure materials",
+        "patent_id": "patent/US20060051674A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20060051674A1%2Fen"
+      },
+      {
+        "publication_number": "US20060051282A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2004-09-03",
+        "publication_date": "2006-03-09",
+        "assignee_original": "The Hong Kong University Of Science And Technology",
+        "title": "Synthesis of carbon nanostructures",
+        "patent_id": "patent/US20060051282A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20060051282A1%2Fen"
+      },
+      {
+        "publication_number": "US20080113270A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2006-03-20",
+        "publication_date": "2008-05-15",
+        "assignee_original": "Takakazu Hirose",
+        "title": "Anode and battery",
+        "patent_id": "patent/US20080113270A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20080113270A1%2Fen"
+      },
+      {
+        "publication_number": "US20090029255A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2005-02-10",
+        "publication_date": "2009-01-29",
+        "assignee_original": "Showa, Denko K.K.",
+        "title": "Secondary-battery current collector, secondary-battery cathode, secondary-battery anode, secondary battery and production method thereof",
+        "patent_id": "patent/US20090029255A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20090029255A1%2Fen"
+      },
+      {
+        "publication_number": "US20110177396A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2010-01-15",
+        "publication_date": "2011-07-21",
+        "assignee_original": "Semiconductor Energy Laboratory Co., Ltd.",
+        "title": "Electricity storage device",
+        "patent_id": "patent/US20110177396A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20110177396A1%2Fen"
+      },
+      {
+        "publication_number": "US20150111101A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2013-10-22",
+        "publication_date": "2015-04-23",
+        "assignee_original": "Semiconductor Energy Laboratory Co., Ltd.",
+        "title": "Power storage device electrode, method for manufacturing the same, power storage device, and electronic device",
+        "patent_id": "patent/US20150111101A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20150111101A1%2Fen"
+      },
+      {
+        "publication_number": "US20150228978A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2014-02-11",
+        "publication_date": "2015-08-13",
+        "assignee_original": "Corning Incorporated",
+        "title": "Lithium ion batteries including stabilized lithium composite particles",
+        "patent_id": "patent/US20150228978A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20150228978A1%2Fen"
+      },
+      {
+        "publication_number": "WO2015161053A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2014-04-16",
+        "publication_date": "2015-10-22",
+        "assignee_original": "Witricity Corporation",
+        "title": "Wireless energy transfer for mobile device applications",
+        "patent_id": "patent/WO2015161053A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2015161053A1%2Fen"
+      },
+      {
+        "publication_number": "US20160211513A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-01-15",
+        "publication_date": "2016-07-21",
+        "assignee_original": "Nissan North America, Inc.",
+        "title": "Electrode structure having alternating composite layers",
+        "patent_id": "patent/US20160211513A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20160211513A1%2Fen"
+      },
+      {
+        "publication_number": "US20170033363A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-07-31",
+        "publication_date": "2017-02-02",
+        "assignee_original": "Robert Bosch Gmbh",
+        "title": "Method for producing an electrode of a lithium-ion battery",
+        "patent_id": "patent/US20170033363A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20170033363A1%2Fen"
+      },
+      {
+        "publication_number": "WO2017019436A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-07-27",
+        "publication_date": "2017-02-02",
+        "assignee_original": "3M Innovative Properties Company",
+        "title": "Graphite modified lithium metal electrode",
+        "patent_id": "patent/WO2017019436A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2017019436A1%2Fen"
+      },
+      {
+        "publication_number": "US20170365854A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-06-21",
+        "publication_date": "2017-12-21",
+        "assignee_original": "Applied Materials, Inc.",
+        "title": "Interphase layer for improved lithium metal cycling",
+        "patent_id": "patent/US20170365854A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20170365854A1%2Fen"
+      },
+      {
+        "publication_number": "WO2018224334A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-06-09",
+        "publication_date": "2018-12-13",
+        "assignee_original": "Robert Bosch Gmbh",
+        "title": "Battery cell with anode protective layer",
+        "patent_id": "patent/WO2018224334A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2018224334A1%2Fen"
+      },
+      {
+        "publication_number": "US20190214642A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-07-05",
+        "publication_date": "2019-07-11",
+        "assignee_original": "Kratos LLC",
+        "title": "Passivated Pre-Lithiated Micron and Sub-Micron Group IVA Particles and Methods of Preparation Thereof",
+        "patent_id": "patent/US20190214642A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20190214642A1%2Fen"
+      },
+      {
+        "publication_number": "US10381642B2",
+        "primary_language": "en",
+        "priority_date": "2013-06-21",
+        "publication_date": "2019-08-13",
+        "assignee_original": "HYDRO-QU\u00e9BEC",
+        "title": "Anode for high-energy batteries",
+        "patent_id": "patent/US10381642B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10381642B2%2Fen"
+      },
+      {
+        "publication_number": "US20200335769A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-04-03",
+        "publication_date": "2020-10-22",
+        "assignee_original": "Lg Chem, Ltd.",
+        "title": "Negative electrode for lithium secondary battery, method of producing the same and lithium secondary battery including the same",
+        "patent_id": "patent/US20200335769A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20200335769A1%2Fen"
+      },
+      {
+        "publication_number": "EP3879604A4",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-11-09",
+        "publication_date": "2022-06-29",
+        "assignee_original": "Grinergy Co.,Ltd.",
+        "title": "Surface treatment method for lithium metal negative electrode, surface-treated lithium metal negative electrode, and lithium metal battery comprising same",
+        "patent_id": "patent/EP3879604A4/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3879604A4%2Fen"
+      },
+      {
+        "publication_number": "US11539039B2",
+        "primary_language": "en",
+        "priority_date": "2017-01-23",
+        "publication_date": "2022-12-27",
+        "assignee_original": "Lg Energy Solution, Ltd.",
+        "title": "Negative electrode for lithium secondary battery, lithium secondary battery comprising the same, and preparation method thereof",
+        "patent_id": "patent/US11539039B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11539039B2%2Fen"
+      },
+      {
+        "publication_number": "US11631922B2",
+        "primary_language": "en",
+        "priority_date": "2017-08-17",
+        "publication_date": "2023-04-18",
+        "assignee_original": "Applied Materials, Inc.",
+        "title": "Olefin separator free Li-ion battery",
+        "patent_id": "patent/US11631922B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11631922B2%2Fen"
+      },
+      {
+        "publication_number": "US11637280B2",
+        "primary_language": "en",
+        "priority_date": "2017-03-31",
+        "publication_date": "2023-04-25",
+        "assignee_original": "Kratos LLC",
+        "title": "Precharged negative electrode material for secondary battery",
+        "patent_id": "patent/US11637280B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11637280B2%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "US6761744B1",
+        "primary_language": "en",
+        "priority_date": "1999-07-16",
+        "publication_date": "2004-07-13",
+        "assignee_original": "Quallion Llc",
+        "title": "Lithium thin film lamination technology on electrode to increase battery capacity",
+        "patent_id": "patent/US6761744B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS6761744B1%2Fen"
+      },
+      {
+        "publication_number": "US8445137B1",
+        "primary_language": "en",
+        "priority_date": "2002-11-27",
+        "publication_date": "2013-05-21",
+        "assignee_original": "Quallion Llc",
+        "title": "Primary battery having sloped voltage decay",
+        "patent_id": "patent/US8445137B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8445137B1%2Fen"
+      },
+      {
+        "publication_number": "CA2501562A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2002-10-07",
+        "publication_date": "2004-04-15",
+        "assignee_original": "Alexander Lyubomirskiy",
+        "title": "Method of manufacture of an electrode for electrochemical devices",
+        "patent_id": "patent/CA2501562A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCA2501562A1%2Fen"
+      },
+      {
+        "publication_number": "JP2005050669A",
+        "primary_language": "en",
+        "priority_date": "2003-07-28",
+        "publication_date": "2005-02-24",
+        "assignee_original": "Tdk Corp",
+        "title": "Electrode and electrochemical element using it",
+        "patent_id": "patent/JP2005050669A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2005050669A%2Fen"
+      },
+      {
+        "publication_number": "JP4920880B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2003-09-26",
+        "publication_date": "2012-04-18",
+        "assignee_original": "\u4e09\u661f\u30a8\u30b9\u30c7\u30a3\u30a2\u30a4\u682a\u5f0f\u4f1a\u793e",
+        "title": "Lithium ion secondary battery",
+        "patent_id": "patent/JP4920880B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4920880B2%2Fen"
+      },
+      {
+        "publication_number": "EP1678728B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2003-10-14",
+        "publication_date": "2009-08-19",
+        "assignee_original": "Gen3 Partners, Inc.",
+        "title": "Electrode for energy storage devices and electrochemical supercapacitor based on said electrode",
+        "patent_id": "patent/EP1678728B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP1678728B1%2Fen"
+      },
+      {
+        "publication_number": "JP2005194393A",
+        "primary_language": "en",
+        "priority_date": "2004-01-07",
+        "publication_date": "2005-07-21",
+        "assignee_original": "Hitachi Chem Co Ltd",
+        "title": "Adhesive film for circuit connection, and circuit connection structure",
+        "patent_id": "patent/JP2005194393A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2005194393A%2Fen"
+      },
+      {
+        "publication_number": "CN100435389C",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2004-04-01",
+        "publication_date": "2008-11-19",
+        "assignee_original": "\u4f4f\u53cb\u7535\u6c14\u5de5\u4e1a\u682a\u5f0f\u4f1a\u793e",
+        "title": "Lithium secondary battery negative electrode constituent material and manufacturing method thereof",
+        "patent_id": "patent/CN100435389C/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN100435389C%2Fen"
+      },
+      {
+        "publication_number": "FR2873854A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2004-07-30",
+        "publication_date": "2006-02-03",
+        "assignee_original": "Commissariat Energie Atomique",
+        "title": "PROCESS FOR PRODUCING A LITHIUM ELECTRODE, LITHIUM ELECTRODE THAT CAN BE OBTAINED BY THIS METHOD AND USES THEREOF",
+        "patent_id": "patent/FR2873854A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FFR2873854A1%2Fen"
+      },
+      {
+        "publication_number": "JP2005290394A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2005-07-04",
+        "publication_date": "2005-10-20",
+        "assignee_original": "Hitachi Chem Co Ltd",
+        "title": "Adhesive film for connecting circuit and method for producing circuit board using the same",
+        "patent_id": "patent/JP2005290394A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2005290394A%2Fen"
+      },
+      {
+        "publication_number": "JP4876531B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2005-10-27",
+        "publication_date": "2012-02-15",
+        "assignee_original": "\u30d1\u30ca\u30bd\u30cb\u30c3\u30af\u682a\u5f0f\u4f1a\u793e",
+        "title": "Negative electrode for lithium secondary battery and method for producing lithium secondary battery",
+        "patent_id": "patent/JP4876531B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4876531B2%2Fen"
+      },
+      {
+        "publication_number": "JP5114950B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2006-02-13",
+        "publication_date": "2013-01-09",
+        "assignee_original": "\u65e5\u7523\u81ea\u52d5\u8eca\u682a\u5f0f\u4f1a\u793e",
+        "title": "Battery module, assembled battery, and vehicle equipped with these batteries",
+        "patent_id": "patent/JP5114950B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5114950B2%2Fen"
+      },
+      {
+        "publication_number": "EP2008288A2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2006-03-24",
+        "publication_date": "2008-12-31",
+        "assignee_original": "Gen3 Partners, Inc.",
+        "title": "Method for manufacturing an energy storage device",
+        "patent_id": "patent/EP2008288A2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP2008288A2%2Fen"
+      },
+      {
+        "publication_number": "US20100285358A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-05-07",
+        "publication_date": "2010-11-11",
+        "assignee_original": "Amprius, Inc.",
+        "title": "Electrode Including Nanostructures for Rechargeable Cells",
+        "patent_id": "patent/US20100285358A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20100285358A1%2Fen"
+      },
+      {
+        "publication_number": "JP5375449B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-08-31",
+        "publication_date": "2013-12-25",
+        "assignee_original": "\u65e5\u7523\u81ea\u52d5\u8eca\u682a\u5f0f\u4f1a\u793e",
+        "title": "Current collector for bipolar secondary battery",
+        "patent_id": "patent/JP5375449B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5375449B2%2Fen"
+      },
+      {
+        "publication_number": "KR20110035906A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-09-30",
+        "publication_date": "2011-04-06",
+        "assignee_original": "\uac00\ubd80\uc2dc\ud0a4\uac00\uc774\uc0e4 \ud55c\ub3c4\uc624\ub530\uc774 \uc5d0\ub124\ub8e8\uae30 \ucf04\ud050\uc1fc",
+        "title": "Capacitor",
+        "patent_id": "patent/KR20110035906A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20110035906A%2Fen"
+      },
+      {
+        "publication_number": "WO2011158948A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2010-06-18",
+        "publication_date": "2011-12-22",
+        "assignee_original": "Semiconductor Energy Laboratory Co., Ltd.",
+        "title": "Method of manufacturing power storage device",
+        "patent_id": "patent/WO2011158948A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2011158948A1%2Fen"
+      },
+      {
+        "publication_number": "CN102544432A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2010-12-13",
+        "publication_date": "2012-07-04",
+        "assignee_original": "\u4f9d\u8bfa\u7279\u751f\u7269\u80fd\u91cf\u63a7\u80a1\u516c\u53f8",
+        "title": "Positive electrode and battery with same",
+        "patent_id": "patent/CN102544432A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN102544432A%2Fen"
+      },
+      {
+        "publication_number": "KR101353262B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2013-04-19",
+        "publication_date": "2014-01-23",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc140\ubaa8\ud2f0\ube0c",
+        "title": "Metal foam for electrode of lithium secondary battery, preparing method thereof and lithium secondary battery including the metalfoam",
+        "patent_id": "patent/KR101353262B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101353262B1%2Fen"
+      },
+      {
+        "publication_number": "KR101621745B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2013-07-31",
+        "publication_date": "2016-05-17",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc5d8\uc9c0\ud654\ud559",
+        "title": "Thin Film Type Battery Cell Having Improved Flexibility and Manufacturing Method Thereof",
+        "patent_id": "patent/KR101621745B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101621745B1%2Fen"
+      },
+      {
+        "publication_number": "US9905854B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2013-09-03",
+        "publication_date": "2018-02-27",
+        "assignee_original": "Samsung Sdi Co., Ltd.",
+        "title": "Electrode for rechargeable lithium battery and rechargeable lithium battery including the same",
+        "patent_id": "patent/US9905854B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9905854B2%2Fen"
+      },
+      {
+        "publication_number": "CN106340616B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-09-30",
+        "publication_date": "2019-08-06",
+        "assignee_original": "\u4e0a\u6d77\u7a7a\u95f4\u7535\u6e90\u7814\u7a76\u6240",
+        "title": "A lithium negative electrode with sandwich structure for lithium battery and preparation method thereof",
+        "patent_id": "patent/CN106340616B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN106340616B%2Fen"
+      },
+      {
+        "publication_number": "KR102168331B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-01-16",
+        "publication_date": "2020-10-22",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc5d8\uc9c0\ud654\ud559",
+        "title": "An anode for lithium secondary battery with lithium metal layer having fine patterns and protective layer",
+        "patent_id": "patent/KR102168331B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102168331B1%2Fen"
+      },
+      {
+        "publication_number": "US20190036120A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-07-31",
+        "publication_date": "2019-01-31",
+        "assignee_original": "Robert Bosch Gmbh",
+        "title": "Amorphous LiF as an Artificial SEI Layer for Lithium Batteries",
+        "patent_id": "patent/US20190036120A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20190036120A1%2Fen"
+      },
+      {
+        "publication_number": "EP3553203B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-02-07",
+        "publication_date": "2022-11-30",
+        "assignee_original": "ULVAC, Inc.",
+        "title": "Thin film formation method and thin film formation device",
+        "patent_id": "patent/EP3553203B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3553203B1%2Fen"
+      },
+      {
+        "publication_number": "WO2019236898A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-06-07",
+        "publication_date": "2019-12-12",
+        "assignee_original": "Lin Chen",
+        "title": "Materials and methods for components of lithium batteries",
+        "patent_id": "patent/WO2019236898A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2019236898A1%2Fen"
+      },
+      {
+        "publication_number": "CN109686921B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-11-21",
+        "publication_date": "2021-06-11",
+        "assignee_original": "\u6e05\u534e\u5927\u5b66",
+        "title": "Composite metal lithium cathode with lithium-carbon composite interface layer and preparation method thereof",
+        "patent_id": "patent/CN109686921B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109686921B%2Fen"
+      },
+      {
+        "publication_number": "CN109921097B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-03-21",
+        "publication_date": "2021-12-03",
+        "assignee_original": "\u4e2d\u56fd\u79d1\u5b66\u9662\u4e0a\u6d77\u5fae\u7cfb\u7edf\u4e0e\u4fe1\u606f\u6280\u672f\u7814\u7a76\u6240",
+        "title": "Preparation method of all-solid-state battery and all-solid-state battery obtained by preparation method",
+        "patent_id": "patent/CN109921097B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109921097B%2Fen"
+      },
+      {
+        "publication_number": "CN115249787A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-04-28",
+        "publication_date": "2022-10-28",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6751\u7530\u5236\u4f5c\u6240",
+        "title": "A lithium ion secondary battery negative electrode, a preparation method thereof, and a lithium ion secondary battery",
+        "patent_id": "patent/CN115249787A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN115249787A%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "US6777134B2",
+      "primary_language": "en",
+      "publication_date": "2004-08-17",
+      "title": "Negative electrode for rechargeable battery",
+      "patent_id": "patent/US6777134B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS6777134B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP3982230B2",
+      "primary_language": "en",
+      "publication_date": "2007-09-26",
+      "title": "Secondary battery negative electrode and secondary battery using the same",
+      "patent_id": "patent/JP3982230B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP3982230B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP4033074B2",
+      "primary_language": "en",
+      "publication_date": "2008-01-16",
+      "title": "Secondary battery electrolyte and secondary battery using the same",
+      "patent_id": "patent/JP4033074B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4033074B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US8124278B2",
+      "primary_language": "en",
+      "publication_date": "2012-02-28",
+      "title": "Nonaqueous electrolyte secondary battery and method for manufacturing electrode of nonaqueous electrolyte secondary battery",
+      "patent_id": "patent/US8124278B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8124278B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US8764853B2",
+      "primary_language": "en",
+      "publication_date": "2014-07-01",
+      "title": "Non-aqueous electrolytic solutions and electrochemical cells comprising the same",
+      "patent_id": "patent/US8764853B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8764853B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US8257858B2",
+      "primary_language": "en",
+      "publication_date": "2012-09-04",
+      "title": "Lithium ion secondary battery and method for forming negative electrode plate for lithium ion secondary battery",
+      "patent_id": "patent/US8257858B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8257858B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP4379567B2",
+      "primary_language": "en",
+      "publication_date": "2009-12-09",
+      "title": "Secondary battery electrolyte and secondary battery using the same",
+      "patent_id": "patent/JP4379567B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4379567B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US9088036B2",
+      "primary_language": "en",
+      "publication_date": "2015-07-21",
+      "title": "Rechargeable lithium battery",
+      "patent_id": "patent/US9088036B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9088036B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20060024586A1",
+      "primary_language": "en",
+      "publication_date": "2006-02-02",
+      "title": "Nonaqueous electrolyte solution for secondary battery and nonaqueous electrolyte secondary battery",
+      "patent_id": "patent/US20060024586A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20060024586A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US8535834B1",
+      "primary_language": "en",
+      "publication_date": "2013-09-17",
+      "title": "Battery having electrolyte including multiple passivation layer forming components",
+      "patent_id": "patent/US8535834B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8535834B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20140134461A1",
+      "primary_language": "en",
+      "publication_date": "2014-05-15",
+      "title": "Secondary battery",
+      "patent_id": "patent/US20140134461A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20140134461A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US7419747B2",
+      "primary_language": "en",
+      "publication_date": "2008-09-02",
+      "title": "Electrolyte for secondary battery and secondary battery using same",
+      "patent_id": "patent/US7419747B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS7419747B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20140127575A1",
+      "primary_language": "en",
+      "publication_date": "2014-05-08",
+      "title": "Positive active material for lithium sulfur battery and lithium sulfur battery comprising same",
+      "patent_id": "patent/US20140127575A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20140127575A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20050106464A1",
+      "primary_language": "en",
+      "publication_date": "2005-05-19",
+      "title": "Lithium secondary battery",
+      "patent_id": "patent/US20050106464A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20050106464A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10224567B2",
+      "primary_language": "en",
+      "publication_date": "2019-03-05",
+      "title": "Battery having electrolyte including multiple passivation layer forming components",
+      "patent_id": "patent/US10224567B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10224567B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20080005307A",
+      "primary_language": "en",
+      "publication_date": "2008-01-10",
+      "title": "Non-aqueous electrolyte and non-aqueous electrolyte secondary battery for secondary battery",
+      "patent_id": "patent/KR20080005307A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20080005307A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP4433163B2",
+      "primary_language": "en",
+      "publication_date": "2010-03-17",
+      "title": "Electrolytic solution for lithium secondary battery and lithium secondary battery using the same",
+      "patent_id": "patent/JP4433163B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4433163B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20090042097A1",
+      "primary_language": "en",
+      "publication_date": "2009-02-12",
+      "title": "Negative electrode current collector for lithium ion secondary battery, negative electrode for lithium ion secondary battery, and lithium ion secondary battery",
+      "patent_id": "patent/US20090042097A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20090042097A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP4304570B2",
+      "primary_language": "en",
+      "publication_date": "2009-07-29",
+      "title": "Non-aqueous electrolyte and secondary battery using the same",
+      "patent_id": "patent/JP4304570B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4304570B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20220118456A",
+      "primary_language": "en",
+      "publication_date": "2022-08-25",
+      "title": "Alkali metal electrode and manufacturing method thereof",
+      "patent_id": "patent/KR20220118456A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20220118456A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP4265169B2",
+      "primary_language": "en",
+      "publication_date": "2009-05-20",
+      "title": "Secondary battery electrolyte and secondary battery using the same",
+      "patent_id": "patent/JP4265169B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4265169B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20090098451A1",
+      "primary_language": "en",
+      "publication_date": "2009-04-16",
+      "title": "Lithium ion secondary battery",
+      "patent_id": "patent/US20090098451A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20090098451A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2005019312A",
+      "primary_language": "en",
+      "publication_date": "2005-01-20",
+      "title": "Non-aqueous electrolyte secondary battery electrode and non-aqueous electrolyte secondary battery",
+      "patent_id": "patent/JP2005019312A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2005019312A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP4078864B2",
+      "primary_language": "en",
+      "publication_date": "2008-04-23",
+      "title": "Negative electrode for secondary battery and secondary battery",
+      "patent_id": "patent/JP4078864B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4078864B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP4525018B2",
+      "primary_language": "en",
+      "publication_date": "2010-08-18",
+      "title": "Electrolytic solution for lithium secondary battery and lithium secondary battery using the same",
+      "patent_id": "patent/JP4525018B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4525018B2%2Fen"
+    }
+  ],
+  "legal_events": [
+    {
+      "date": "2002-07-31",
+      "code": "AS",
+      "title": "Assignment",
+      "attributes": [
+        {
+          "label": "Owner name",
+          "value": "NEC CORPORATION, JAPAN"
+        },
+        {
+          "label": "Free format text",
+          "value": "ASSIGNMENT OF ASSIGNORS INTEREST;ASSIGNORS:MORI, MITSUHIRO;YAMAMOTO, HIRONORI;UTSUGI, KOJI;AND OTHERS;REEL/FRAME:013166/0741"
+        },
+        {
+          "label": "Effective date",
+          "value": "20020729"
+        }
+      ]
+    },
+    {
+      "date": "2004-07-29",
+      "code": "STCF",
+      "title": "Information on status: patent grant",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PATENTED CASE"
+        }
+      ]
+    },
+    {
+      "date": "2007-12-08",
+      "code": "FEPP",
+      "title": "Fee payment procedure",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PAYER NUMBER DE-ASSIGNED (ORIGINAL EVENT CODE: RMPN); ENTITY STATUS OF PATENT OWNER: LARGE ENTITY"
+        },
+        {
+          "label": "Free format text",
+          "value": "PAYOR NUMBER ASSIGNED (ORIGINAL EVENT CODE: ASPN); ENTITY STATUS OF PATENT OWNER: LARGE ENTITY"
+        }
+      ]
+    },
+    {
+      "date": "2008-01-25",
+      "code": "FPAY",
+      "title": "Fee payment",
+      "attributes": [
+        {
+          "label": "Year of fee payment",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "date": "2011-09-21",
+      "code": "FPAY",
+      "title": "Fee payment",
+      "attributes": [
+        {
+          "label": "Year of fee payment",
+          "value": "8"
+        }
+      ]
+    },
+    {
+      "date": "2016-02-03",
+      "code": "FPAY",
+      "title": "Fee payment",
+      "attributes": [
+        {
+          "label": "Year of fee payment",
+          "value": "12"
+        }
+      ]
+    }
+  ],
+  "concepts": {
+    "match": [
+      {
+        "id": "229910052744",
+        "name": "lithium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 73
+      },
+      {
+        "id": "WHXSMMKQMYFTQS-UHFFFAOYSA-N",
+        "name": "Lithium",
+        "domain": "Chemical compound",
+        "smiles": "[Li]",
+        "inchi_key": "WHXSMMKQMYFTQS-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 55
+      },
+      {
+        "id": "229910000733",
+        "name": "Li alloy",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 15
+      },
+      {
+        "id": "239000001989",
+        "name": "lithium alloy",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 15
+      },
+      {
+        "id": "239000004020",
+        "name": "conductor",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 13
+      },
+      {
+        "id": "HBBGRARXTFLTSG-UHFFFAOYSA-N",
+        "name": "Lithium ion",
+        "domain": "Chemical compound",
+        "smiles": "[Li+]",
+        "inchi_key": "HBBGRARXTFLTSG-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 10
+      },
+      {
+        "id": "229910001416",
+        "name": "lithium ion",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 10
+      },
+      {
+        "id": "229910052751",
+        "name": "metal",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "239000002184",
+        "name": "metal",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "OKTJSMMVPCPJKN-UHFFFAOYSA-N",
+        "name": "Carbon",
+        "domain": "Chemical compound",
+        "smiles": "[C]",
+        "inchi_key": "OKTJSMMVPCPJKN-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 28
+      },
+      {
+        "id": "-1",
+        "name": "lithium halide",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 26
+      },
+      {
+        "id": "229910002804",
+        "name": "graphite",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 19
+      },
+      {
+        "id": "239000010439",
+        "name": "graphite",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 19
+      },
+      {
+        "id": "239000000463",
+        "name": "material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 13
+      },
+      {
+        "id": "150000001875",
+        "name": "compounds",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "229920001940",
+        "name": "conductive polymer",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "229910052808",
+        "name": "lithium carbonate",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "238000000034",
+        "name": "method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "238000000151",
+        "name": "deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "FUJCRWPEOMXPAD-UHFFFAOYSA-N",
+        "name": "lithium oxide",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[Li+].[O-2]",
+        "inchi_key": "FUJCRWPEOMXPAD-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "230000008021",
+        "name": "deposition",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "AZQWKYJCGOJGHM-UHFFFAOYSA-N",
+        "name": "1,4-benzoquinone",
+        "domain": "Chemical compound",
+        "smiles": "O=C1C=CC(=O)C=C1",
+        "inchi_key": "AZQWKYJCGOJGHM-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "XGZVUEUWXADBQD-UHFFFAOYSA-L",
+        "name": "lithium carbonate",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[Li+].[O-]C([O-])=O",
+        "inchi_key": "XGZVUEUWXADBQD-UHFFFAOYSA-L",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910001947",
+        "name": "lithium oxide",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000000203",
+        "name": "mixture",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910003481",
+        "name": "amorphous carbon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000005229",
+        "name": "chemical vapour deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "GLNWILHOFOBOFD-UHFFFAOYSA-N",
+        "name": "lithium sulfide",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[Li+].[S-2]",
+        "inchi_key": "GLNWILHOFOBOFD-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000004544",
+        "name": "sputter deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "HSFWRNGVRCDJHI-UHFFFAOYSA-N",
+        "name": "alpha-acetylene",
+        "domain": "Natural products",
+        "smiles": "C#C",
+        "inchi_key": "HSFWRNGVRCDJHI-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920001197",
+        "name": "polyacetylene",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920000123",
+        "name": "polythiophene",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000003575",
+        "name": "carbonaceous material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims"
+        ],
+        "count": 4
+      },
+      {
+        "id": "230000008020",
+        "name": "evaporation",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "claims"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000001704",
+        "name": "evaporation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims"
+        ],
+        "count": 2
+      },
+      {
+        "id": "206010011416",
+        "name": "Croup infectious",
+        "domain": "Diseases",
+        "similarity": 0.0,
+        "sections": [
+          "claims"
+        ],
+        "count": 1
+      },
+      {
+        "id": "201000010549",
+        "name": "croup",
+        "domain": "Diseases",
+        "similarity": 0.0,
+        "sections": [
+          "claims"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000008859",
+        "name": "change",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "abstract",
+          "description"
+        ],
+        "count": 16
+      },
+      {
+        "id": "239000003792",
+        "name": "electrolyte",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "abstract",
+          "description"
+        ],
+        "count": 12
+      },
+      {
+        "id": "230000001351",
+        "name": "cycling effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "abstract",
+          "description"
+        ],
+        "count": 11
+      },
+      {
+        "id": "239000010410",
+        "name": "layer",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 131
+      },
+      {
+        "id": "PQXKHYXIUOZZFA-UHFFFAOYSA-M",
+        "name": "lithium fluoride",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[F-]",
+        "inchi_key": "PQXKHYXIUOZZFA-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 27
+      },
+      {
+        "id": "230000015572",
+        "name": "biosynthetic process",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 12
+      },
+      {
+        "id": "230000000052",
+        "name": "comparative effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 12
+      },
+      {
+        "id": "238000006243",
+        "name": "chemical reaction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 11
+      },
+      {
+        "id": "210000001787",
+        "name": "dendrite",
+        "domain": "Anatomy",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 11
+      },
+      {
+        "id": "229910052799",
+        "name": "carbon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "AMXOYNBUYSYVKV-UHFFFAOYSA-M",
+        "name": "lithium bromide",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[Br-]",
+        "inchi_key": "AMXOYNBUYSYVKV-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "KWGKDLIKAYFUFQ-UHFFFAOYSA-M",
+        "name": "lithium chloride",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[Cl-]",
+        "inchi_key": "KWGKDLIKAYFUFQ-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "229910000676",
+        "name": "Si alloy",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "239000013078",
+        "name": "crystal",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "150000002642",
+        "name": "lithium compounds",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "229920002981",
+        "name": "polyvinylidene fluoride",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "KMTRUDSVKNLOMY-UHFFFAOYSA-N",
+        "name": "Ethylene carbonate",
+        "domain": "Chemical compound",
+        "smiles": "O=C1OCCO1",
+        "inchi_key": "KMTRUDSVKNLOMY-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "KRHYYFGTRYWZRS-UHFFFAOYSA-N",
+        "name": "Fluorane",
+        "domain": "Chemical compound",
+        "smiles": "F",
+        "inchi_key": "KRHYYFGTRYWZRS-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "VYPSYNLAJGMNEJ-UHFFFAOYSA-N",
+        "name": "Silicium dioxide",
+        "domain": "Chemical compound",
+        "smiles": "O=[Si]=O",
+        "inchi_key": "VYPSYNLAJGMNEJ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910052782",
+        "name": "aluminium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "230000015556",
+        "name": "catabolic process",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000002131",
+        "name": "composite material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "238000006731",
+        "name": "degradation reaction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000008151",
+        "name": "electrolyte solution",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910000040",
+        "name": "hydrogen fluoride",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "HSZCZNFXUDYRKD-UHFFFAOYSA-M",
+        "name": "lithium iodide",
+        "domain": "Inorganic materials",
+        "smiles": "[Li+].[I-]",
+        "inchi_key": "HSZCZNFXUDYRKD-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000007774",
+        "name": "positive electrode material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000007787",
+        "name": "solid",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000002904",
+        "name": "solvent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "DLYUQMMRRRQYAE-UHFFFAOYSA-N",
+        "name": "tetraphosphorus decaoxide",
+        "domain": "Chemical compound",
+        "smiles": "O1P(O2)(=O)OP3(=O)OP1(=O)OP2(=O)O3",
+        "inchi_key": "DLYUQMMRRRQYAE-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "WEVYAHXRMPXWCK-UHFFFAOYSA-N",
+        "name": "Acetonitrile",
+        "domain": "Chemical compound",
+        "smiles": "CC#N",
+        "inchi_key": "WEVYAHXRMPXWCK-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "RYGMFSIKBFXOCR-UHFFFAOYSA-N",
+        "name": "Copper",
+        "domain": "Chemical compound",
+        "smiles": "[Cu]",
+        "inchi_key": "RYGMFSIKBFXOCR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "OIFBSDVPJOWBCH-UHFFFAOYSA-N",
+        "name": "Diethyl carbonate",
+        "domain": "Chemical compound",
+        "smiles": "CCOC(=O)OCC",
+        "inchi_key": "OIFBSDVPJOWBCH-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "RTZKZFJDLAIYFH-UHFFFAOYSA-N",
+        "name": "Diethyl ether",
+        "domain": "Chemical compound",
+        "smiles": "CCOCC",
+        "inchi_key": "RTZKZFJDLAIYFH-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229910007857",
+        "name": "Li-Al",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229910001290",
+        "name": "LiPF6",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "WMFOQBRAJBCJND-UHFFFAOYSA-M",
+        "name": "Lithium hydroxide",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[OH-]",
+        "inchi_key": "WMFOQBRAJBCJND-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229910008447",
+        "name": "Li\u2014Al",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "ZMXDDKWLCZADIW-UHFFFAOYSA-N",
+        "name": "N,N-Dimethylformamide",
+        "domain": "Chemical compound",
+        "smiles": "CN(C)C=O",
+        "inchi_key": "ZMXDDKWLCZADIW-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "SECXISVLQFMRJM-UHFFFAOYSA-N",
+        "name": "N-Methylpyrrolidone",
+        "domain": "Chemical compound",
+        "smiles": "CN1CCCC1=O",
+        "inchi_key": "SECXISVLQFMRJM-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000002033",
+        "name": "PVDF binder",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "ZVLDJSZFKQJMKD-UHFFFAOYSA-N",
+        "name": "[Li].[Si]",
+        "domain": "Chemical compound",
+        "smiles": "[Li].[Si]",
+        "inchi_key": "ZVLDJSZFKQJMKD-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "XAGFODPZIPBFFR-UHFFFAOYSA-N",
+        "name": "aluminium",
+        "domain": "Chemical compound",
+        "smiles": "[Al]",
+        "inchi_key": "XAGFODPZIPBFFR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "230000007547",
+        "name": "defect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "230000000694",
+        "name": "effects",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000011888",
+        "name": "foil",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229910003002",
+        "name": "lithium salt",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "159000000002",
+        "name": "lithium salts",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000002156",
+        "name": "mixing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000007773",
+        "name": "negative electrode material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000003960",
+        "name": "organic solvent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000005518",
+        "name": "polymer electrolyte",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000010298",
+        "name": "pulverizing process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "230000001629",
+        "name": "suppression",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "ZZXUZKXVROWEIF-UHFFFAOYSA-N",
+        "name": "1,2-butylene carbonate",
+        "domain": "Chemical compound",
+        "smiles": "CCC1COC(=O)O1",
+        "inchi_key": "ZZXUZKXVROWEIF-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "VAYTZRYEBVHVLE-UHFFFAOYSA-N",
+        "name": "1,3-dioxol-2-one",
+        "domain": "Chemical compound",
+        "smiles": "O=C1OC=CO1",
+        "inchi_key": "VAYTZRYEBVHVLE-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "WNXJIVFYUVYPPR-UHFFFAOYSA-N",
+        "name": "1,3-dioxolane",
+        "domain": "Chemical compound",
+        "smiles": "C1COCO1",
+        "inchi_key": "WNXJIVFYUVYPPR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "YEJRWHAVMIAJKC-UHFFFAOYSA-N",
+        "name": "4-Butyrolactone",
+        "domain": "Chemical compound",
+        "smiles": "O=C1CCCO1",
+        "inchi_key": "YEJRWHAVMIAJKC-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+        "name": "Argon",
+        "domain": "Chemical compound",
+        "smiles": "[Ar]",
+        "inchi_key": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "IJGRMHOSHXDMSA-UHFFFAOYSA-N",
+        "name": "Atomic nitrogen",
+        "domain": "Chemical compound",
+        "smiles": "N#N",
+        "inchi_key": "IJGRMHOSHXDMSA-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "KAKZBPTYRLMSJV-UHFFFAOYSA-N",
+        "name": "Butadiene",
+        "domain": "Chemical compound",
+        "smiles": "C=CC=C",
+        "inchi_key": "KAKZBPTYRLMSJV-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "IAZDPXIOMUYVGZ-UHFFFAOYSA-N",
+        "name": "Dimethylsulphoxide",
+        "domain": "Chemical compound",
+        "smiles": "CS(C)=O",
+        "inchi_key": "IAZDPXIOMUYVGZ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "KRHYYFGTRYWZRS-UHFFFAOYSA-M",
+        "name": "Fluoride anion",
+        "domain": "Chemical compound",
+        "smiles": "[F-]",
+        "inchi_key": "KRHYYFGTRYWZRS-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "ZHNUHDYFZUAESO-UHFFFAOYSA-N",
+        "name": "Formamide",
+        "domain": "Chemical compound",
+        "smiles": "NC=O",
+        "inchi_key": "ZHNUHDYFZUAESO-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910008365",
+        "name": "Li-Sn",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910015329",
+        "name": "LixMn2O4",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910014892",
+        "name": "LixPOyNz",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910006759",
+        "name": "Li\u2014Sn",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "PXHVJJICTQNCMI-UHFFFAOYSA-N",
+        "name": "Nickel",
+        "domain": "Chemical compound",
+        "smiles": "[Ni]",
+        "inchi_key": "PXHVJJICTQNCMI-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920003171",
+        "name": "Poly (ethylene oxide)",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000004698",
+        "name": "Polyethylene",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000004743",
+        "name": "Polypropylene",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "FAPWRFPIFSIZLT-UHFFFAOYSA-M",
+        "name": "Sodium chloride",
+        "domain": "Chemical compound",
+        "smiles": "[Na+].[Cl-]",
+        "inchi_key": "FAPWRFPIFSIZLT-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "PPBRXRYQALVLMV-UHFFFAOYSA-N",
+        "name": "Styrene",
+        "domain": "Chemical compound",
+        "smiles": "C=CC1=CC=CC=C1",
+        "inchi_key": "PPBRXRYQALVLMV-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "WYURNTSHIVDZCO-UHFFFAOYSA-N",
+        "name": "Tetrahydrofuran",
+        "domain": "Chemical compound",
+        "smiles": "C1CCOC1",
+        "inchi_key": "WYURNTSHIVDZCO-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "JFBZPFYRPYOZCQ-UHFFFAOYSA-N",
+        "name": "[Li].[Al]",
+        "domain": "Chemical compound",
+        "smiles": "[Li].[Al]",
+        "inchi_key": "JFBZPFYRPYOZCQ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "RDOXTESZEPMUJZ-UHFFFAOYSA-N",
+        "name": "anisole",
+        "domain": "Chemical compound",
+        "smiles": "COC1=CC=CC=C1",
+        "inchi_key": "RDOXTESZEPMUJZ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000011575",
+        "name": "calcium",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910052791",
+        "name": "calcium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000006229",
+        "name": "carbon black",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910052681",
+        "name": "coesite",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000007906",
+        "name": "compression",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000006835",
+        "name": "compression",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000001816",
+        "name": "cooling",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000011889",
+        "name": "copper foil",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910052906",
+        "name": "cristobalite",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000007423",
+        "name": "decrease",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "XUCJHNOBJLKZNU-UHFFFAOYSA-M",
+        "name": "dilithium;hydroxide",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[Li+].[OH-]",
+        "inchi_key": "XUCJHNOBJLKZNU-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "VUPKGFBOKBGHFZ-UHFFFAOYSA-N",
+        "name": "dipropyl carbonate",
+        "domain": "Chemical compound",
+        "smiles": "CCCOC(=O)OCCC",
+        "inchi_key": "VUPKGFBOKBGHFZ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000001035",
+        "name": "drying",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000013013",
+        "name": "elastic material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "KLKFAASOGCDTDT-UHFFFAOYSA-N",
+        "name": "ethoxymethoxyethane",
+        "domain": "Chemical compound",
+        "smiles": "CCOCOCC",
+        "inchi_key": "KLKFAASOGCDTDT-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "FKRCODPIKNYEAC-UHFFFAOYSA-N",
+        "name": "ethyl propionate",
+        "domain": "Chemical compound",
+        "smiles": "CCOC(=O)CC",
+        "inchi_key": "FKRCODPIKNYEAC-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000006872",
+        "name": "improvement",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000011229",
+        "name": "interlayer",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000007788",
+        "name": "liquid",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "ACFSQHQYDZIPRL-UHFFFAOYSA-N",
+        "name": "lithium;bis(1,1,2,2,2-pentafluoroethylsulfonyl)azanide",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].FC(F)(F)C(F)(F)S(=O)(=O)[N-]S(=O)(=O)C(F)(F)C(F)(F)F",
+        "inchi_key": "ACFSQHQYDZIPRL-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "TZIHFWKZFHZASV-UHFFFAOYSA-N",
+        "name": "methyl formate",
+        "domain": "Chemical compound",
+        "smiles": "COC=O",
+        "inchi_key": "TZIHFWKZFHZASV-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000003973",
+        "name": "paint",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920002239",
+        "name": "polyacrylonitrile",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920000573",
+        "name": "polyethylene",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920001155",
+        "name": "polypropylene",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920001451",
+        "name": "polypropylene glycol",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000002360",
+        "name": "preparation method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "RUOJZAUFBMNUDX-UHFFFAOYSA-N",
+        "name": "propylene carbonate",
+        "domain": "Chemical compound",
+        "smiles": "CC1COC(=O)O1",
+        "inchi_key": "RUOJZAUFBMNUDX-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000002829",
+        "name": "reductive effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910052710",
+        "name": "silicon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000000377",
+        "name": "silicon dioxide",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000006104",
+        "name": "solid solution",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910052682",
+        "name": "stishovite",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000000126",
+        "name": "substance",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910052723",
+        "name": "transition metal",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "150000003624",
+        "name": "transition metals",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910052905",
+        "name": "tridymite",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+        "name": "water",
+        "domain": "Substances",
+        "smiles": "O",
+        "inchi_key": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "VFRGATWKSPNXLT-UHFFFAOYSA-N",
+        "name": "1,2-dimethoxybutane",
+        "domain": "Chemical compound",
+        "smiles": "CCC(OC)COC",
+        "inchi_key": "VFRGATWKSPNXLT-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "FSSPGSAQUIYDCN-UHFFFAOYSA-N",
+        "name": "1,3-Propane sultone",
+        "domain": "Chemical compound",
+        "smiles": "O=S1(=O)CCCO1",
+        "inchi_key": "FSSPGSAQUIYDCN-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "JWUJQDFVADABEY-UHFFFAOYSA-N",
+        "name": "2-methyltetrahydrofuran",
+        "domain": "Chemical compound",
+        "smiles": "CC1CCCO1",
+        "inchi_key": "JWUJQDFVADABEY-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "VWIIJDNADIEEDB-UHFFFAOYSA-N",
+        "name": "3-methyl-1,3-oxazolidin-2-one",
+        "domain": "Chemical compound",
+        "smiles": "CN1CCOC1=O",
+        "inchi_key": "VWIIJDNADIEEDB-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "DLFVBJFMPXGRIB-UHFFFAOYSA-N",
+        "name": "Acetamide",
+        "domain": "Chemical compound",
+        "smiles": "CC(N)=O",
+        "inchi_key": "DLFVBJFMPXGRIB-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910000838",
+        "name": "Al alloy",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910001148",
+        "name": "Al-Li alloy",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910011255",
+        "name": "B2O3",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "ZOXJGFHDIHLPTG-UHFFFAOYSA-N",
+        "name": "Boron",
+        "domain": "Chemical compound",
+        "smiles": "[B]",
+        "inchi_key": "ZOXJGFHDIHLPTG-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "CPELXLSAUQHCOX-UHFFFAOYSA-M",
+        "name": "Bromide",
+        "domain": "Chemical compound",
+        "smiles": "[Br-]",
+        "inchi_key": "CPELXLSAUQHCOX-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "WKBOTKDWSSQWDR-UHFFFAOYSA-N",
+        "name": "Bromine atom",
+        "domain": "Chemical compound",
+        "smiles": "[Br]",
+        "inchi_key": "WKBOTKDWSSQWDR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "OYPRJOBELJOOCE-UHFFFAOYSA-N",
+        "name": "Calcium",
+        "domain": "Chemical compound",
+        "smiles": "[Ca]",
+        "inchi_key": "OYPRJOBELJOOCE-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "VEXZGXHMUGYJMC-UHFFFAOYSA-M",
+        "name": "Chloride anion",
+        "domain": "Chemical compound",
+        "smiles": "[Cl-]",
+        "inchi_key": "VEXZGXHMUGYJMC-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "ZAMOUSCENKQFHK-UHFFFAOYSA-N",
+        "name": "Chlorine atom",
+        "domain": "Chemical compound",
+        "smiles": "[Cl]",
+        "inchi_key": "ZAMOUSCENKQFHK-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "YCKRFDGAMUMZLT-UHFFFAOYSA-N",
+        "name": "Fluorine atom",
+        "domain": "Chemical compound",
+        "smiles": "[F]",
+        "inchi_key": "YCKRFDGAMUMZLT-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "DGAQECJNVWCQMB-PUAWFVPOSA-M",
+        "name": "Ilexoside XXIX",
+        "domain": "Chemical compound",
+        "smiles": "C[C@@H]1CC[C@@]2(CC[C@@]3(C(=CC[C@H]4[C@]3(CC[C@@H]5[C@@]4(CC[C@@H](C5(C)C)OS(=O)(=O)[O-])C)C)[C@@H]2[C@]1(C)O)C)C(=O)O[C@H]6[C@@H]([C@H]([C@@H]([C@H](O6)CO)O)O)O.[Na+]",
+        "inchi_key": "DGAQECJNVWCQMB-PUAWFVPOSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910010199",
+        "name": "LiAl",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910003253",
+        "name": "LiB10Cl10",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910013454",
+        "name": "LiC4",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910001091",
+        "name": "LixCoO2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910015530",
+        "name": "LixMO2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910015681",
+        "name": "LixMnO3",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910014149",
+        "name": "LixNiO2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910014164",
+        "name": "LixNiyCo1-yO2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910014163",
+        "name": "LixNiyCo1\u2212yO2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "FYYHWMGAXLPEAU-UHFFFAOYSA-N",
+        "name": "Magnesium",
+        "domain": "Chemical compound",
+        "smiles": "[Mg]",
+        "inchi_key": "FYYHWMGAXLPEAU-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910004600",
+        "name": "P2S5",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910019142",
+        "name": "PO4",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "OAICVXFJPJFONN-UHFFFAOYSA-N",
+        "name": "Phosphorus",
+        "domain": "Chemical compound",
+        "smiles": "[P]",
+        "inchi_key": "OAICVXFJPJFONN-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "ZLMJMSJWJFRBEC-UHFFFAOYSA-N",
+        "name": "Potassium",
+        "domain": "Chemical compound",
+        "smiles": "[K]",
+        "inchi_key": "ZLMJMSJWJFRBEC-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "XBDQKXXYIPTUBI-UHFFFAOYSA-M",
+        "name": "Propionate",
+        "domain": "Chemical compound",
+        "smiles": "CCC([O-])=O",
+        "inchi_key": "XBDQKXXYIPTUBI-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "XUIMIQQOPSSXEZ-UHFFFAOYSA-N",
+        "name": "Silicon",
+        "domain": "Chemical compound",
+        "smiles": "[Si]",
+        "inchi_key": "XUIMIQQOPSSXEZ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "KXKVLQRXCPHEJC-UHFFFAOYSA-N",
+        "name": "acetic acid trimethyl ester",
+        "domain": "Natural products",
+        "smiles": "COC(C)=O",
+        "inchi_key": "KXKVLQRXCPHEJC-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011149",
+        "name": "active material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000000654",
+        "name": "additive",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000000996",
+        "name": "additive effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000000956",
+        "name": "alloy",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910000808",
+        "name": "amorphous metal alloy",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052786",
+        "name": "argon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052788",
+        "name": "barium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052790",
+        "name": "beryllium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "ATBAMAFKBVZNFJ-UHFFFAOYSA-N",
+        "name": "beryllium atom",
+        "domain": "Chemical compound",
+        "smiles": "[Be]",
+        "inchi_key": "ATBAMAFKBVZNFJ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910002056",
+        "name": "binary alloy",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052797",
+        "name": "bismuth",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000007767",
+        "name": "bonding agent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052796",
+        "name": "boron",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "GDTBXPJZTBHREO-UHFFFAOYSA-N",
+        "name": "bromine",
+        "domain": "Substances",
+        "smiles": "BrBr",
+        "inchi_key": "GDTBXPJZTBHREO-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052794",
+        "name": "bromium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910021393",
+        "name": "carbon nanotube",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000002041",
+        "name": "carbon nanotube",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000004649",
+        "name": "carbonic acid derivatives",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000013626",
+        "name": "chemical specie",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000000460",
+        "name": "chlorine",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052801",
+        "name": "chlorine",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000002860",
+        "name": "competitive effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000009833",
+        "name": "condensation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000005494",
+        "name": "condensation",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000002322",
+        "name": "conducting polymer",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052802",
+        "name": "copper",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010949",
+        "name": "copper",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000005676",
+        "name": "cyclic carbonates",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000004292",
+        "name": "cyclic ethers",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000000354",
+        "name": "decomposition reaction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "JKWMSGQKBLHBQQ-UHFFFAOYSA-N",
+        "name": "diboron trioxide",
+        "domain": "Chemical compound",
+        "smiles": "O=BOB=O",
+        "inchi_key": "JKWMSGQKBLHBQQ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000009792",
+        "name": "diffusion process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "IEJIGPNLZYLLBP-UHFFFAOYSA-N",
+        "name": "dimethyl carbonate",
+        "domain": "Chemical compound",
+        "smiles": "COC(=O)OC",
+        "inchi_key": "IEJIGPNLZYLLBP-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000007598",
+        "name": "dipping method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000004090",
+        "name": "dissolution",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000009826",
+        "name": "distribution",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000005868",
+        "name": "electrolysis reaction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000010894",
+        "name": "electron beam technology",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000003028",
+        "name": "elevating effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000002170",
+        "name": "ethers",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229940052303",
+        "name": "ethers for general anesthesia",
+        "domain": "Drugs",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229940035423",
+        "name": "ethyl ether",
+        "domain": "Drugs",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "JBTWLSYIZRCDFO-UHFFFAOYSA-N",
+        "name": "ethyl methyl carbonate",
+        "domain": "Chemical compound",
+        "smiles": "CCOC(=O)OC",
+        "inchi_key": "JBTWLSYIZRCDFO-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000007888",
+        "name": "film coating",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000009501",
+        "name": "film coating",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052731",
+        "name": "fluorine",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011737",
+        "name": "fluorine",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "NBVXSUQYWXRMNV-UHFFFAOYSA-N",
+        "name": "fluoromethane",
+        "domain": "Chemical compound",
+        "smiles": "FC",
+        "inchi_key": "NBVXSUQYWXRMNV-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000000457",
+        "name": "gamma-lactone group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000007789",
+        "name": "gas",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000010438",
+        "name": "heat treatment",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000003949",
+        "name": "imides",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000012535",
+        "name": "impurity",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000002779",
+        "name": "inactivation",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052738",
+        "name": "indium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "XMBWDFGMSWQBCA-UHFFFAOYSA-M",
+        "name": "iodide",
+        "domain": "Chemical compound",
+        "smiles": "[I-]",
+        "inchi_key": "XMBWDFGMSWQBCA-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "PNDPGZBMCMUPRI-UHFFFAOYSA-N",
+        "name": "iodine",
+        "domain": "Chemical compound",
+        "smiles": "II",
+        "inchi_key": "PNDPGZBMCMUPRI-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000002500",
+        "name": "ions",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000002427",
+        "name": "irreversible effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052746",
+        "name": "lanthanum",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052745",
+        "name": "lead",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011244",
+        "name": "liquid electrolyte",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910001547",
+        "name": "lithium hexafluoroantimonate(V)",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910001540",
+        "name": "lithium hexafluoroarsenate(V)",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "MHCFAGZWMAWTNR-UHFFFAOYSA-M",
+        "name": "lithium perchlorate",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[O-]Cl(=O)(=O)=O",
+        "inchi_key": "MHCFAGZWMAWTNR-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910001486",
+        "name": "lithium perchlorate",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910001386",
+        "name": "lithium phosphate",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910001537",
+        "name": "lithium tetrachloroaluminate",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910001496",
+        "name": "lithium tetrafluoroborate",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "QSZMZKBZAYQGRS-UHFFFAOYSA-N",
+        "name": "lithium;bis(trifluoromethylsulfonyl)azanide",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].FC(F)(F)S(=O)(=O)[N-]S(=O)(=O)C(F)(F)F",
+        "inchi_key": "QSZMZKBZAYQGRS-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011777",
+        "name": "magnesium",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052749",
+        "name": "magnesium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000002739",
+        "name": "metals",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "UZKWTJUDCOPSNM-UHFFFAOYSA-N",
+        "name": "methoxybenzene",
+        "domain": "Substances",
+        "smiles": "CCCCOC=C",
+        "inchi_key": "UZKWTJUDCOPSNM-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000005012",
+        "name": "migration",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000013508",
+        "name": "migration",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000012046",
+        "name": "mixed solvent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000004048",
+        "name": "modification",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000012986",
+        "name": "modification",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052759",
+        "name": "nickel",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052757",
+        "name": "nitrogen",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "LYGJENNIWJXYER-UHFFFAOYSA-N",
+        "name": "nitromethane",
+        "domain": "Chemical compound",
+        "smiles": "C[N+]([O-])=O",
+        "inchi_key": "LYGJENNIWJXYER-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011255",
+        "name": "nonaqueous electrolyte",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000003287",
+        "name": "optical effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000002898",
+        "name": "organic sulfur compounds",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000033116",
+        "name": "oxidation-reduction process",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000036961",
+        "name": "partial effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010452",
+        "name": "phosphate",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052698",
+        "name": "phosphorus",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011574",
+        "name": "phosphorus",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000005268",
+        "name": "plasma chemical vapour deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052697",
+        "name": "platinum",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920000642",
+        "name": "polymer",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920000098",
+        "name": "polyolefin",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052700",
+        "name": "potassium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011591",
+        "name": "potassium",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000008569",
+        "name": "process",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "FVSKHRXBFJPNKK-UHFFFAOYSA-N",
+        "name": "propionitrile",
+        "domain": "Chemical compound",
+        "smiles": "CCC#N",
+        "inchi_key": "FVSKHRXBFJPNKK-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "QQONPFPTGQHPMA-UHFFFAOYSA-N",
+        "name": "propylene",
+        "domain": "Natural products",
+        "smiles": "CC=C",
+        "inchi_key": "QQONPFPTGQHPMA-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000004805",
+        "name": "propylene group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([H])([H])C([H])([*:1])C([H])([H])[*:2]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000009993",
+        "name": "protective function",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011241",
+        "name": "protective layer",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000002994",
+        "name": "raw material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000009257",
+        "name": "reactivity",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920005989",
+        "name": "resin",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011347",
+        "name": "resin",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000005096",
+        "name": "rolling process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000007789",
+        "name": "sealing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010703",
+        "name": "silicon",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052709",
+        "name": "silver",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052708",
+        "name": "sodium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011734",
+        "name": "sodium",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011780",
+        "name": "sodium chloride",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000003980",
+        "name": "solgel method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000003860",
+        "name": "storage",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000000758",
+        "name": "substrate",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000002195",
+        "name": "synergetic effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920003002",
+        "name": "synthetic resin",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000000057",
+        "name": "synthetic resin",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052714",
+        "name": "tellurium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910002058",
+        "name": "ternary alloy",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "YLQBMQCUIZJEEH-UHFFFAOYSA-N",
+        "name": "tetrahydrofuran",
+        "domain": "Natural products",
+        "smiles": "C=1C=COC=1",
+        "inchi_key": "YLQBMQCUIZJEEH-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000002230",
+        "name": "thermal chemical vapour deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000003568",
+        "name": "thioethers",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052718",
+        "name": "tin",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "TWQULNDIKKJZPH-UHFFFAOYSA-K",
+        "name": "trilithium;phosphate",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[Li+].[Li+].[O-]P([O-])([O-])=O",
+        "inchi_key": "TWQULNDIKKJZPH-UHFFFAOYSA-K",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000001771",
+        "name": "vacuum deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000007740",
+        "name": "vapor deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000004804",
+        "name": "winding",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052725",
+        "name": "zinc",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      }
+    ]
+  }
+}

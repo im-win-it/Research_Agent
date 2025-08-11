@@ -1,0 +1,739 @@
+{
+  "search_metadata": {
+    "id": "68946521cbcccfc10c9635ae",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/8b05bbfa2bb4cc11/68946521cbcccfc10c9635ae.json",
+    "created_at": "2025-08-07 08:34:41 UTC",
+    "processed_at": "2025-08-07 08:34:41 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/JP2016178125A/en",
+    "raw_html_file": "https://serpapi.com/searches/8b05bbfa2bb4cc11/68946521cbcccfc10c9635ae.html",
+    "total_time_taken": 0.68
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/JP2016178125A/en"
+  },
+  "title": "Nonaqueous lithium type power-storage device",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/37/f3/8c/1985ee48e41793/JP2016178125A.pdf",
+  "publication_number": "JP2016178125A",
+  "country": "Japan",
+  "prior_art_keywords": [
+    "negative electrode",
+    "active material",
+    "electrode active",
+    "less",
+    "carbon"
+  ],
+  "prior_art_date": "2015-03-18",
+  "application_number": "JP2015055305A",
+  "inventors": [
+    {
+      "name": "\u7dad\u6469 \u6728\u6751",
+      "link": "https://patents.google.com/?inventor=%E7%B6%AD%E6%91%A9+%E6%9C%A8%E6%9D%91",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E7%B6%AD%E6%91%A9+%E6%9C%A8%E6%9D%91"
+    },
+    {
+      "name": "Yuima Kimura",
+      "link": "https://patents.google.com/?inventor=Yuima+Kimura",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Yuima+Kimura"
+    },
+    {
+      "name": "\u7dad\u6469 \u6728\u6751",
+      "link": "https://patents.google.com/?inventor=%E7%B6%AD%E6%91%A9+%E6%9C%A8%E6%9D%91",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E7%B6%AD%E6%91%A9+%E6%9C%A8%E6%9D%91"
+    },
+    {
+      "name": "\u5ba3\u5b8f \u5ca1\u7530",
+      "link": "https://patents.google.com/?inventor=%E5%AE%A3%E5%AE%8F+%E5%B2%A1%E7%94%B0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E5%AE%A3%E5%AE%8F+%E5%B2%A1%E7%94%B0"
+    },
+    {
+      "name": "Nobuhiro Okada",
+      "link": "https://patents.google.com/?inventor=Nobuhiro+Okada",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Nobuhiro+Okada"
+    },
+    {
+      "name": "\u5ba3\u5b8f \u5ca1\u7530",
+      "link": "https://patents.google.com/?inventor=%E5%AE%A3%E5%AE%8F+%E5%B2%A1%E7%94%B0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E5%AE%A3%E5%AE%8F+%E5%B2%A1%E7%94%B0"
+    }
+  ],
+  "assignees": [
+    "Asahi Kasei Corp"
+  ],
+  "priority_date": "2015-03-18",
+  "filing_date": "2015-03-18",
+  "publication_date": "2016-10-06",
+  "worldwide_applications": {
+    "2015": [
+      {
+        "filing_date": "2015-03-18",
+        "country_code": "JP",
+        "application_number": "JP2015055305A",
+        "document_id": "patent/JP6675146B2/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active",
+        "this_app": true
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2015-03-18",
+      "title": "Application filed by Asahi Kasei Corp",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "Asahi Kasei Corp"
+    },
+    {
+      "date": "2015-03-18",
+      "title": "Priority to JP2015055305A",
+      "type": "priority",
+      "critical": true,
+      "document_id": "patent/JP6675146B2/en"
+    },
+    {
+      "date": "2016-10-06",
+      "title": "Publication of JP2016178125A",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/JP2016178125A/en"
+    },
+    {
+      "date": "2020-04-01",
+      "title": "Application granted",
+      "type": "granted",
+      "critical": true
+    },
+    {
+      "date": "2020-04-01",
+      "title": "Publication of JP6675146B2",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/JP6675146B2/en"
+    },
+    {
+      "date": "Status",
+      "title": "Active",
+      "type": "legal-status",
+      "critical": true,
+      "current": true
+    },
+    {
+      "date": "2035-03-18",
+      "title": "Anticipated expiration",
+      "type": "legal-status",
+      "critical": true
+    }
+  ],
+  "external_links": [
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=JP&NR=2016178125A&KC=A&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/JP/2015055305/1"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/JP2016178125A"
+    }
+  ],
+  "classifications": [
+    {
+      "code": "Y02E60/10",
+      "description": "Energy storage using batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02E60/13",
+      "description": "Energy storage using capacitors",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    }
+  ],
+  "abstract": "PROBLEM TO BE SOLVED: To provide a nonaqueous lithium type power-storage device arranged to achieve both of initial high input and output characteristics and a high endurance in the case of being exposed to a high temperature (e.g. 40-90\u00b0C) over a long period of time, and to exhibit superior electrochemical characteristics even under a low-temperature environment.SOLUTION: A nonaqueous lithium type power-storage device comprises: an electrode laminate having a negative electrode body, a positive electrode body and a separator; a nonaqueous electrolytic solution; and an outer sheath in which the electrode laminate and the nonaqueous electrolytic solution are encased. The nonaqueous electrolytic solution contains: an organic solvent including (a) a particular cyclic carbonate compound, (b) a particular chain carbonate compound, and (c) at least one compound selected from a particular chain ether compound and a particular carboxylic acid ester compound; and lithium bis fluorosulfonyl imide (LiN(SOF)).SELECTED DRAWING: None",
+  "description_link": "https://serpapi.com/searches/68946521cbcccfc10c9635ae/google_patents_details/description.html",
+  "claims": [
+    "\u8ca0\u6975\u96fb\u6975\u4f53\u3001\u6b63\u6975\u96fb\u6975\u4f53\u3001\u53ca\u3073\u30bb\u30d1\u30ec\u30fc\u30bf\u3092\u6709\u3059\u308b\u96fb\u6975\u7a4d\u5c64\u4f53\u3068\u3001\u975e\u6c34\u7cfb\u96fb\u89e3\u6db2\u3068\u304c\u5916\u88c5\u4f53\u306b\u53ce\u5bb9\u3055\u308c\u3066\u6210\u308b\u975e\u6c34\u7cfb\u30ea\u30c1\u30a6\u30e0\u578b\u84c4\u96fb\u7d20\u5b50\u3067\u3042\u3063\u3066\u3001\n  \u524d\u8a18\u8ca0\u6975\u96fb\u6975\u4f53\u304c\u3001\u8ca0\u6975\u96c6\u96fb\u4f53\u3068\u3001\u8a72\u8ca0\u6975\u96c6\u96fb\u4f53\u306e\u7247\u9762\u4e0a\u53c8\u306f\u4e21\u9762\u4e0a\u306b\u8a2d\u3051\u3089\u308c\u305f\u8ca0\u6975\u6d3b\u7269\u8cea\u5c64\u3068\u3092\u6709\u3057\u3001\u524d\u8a18\u8ca0\u6975\u6d3b\u7269\u8cea\u5c64\u306f\u3001\u30ea\u30c1\u30a6\u30e0\u30a4\u30aa\u30f3\u3092\u5438\u8535\u653e\u51fa\u3067\u304d\u308b\u70ad\u7d20\u6750\u6599\u3092\u542b\u3080\u8ca0\u6975\u6d3b\u7269\u8cea\u3092\u542b\u6709\u3057\u3001\n  \u524d\u8a18\u6b63\u6975\u96fb\u6975\u4f53\u304c\u3001\u6b63\u6975\u96c6\u96fb\u4f53\u3068\u3001\u8a72\u6b63\u6975\u96c6\u96fb\u4f53\u306e\u7247\u9762\u4e0a\u53c8\u306f\u4e21\u9762\u4e0a\u306b\u8a2d\u3051\u3089\u308c\u305f\u6b63\u6975\u6d3b\u7269\u8cea\u5c64\u3068\u3092\u6709\u3057\u3001\u524d\u8a18\u6b63\u6975\u6d3b\u7269\u8cea\u5c64\u306f\u3001\u6d3b\u6027\u70ad\u3092\u542b\u3080\u6b63\u6975\u6d3b\u7269\u8cea\u3092\u542b\u6709\u3057\u3001\n\u524d\u8a18\u975e\u6c34\u7cfb\u96fb\u89e3\u6db2\u304c\u3001\n    \uff08\uff41\uff09\u30a8\u30c1\u30ec\u30f3\u30ab\u30fc\u30dc\u30cd\u30fc\u30c8\u53ca\u3073\u30d7\u30ed\u30d4\u30ec\u30f3\u30ab\u30fc\u30dc\u30cd\u30fc\u30c8\u304b\u3089\u9078\u629e\u3055\u308c\u308b\u5c11\u306a\u304f\u3068\u3082\uff11\u7a2e\u3068\u3001\n    \uff08\uff42\uff09\u30b8\u30e1\u30c1\u30eb\u30ab\u30fc\u30dc\u30cd\u30fc\u30c8\u3001\u30b8\u30a8\u30c1\u30eb\u30ab\u30fc\u30dc\u30cd\u30fc\u30c8\u3001\u53ca\u3073\u30a8\u30c1\u30eb\u30e1\u30c1\u30eb\u30ab\u30fc\u30dc\u30cd\u30fc\u30c8\u304b\u3089\u9078\u629e\u3055\u308c\u308b\u5c11\u306a\u304f\u3068\u3082\uff11\u7a2e\u3068\u3001\n    \uff08\uff43\uff09\u4e0b\u8a18\u4e00\u822c\u5f0f\uff08\uff43\uff11\uff09\uff1a\n      \uff32\uff11\u2212\uff2f\u2212\uff32\uff12    \uff08\uff43\uff11\uff09\n\uff5b\u5f0f\u4e2d\u3001\uff32\uff11\u53ca\u3073\uff32\uff12\u306f\u3001\u305d\u308c\u305e\u308c\u72ec\u7acb\u306b\u3001\u6c34\u7d20\u539f\u5b50\u3001\u70ad\u7d20\u6570\uff11\u301c\uff11\uff12\u306e\u30a2\u30eb\u30ad\u30eb\u57fa\u3001\u53c8\u306f\u2212\uff32\uff41\u2212\uff2f\u2212\uff32\uff42\uff08\u3053\u3053\u3067\u3001\uff32\uff41\u306f\u3001\u30e1\u30c1\u30ec\u30f3\u57fa\u53c8\u306f\u70ad\u7d20\u6570\uff12\u301c\uff16\u306e\u30a2\u30eb\u30ad\u30ec\u30f3\u57fa\u3067\u3042\u308a\u3001\u305d\u3057\u3066\uff32\uff42\u306f\u3001\u6c34\u7d20\u539f\u5b50\u53c8\u306f\u70ad\u7d20\u6570\uff11\u301c\uff16\u306e\u30a2\u30eb\u30ad\u30eb\u57fa\u3067\u3042\u308b\u3002\uff09\u3067\u3042\u308a\u3001\u4e92\u3044\u306b\u540c\u4e00\u3067\u3042\u3063\u3066\u3082\u7570\u306a\u3063\u3066\u3044\u3066\u3082\u3088\u3044\u304c\u3001\uff32\uff11\u53ca\u3073\uff32\uff12\u304c\u3068\u3082\u306b\u6c34\u7d20\u539f\u5b50\u3067\u3042\u308b\u3053\u3068\u306f\u306a\u3044\u3002\uff5d\u3001\u53ca\u3073\u4e0b\u8a18\u4e00\u822c\u5f0f\uff08\uff43\uff12\uff09\uff1a\n      \uff32\uff13\u2212\uff2f\uff23\uff08\uff1d\uff2f\uff09\u2212\uff32\uff14    \uff08\uff43\uff12\uff09\n\uff5b\u5f0f\u4e2d\u3001\uff32\uff13\u53ca\u3073\uff32\uff14\u306f\u3001\u305d\u308c\u305e\u308c\u72ec\u7acb\u306b\u3001\u6c34\u7d20\u539f\u5b50\u3001\u53c8\u306f\u70ad\u7d20\u6570\uff11\u301c\uff11\uff12\u306e\u30a2\u30eb\u30ad\u30eb\u57fa\u3067\u3042\u308a\u3001\u4e92\u3044\u306b\u540c\u4e00\u3067\u3042\u3063\u3066\u3082\u7570\u306a\u3063\u3066\u3044\u3066\u3082\u3088\u3044\u3002\uff5d\u306e\u305d\u308c\u305e\u308c\u3067\u8868\u3055\u308c\u308b\u5316\u5408\u7269\u304b\u3089\u9078\u629e\u3055\u308c\u308b\u5c11\u306a\u304f\u3068\u3082\uff11\u7a2e\u306e\u5316\u5408\u7269\u3068\n\u3092\u542b\u3080\u6709\u6a5f\u6eb6\u5a92\u3092\u542b\u6709\u3057\u3001\n  \u524d\u8a18\uff08\uff42\uff09\u6210\u5206\u306e\u4f53\u7a4d\u6bd4\u7387\u304c\u3001\u524d\u8a18\u6709\u6a5f\u6eb6\u5a92\u306e\u7dcf\u91cf\u3092\u57fa\u6e96\u3068\u3057\u3066\u3001\uff12\uff10\uff05\u4ee5\u4e0a\u3067\u3042\u308a\u3001\u305d\u3057\u3066\u3001\n  \u524d\u8a18\u975e\u6c34\u7cfb\u96fb\u89e3\u6db2\u304c\u3001\u30ea\u30c1\u30a6\u30e0\u30d3\u30b9\u30d5\u30eb\u30aa\u30ed\u30b9\u30eb\u30db\u30cb\u30eb\u30a4\u30df\u30c9\uff08\uff2c\uff49\uff2e\uff08\uff33\uff2f\uff12\uff26\uff09\uff12\uff09\u3092\u542b\u6709\u3059\u308b\u3053\u3068\u3092\u7279\u5fb4\u3068\u3059\u308b\u3001\u975e\u6c34\u7cfb\u30ea\u30c1\u30a6\u30e0\u578b\u84c4\u96fb\u7d20\u5b50\u3002\nAn electrode laminate including a negative electrode body, a positive electrode body, and a separator, and a non-aqueous electrolyte solution that is housed in an exterior body,  The negative electrode body has a negative electrode current collector and a negative electrode active material layer provided on one or both sides of the negative electrode current collector, and the negative electrode active material layer is a carbon that can occlude and release lithium ions. A negative electrode active material containing a material,  The positive electrode body includes a positive electrode current collector, and a positive electrode active material layer provided on one or both surfaces of the positive electrode current collector, and the positive electrode active material layer includes a positive electrode active material containing activated carbon. Contains,  The non-aqueous electrolyte solution is  (A) at least one selected from ethylene carbonate and propylene carbonate;  (B) at least one selected from dimethyl carbonate, diethyl carbonate, and ethyl methyl carbonate;  (C) The following general formula (c1):  R 1 \u2014O\u2014R 2 (c1)  {In the formula, R 1 and R 2 are each independently a hydrogen atom, an alkyl group having 1 to 12 carbon atoms, or -Ra-O-Rb (where Ra is a methylene group or 2 to 6 carbon atoms. An alkylene group, and Rb is a hydrogen atom or an alkyl group having 1 to 6 carbon atoms, which may be the same or different from each other, but R 1 and R 2 are both hydrogen atoms. There is never. }, And the following general formula (c2):  R 3 \u2014OC (\u2550O) \u2014R 4 (c2)  {In formula, R < 3 > and R < 4 > are respectively independently a hydrogen atom or a C1-C12 alkyl group, and may mutually be same or different. An organic solvent containing at least one compound selected from the compounds represented by each of:  The volume ratio of the component (b) is 20% or more based on the total amount of the organic solvent, and  The non-aqueous electrolyte storage element, wherein the non-aqueous electrolyte contains lithium bisfluorosulfonylimide (LiN (SO 2 F) 2 ).",
+    "\u524d\u8a18\u975e\u6c34\u7cfb\u96fb\u89e3\u6db2\u306b\u304a\u3051\u308b\uff2c\uff49\uff2e\uff08\uff33\uff2f\uff12\uff26\uff09\uff12\u306e\u6fc3\u5ea6\u304c\u3001\u975e\u6c34\u96fb\u89e3\u6db2\u306e\u7dcf\u91cf\u3092\u57fa\u6e96\u3068\u3057\u3066\uff10\uff0e\uff13\uff4d\uff4f\uff4c\uff0f\uff2c\u4ee5\u4e0a\uff11\uff0e\uff15\uff4d\uff4f\uff4c\uff0f\uff2c\u4ee5\u4e0b\u3067\u3042\u308b\u3001\u8acb\u6c42\u9805\uff11\u306b\u8a18\u8f09\u306e\u975e\u6c34\u7cfb\u30ea\u30c1\u30a6\u30e0\u578b\u84c4\u96fb\u7d20\u5b50\u3002\n 2. The non-aqueous lithium according to claim 1, wherein the concentration of LiN (SO 2 F) 2 in the non-aqueous electrolyte is 0.3 mol / L or more and 1.5 mol / L or less based on the total amount of the non-aqueous electrolyte. Type storage element.",
+    "\u524d\u8a18\u975e\u6c34\u7cfb\u96fb\u89e3\u6db2\u304c\u3001\uff2c\uff49\uff30\uff26\uff16\u53ca\u3073\uff2c\uff49\uff22\uff26\uff14\u306e\u3046\u3061\u5c11\u306a\u304f\u3068\u3082\uff11\u7a2e\u3092\u542b\u6709\u3059\u308b\u3001\u8acb\u6c42\u9805\uff11\u53c8\u306f\uff12\u306b\u8a18\u8f09\u306e\u975e\u6c34\u7cfb\u30ea\u30c1\u30a6\u30e0\u578b\u84c4\u96fb\u7d20\u5b50\u3002\nThe non-aqueous lithium storage element according to claim 1 or 2, wherein the non-aqueous electrolyte contains at least one of LiPF 6 and LiBF 4 .",
+    "\u524d\u8a18\u975e\u6c34\u96fb\u89e3\u6db2\u306b\u304a\u3051\u308b\uff08\uff43\uff09\u5316\u5408\u7269\u304c\u3001\u30d7\u30ed\u30d4\u30aa\u30f3\u9178\u30e1\u30c1\u30eb\u3001\u30d7\u30ed\u30d4\u30aa\u30f3\u9178\u30a8\u30c1\u30eb\u3001\u30d7\u30ed\u30d4\u30aa\u30f3\u9178\u30d7\u30ed\u30d4\u30eb\u3001\u30d7\u30ed\u30d4\u30aa\u30f3\u9178\u30d6\u30c1\u30eb\u3001\u53ca\u3073\u30d7\u30ed\u30d4\u30aa\u30f3\u9178\u30a4\u30bd\u30d6\u30c1\u30eb\u3088\u308a\u306a\u308b\u7fa4\u304b\u3089\u9078\u3070\u308c\u305f\u5c11\u306a\u304f\u3068\u3082\u4e00\u7a2e\u306e\u5316\u5408\u7269\u3092\u542b\u307f\u3001\u305d\u3057\u3066\n\u3053\u308c\u3089\u306e\u5316\u5408\u7269\u306e\u4f53\u7a4d\u6bd4\u7387\u304c\u3001\u524d\u8a18\u6709\u6a5f\u6eb6\u5a92\u306e\u7dcf\u91cf\u3092\u57fa\u6e96\u3068\u3057\u3066\u3001\uff10\uff0e\uff11\uff05\u301c\uff15\uff10\uff05\u3067\u3042\u308b\u3001\u8acb\u6c42\u9805\uff11\u301c\uff13\u306e\u3044\u305a\u308c\u304b\u4e00\u9805\u306b\u8a18\u8f09\u306e\u975e\u6c34\u7cfb\u30ea\u30c1\u30a6\u30e0\u578b\u84c4\u96fb\u7d20\u5b50\u3002\nThe compound (c) in the non-aqueous electrolyte contains at least one compound selected from the group consisting of methyl propionate, ethyl propionate, propyl propionate, butyl propionate, and isobutyl propionate, and these compounds The non-aqueous lithium storage element according to any one of claims 1 to 3, wherein the volume ratio is 0.1% to 50% based on the total amount of the organic solvent.",
+    "\u524d\u8a18\u975e\u6c34\u96fb\u89e3\u6db2\u306b\u304a\u3051\u308b\uff08\uff43\uff09\u5316\u5408\u7269\u304c\u3001\uff11\uff0c\uff12\u2212\u30b8\u30e1\u30c8\u30ad\u30b7\u30a8\u30bf\u30f3\u3001\uff11\uff0c\uff12\u2212\u30b8\u30a8\u30c8\u30ad\u30b7\u30a8\u30bf\u30f3\u3001\uff11\uff0c\uff12\u2212\u30b8\u30d7\u30ed\u30dd\u30ad\u30b7\u30a8\u30bf\u30f3\u3001\uff11\uff0c\uff12\u2212\u30b8\u30d6\u30c8\u30ad\u30b7\u30a8\u30bf\u30f3\u3001\uff11\uff0c\uff12\u2212\u30a8\u30c8\u30ad\u30b7\u30e1\u30c8\u30ad\u30b7\u30a8\u30bf\u30f3\u3001\uff11\uff0c\uff12\u2212\u30d7\u30ed\u30dd\u30ad\u30b7\u30e1\u30c8\u30ad\u30b7\u30a8\u30bf\u30f3\u3001\uff11\uff0c\uff12\u2212\u30d6\u30c8\u30ad\u30b7\u30e1\u30c8\u30ad\u30b7\u30a8\u30bf\u30f3\u3001\uff11\uff0c\uff12\u2212\u30d7\u30ed\u30dd\u30ad\u30b7\u30a8\u30c8\u30ad\u30b7\u30a8\u30bf\u30f3\u3001\uff11\uff0c\uff12\u2212\u30d6\u30c8\u30ad\u30b7\u30a8\u30c8\u30ad\u30b7\u30a8\u30bf\u30f3\u3001\u53ca\u3073\uff11\uff0c\uff12\u2212\u30d6\u30c8\u30ad\u30b7\u30d7\u30ed\u30dd\u30ad\u30b7\u30a8\u30bf\u30f3\u3088\u308a\u306a\u308b\u7fa4\u304b\u3089\u9078\u3070\u308c\u305f\u5c11\u306a\u304f\u3068\u3082\u4e00\u7a2e\u306e\u5316\u5408\u7269\u3092\u542b\u307f\u3001\u305d\u3057\u3066\n\u3053\u308c\u3089\u306e\u5316\u5408\u7269\u306e\u4f53\u7a4d\u6bd4\u7387\u304c\u3001\u524d\u8a18\u6709\u6a5f\u6eb6\u5a92\u306e\u7dcf\u91cf\u3092\u57fa\u6e96\u3068\u3057\u3066\u3001\uff10\uff0e\uff11\uff05\u301c\uff15\uff10\uff05\u3067\u3042\u308b\u3001\u8acb\u6c42\u9805\uff11\u301c\uff13\u306e\u3044\u305a\u308c\u304b\u4e00\u9805\u306b\u8a18\u8f09\u306e\u975e\u6c34\u7cfb\u30ea\u30c1\u30a6\u30e0\u578b\u84c4\u96fb\u7d20\u5b50\u3002\nThe compound (c) in the non-aqueous electrolyte is 1,2-dimethoxyethane, 1,2-diethoxyethane, 1,2-dipropoxyethane, 1,2-dibutoxyethane, 1,2-ethoxymethoxyethane. , 1,2-propoxymethoxyethane, 1,2-butoxymethoxyethane, 1,2-propoxyethoxyethane, 1,2-butoxyethoxyethane, and 1,2-butoxypropoxyethane The nonaqueous lithium type according to any one of claims 1 to 3, wherein the volume ratio of these compounds is 0.1% to 50% based on the total amount of the organic solvent. Power storage element.",
+    "\u524d\u8a18\u975e\u6c34\u7cfb\u96fb\u89e3\u6db2\u304c\u3001\u30b9\u30eb\u30c8\u30f3\u5316\u5408\u7269\u3001\u74b0\u72b6\u30db\u30b9\u30d5\u30a1\u30bc\u30f3\u3001\u542b\u30d5\u30c3\u7d20\u74b0\u72b6\u30ab\u30fc\u30dc\u30cd\u30fc\u30c8\u3001\u74b0\u72b6\u70ad\u9178\u30a8\u30b9\u30c6\u30eb\u3001\u74b0\u72b6\u30ab\u30eb\u30dc\u30f3\u9178\u30a8\u30b9\u30c6\u30eb\u3001\u53ca\u3073\u74b0\u72b6\u9178\u7121\u6c34\u7269\u304b\u3089\u306a\u308b\u7fa4\u304b\u3089\u9078\u3070\u308c\u308b\u5c11\u306a\u304f\u3068\u3082\u4e00\u7a2e\u306e\u5316\u5408\u7269\u3092\u66f4\u306b\u542b\u6709\u3059\u308b\u3001\u8acb\u6c42\u9805\uff11\u301c\uff15\u306e\u3044\u305a\u308c\u304b\u4e00\u9805\u306b\u8a18\u8f09\u306e\u975e\u6c34\u7cfb\u30ea\u30c1\u30a6\u30e0\u578b\u84c4\u96fb\u7d20\u5b50\u3002\n\n\u00a0\u00a0The non-aqueous electrolyte solution further contains at least one compound selected from the group consisting of sultone compounds, cyclic phosphazenes, fluorine-containing cyclic carbonates, cyclic carbonates, cyclic carboxylic acid esters, and cyclic acid anhydrides. The non-aqueous lithium storage element according to any one of -5.",
+    "\u524d\u8a18\u975e\u6c34\u7cfb\u96fb\u89e3\u6db2\u304c\u3001\n\u4e0b\u8a18\u4e00\u822c\u5f0f\uff08\uff11\uff09\uff1a\n  \n\uff5b\u5f0f\u4e2d\u3001\uff32\uff11\u301c\uff32\uff16\u306f\u3001\u6c34\u7d20\u539f\u5b50\u3001\u30cf\u30ed\u30b2\u30f3\u539f\u5b50\u3001\u70ad\u7d20\u6570\uff11\u301c\uff11\uff12\u306e\u30a2\u30eb\u30ad\u30eb\u57fa\u3001\u53ca\u3073\u70ad\u7d20\u6570\uff11\u301c\uff11\uff12\u306e\u30cf\u30ed\u30b2\u30f3\u5316\u30a2\u30eb\u30ad\u30eb\u57fa\u304b\u3089\u306a\u308b\u7fa4\u3088\u308a\u9078\u3070\u308c\u308b\u3044\u305a\u308c\u304b\u3092\u8868\u3057\u3001\u4e92\u3044\u306b\u540c\u4e00\u3067\u3042\u3063\u3066\u3082\u7570\u306a\u3063\u3066\u3044\u3066\u3082\u3088\u304f\uff1b\u305d\u3057\u3066\n\uff4e\u306f\uff10\u301c\uff13\u306e\u6574\u6570\u3067\u3042\u308b\u3002\uff5d\u3001\u4e0b\u8a18\u4e00\u822c\u5f0f\uff08\uff12\uff09\uff1a\n  \n\uff5b\u5f0f\u4e2d\u3001\uff32\uff11\u301c\uff32\uff14\u306f\u3001\u6c34\u7d20\u539f\u5b50\u3001\u30cf\u30ed\u30b2\u30f3\u539f\u5b50\u3001\u70ad\u7d20\u6570\uff11\u301c\uff11\uff12\u306e\u30a2\u30eb\u30ad\u30eb\u57fa\u3001\u53ca\u3073\u70ad\u7d20\u6570\uff11\u301c\uff11\uff12\u306e\u30cf\u30ed\u30b2\u30f3\u5316\u30a2\u30eb\u30ad\u30eb\u57fa\u304b\u3089\u306a\u308b\u7fa4\u3088\u308a\u9078\u3070\u308c\u308b\u3044\u305a\u308c\u304b\u3092\u8868\u3057\u3001\u4e92\u3044\u306b\u540c\u4e00\u3067\u3042\u3063\u3066\u3082\u7570\u306a\u3063\u3066\u3044\u3066\u3082\u3088\u304f\uff1b\u305d\u3057\u3066\n\uff4e\u306f\uff10\u301c\uff13\u306e\u6574\u6570\u3067\u3042\u308b\u3002\uff5d\u3001\u53ca\u3073\u4e0b\u8a18\u4e00\u822c\u5f0f\uff08\uff13\uff09\uff1a\n  \n\uff5b\u5f0f\u4e2d\u3001\uff32\uff11\u301c\uff32\uff16\u306f\u3001\u6c34\u7d20\u539f\u5b50\u3001\u30cf\u30ed\u30b2\u30f3\u539f\u5b50\u3001\u70ad\u7d20\u6570\uff11\u301c\uff16\u306e\u30a2\u30eb\u30ad\u30eb\u57fa\u3001\u53c8\u306f\u70ad\u7d20\u6570\uff11\u301c\uff16\u306e\u30cf\u30ed\u30b2\u30f3\u5316\u30a2\u30eb\u30ad\u30eb\u57fa\u3067\u3042\u308a\u3001\u4e92\u3044\u306b\u540c\u4e00\u3067\u3042\u3063\u3066\u3082\u7570\u306a\u3063\u3066\u3044\u3066\u3082\u3088\u3044\u3002\uff5d\u306e\u305d\u308c\u305e\u308c\u3067\u8868\u3055\u308c\u308b\u5316\u5408\u7269\u304b\u3089\u9078\u629e\u3055\u308c\u308b\u5c11\u306a\u304f\u3068\u3082\uff11\u7a2e\u306e\u30b9\u30eb\u30c8\u30f3\u5316\u5408\u7269\u3092\u3001\u975e\u6c34\u7cfb\u96fb\u89e3\u6db2\u306e\u7dcf\u91cf\u3092\u57fa\u6e96\u3068\u3057\u3066\u3001\uff10\uff0e\uff11\u8cea\u91cf\uff05\u301c\uff12\uff10\u8cea\u91cf\uff05\u542b\u6709\u3059\u308b\u3001\u8acb\u6c42\u9805\uff11\u301c\uff15\u306e\u3044\u305a\u308c\u304b\u4e00\u9805\u306b\u8a18\u8f09\u306e\u975e\u6c34\u7cfb\u30ea\u30c1\u30a6\u30e0\u578b\u84c4\u96fb\u7d20\u5b50\u3002\nThe non-aqueous electrolyte solution is  The following general formula (1):     {Wherein R 1 to R 6 represent any one selected from the group consisting of a hydrogen atom, a halogen atom, an alkyl group having 1 to 12 carbon atoms, and a halogenated alkyl group having 1 to 12 carbon atoms, and are identical to each other. Or may be different; and n is an integer from 0 to 3. }, The following general formula (2):     {Wherein R 1 to R 4 represent any one selected from the group consisting of a hydrogen atom, a halogen atom, an alkyl group having 1 to 12 carbon atoms, and a halogenated alkyl group having 1 to 12 carbon atoms, and are the same as each other Or may be different; and n is an integer from 0 to 3. } And the following general formula (3):     {Wherein R 1 to R 6 are a hydrogen atom, a halogen atom, an alkyl group having 1 to 6 carbon atoms, or a halogenated alkyl group having 1 to 6 carbon atoms, and may be the same or different from each other. Good. } The content of at least one sultone compound selected from the compounds represented by each of the following formulas is 0.1 to 20% by mass based on the total amount of the non-aqueous electrolyte: The non-aqueous lithium storage element according to one item.",
+    "\u524d\u8a18\u8ca0\u6975\u6d3b\u7269\u8cea\u304c\u3001\u6d3b\u6027\u70ad\u306e\u8868\u9762\u304c\u70ad\u7d20\u6750\u6599\u3067\u88ab\u8986\u3055\u308c\u305f\u8907\u5408\u591a\u5b54\u6027\u6750\u6599\u3067\u3042\u308a\u3001\u304b\u3064\u3001\n\uff22\uff2a\uff28\u6cd5\u306b\u3088\u308a\u7b97\u51fa\u3057\u305f\u76f4\u5f84\uff12\uff10\u212b\u4ee5\u4e0a\uff15\uff10\uff10\u212b\u4ee5\u4e0b\u306e\u7d30\u5b54\u306b\u7531\u6765\u3059\u308b\u30e1\u30bd\u5b54\u91cf\u3092\uff36\uff4d\uff11\uff08\uff43\uff43\uff0f\uff47\uff09\u3001\uff2d\uff30\u6cd5\u306b\u3088\u308a\u7b97\u51fa\u3057\u305f\u76f4\u5f84\uff12\uff10\u212b\u672a\u6e80\u306e\u7d30\u5b54\u306b\u7531\u6765\u3059\u308b\u30de\u30a4\u30af\u30ed\u5b54\u91cf\u3092\uff36\uff4d\uff12\uff08\uff43\uff43\uff0f\uff47\uff09\u3068\u3059\u308b\u3068\u304d\u3001\uff10\uff0e\uff10\uff11\uff10\u2266\uff36\uff4d\uff11\u2266\uff10\uff0e\uff12\uff15\uff10\u3001\uff10\uff0e\uff10\uff10\uff11\u2266\uff36\uff4d\uff12\u2266\uff10\uff0e\uff12\uff10\uff10\u3001\u53ca\u3073\uff11\uff0e\uff15\u2266\uff36\uff4d\uff11\uff0f\uff36\uff4d\uff12\u2266\uff12\uff10\uff0e\uff10\u3092\u6e80\u305f\u3059\u3001\n\u8acb\u6c42\u9805\uff11\u301c\uff17\u306e\u3044\u305a\u308c\u304b\u4e00\u9805\u306b\u8a18\u8f09\u306e\u975e\u6c34\u7cfb\u30ea\u30c1\u30a6\u30e0\u578b\u84c4\u96fb\u7d20\u5b50\u3002\nThe negative electrode active material is a composite porous material in which the surface of activated carbon is coated with a carbon material; and  The amount of mesopores derived from pores having a diameter of 20 to 500 mm calculated by the BJH method is Vm1 (cc / g), and the amount of micropores derived from pores having a diameter of less than 20 mm calculated by the MP method is Vm2 (cc / g ), 0.010 \u2266 Vm1 \u2266 0.250, 0.001 \u2266 Vm2 \u2266 0.200, and 1.5 \u2266 Vm1 / Vm2 \u2266 20.0 are satisfied.  The non-aqueous lithium storage element according to any one of claims 1 to 7.",
+    "\u524d\u8a18\u8ca0\u6975\u6d3b\u7269\u8cea\u304c\u3001\u6d3b\u6027\u70ad\u306e\u8868\u9762\u304c\u70ad\u7d20\u6750\u6599\u3067\u88ab\u8986\u3055\u308c\u305f\u8907\u5408\u591a\u5b54\u6027\u6750\u6599\u3067\u3042\u308a\u3001\u304b\u3064\u3001\n\u524d\u8a18\u8907\u5408\u591a\u5b54\u6027\u6750\u6599\u306e\u5358\u4f4d\u8cea\u91cf\u3042\u305f\u308a\uff11\uff0c\uff10\uff15\uff10\uff4d\uff21\uff48\uff0f\uff47\u4ee5\u4e0a\uff12\uff0c\uff10\uff15\uff10\uff4d\uff21\uff48\uff0f\uff47\u4ee5\u4e0b\u306e\u30ea\u30c1\u30a6\u30e0\u30a4\u30aa\u30f3\u304c\u30d7\u30ea\u30c9\u30fc\u30d7\u3055\u308c\u3066\u304a\u308a\u3001\n\u524d\u8a18\u70ad\u7d20\u8cea\u6750\u6599\u306e\u524d\u8a18\u6d3b\u6027\u70ad\u306b\u5bfe\u3059\u308b\u8cea\u91cf\u6bd4\u7387\u304c\u3001\uff11\uff10\uff05\u4ee5\u4e0a\uff16\uff10\uff05\u4ee5\u4e0b\u3067\u3042\u308a\u3001\u305d\u3057\u3066\n\u524d\u8a18\u8ca0\u6975\u6d3b\u7269\u8cea\u5c64\u306e\u539a\u3055\u304c\u3001\u7247\u9762\u5f53\u305f\u308a\uff12\uff10\u03bc\uff4d\u4ee5\u4e0a\uff14\uff15\u03bc\uff4d\u4ee5\u4e0b\u3067\u3042\u308b\u3001\n\u8acb\u6c42\u9805\uff11\u301c\uff17\u306e\u3044\u305a\u308c\u304b\u4e00\u9805\u306b\u8a18\u8f09\u306e\u975e\u6c34\u7cfb\u30ea\u30c1\u30a6\u30e0\u578b\u84c4\u96fb\u7d20\u5b50\u3002\nThe negative electrode active material is a composite porous material in which the surface of activated carbon is coated with a carbon material; and  Lithium ions of 1,050 mAh / g or more and 2,050 mAh / g or less per unit mass of the composite porous material are pre-doped,  The mass ratio of the carbonaceous material to the activated carbon is 10% or more and 60% or less, and the thickness of the negative electrode active material layer is 20 \u03bcm or more and 45 \u03bcm or less per side.  The non-aqueous lithium storage element according to any one of claims 1 to 7.",
+    "\u524d\u8a18\u8ca0\u6975\u6d3b\u7269\u8cea\u304c\u3001\u4ee5\u4e0b\u306e\uff08\uff49\uff09\u301c\uff08\uff49\uff49\uff49\uff09\uff1a\n  \uff08\uff49\uff09\u8a72\u8ca0\u6975\u6d3b\u7269\u8cea\u306f\u3001\u30ab\u30fc\u30dc\u30f3\u30d6\u30e9\u30c3\u30af\u3068\u70ad\u7d20\u8cea\u6750\u6599\u3068\u3092\u542b\u6709\u3059\u308b\u8907\u5408\u70ad\u7d20\u6750\u6599\u3067\u3042\u308a\u3001\n  \uff08\uff49\uff49\uff09\u8a72\u8ca0\u6975\u306f\u3001\u8a72\u8ca0\u6975\u6d3b\u7269\u8cea\u5358\u4f4d\u8cea\u91cf\u5f53\u305f\u308a\uff11\uff0c\uff10\uff15\uff10\uff4d\uff21\uff48\uff0f\uff47\u4ee5\u4e0a\uff12\uff0c\uff15\uff10\uff10\uff4d\uff21\uff48\uff0f\uff47\u4ee5\u4e0b\u306e\u30ea\u30c1\u30a6\u30e0\u30a4\u30aa\u30f3\u304c\u30c9\u30fc\u30d7\u3055\u308c\u3066\u304a\u308a\u3001\n  \uff08\uff49\uff49\uff49\uff09\u8a72\u8ca0\u6975\u6d3b\u7269\u5c64\u306e\u539a\u307f\u304c\u7247\u9762\u5f53\u305f\u308a\uff11\uff10\u03bc\uff4d\u4ee5\u4e0a\uff16\uff10\u03bc\uff4d\u4ee5\u4e0b\u3067\u3042\u308b\u3001\n\u306e\u3059\u3079\u3066\u3092\u6e80\u305f\u3059\u3001\u8acb\u6c42\u9805\uff11\u301c\uff17\u306e\u3044\u305a\u308c\u304b\u4e00\u9805\u306b\u8a18\u8f09\u306e\u975e\u6c34\u7cfb\u30ea\u30c1\u30a6\u30e0\u578b\u84c4\u96fb\u7d20\u5b50\u3002\nThe negative electrode active material includes the following (i) to (iii):  (I) The negative electrode active material is a composite carbon material containing carbon black and a carbonaceous material,  (Ii) The negative electrode is doped with lithium ions of 1,050 mAh / g or more and 2500 mAh / g or less per unit mass of the negative electrode active material,  (Iii) The thickness of the negative electrode active material layer is 10 \u03bcm or more and 60 \u03bcm or less per side,  The nonaqueous lithium storage element according to claim 1, wherein all of the above are satisfied.",
+    "\u524d\u8a18\u6b63\u6975\u6d3b\u7269\u8cea\u304c\u3001\n\uff22\uff2a\uff28\u6cd5\u306b\u3088\u308a\u7b97\u51fa\u3057\u305f\u76f4\u5f84\uff12\uff10\u212b\u4ee5\u4e0a\uff15\uff10\uff10\u212b\u4ee5\u4e0b\u306e\u7d30\u5b54\u306b\u7531\u6765\u3059\u308b\u30e1\u30bd\u5b54\u91cf\u3092\uff36\uff11\uff08\uff43\uff43\uff0f\uff47\uff09\u3001\uff2d\uff30\u6cd5\u306b\u3088\u308a\u7b97\u51fa\u3057\u305f\u76f4\u5f84\uff12\uff10\u212b\u672a\u6e80\u306e\u7d30\u5b54\u306b\u7531\u6765\u3059\u308b\u30de\u30a4\u30af\u30ed\u5b54\u91cf\u3092\uff36\uff12\uff08\uff43\uff43\uff0f\uff47\uff09\u3068\u3059\u308b\u3068\u304d\u3001\uff10\uff0e\uff13\uff1c\uff36\uff11\u2266\uff10\uff0e\uff18\u3001\u53ca\u3073\uff10\uff0e\uff15\u2266\uff36\uff12\u2266\uff11\uff0e\uff10\u3092\u6e80\u305f\u3057\u3001\u304b\u3064\u3001\n\uff22\uff25\uff34\u6cd5\u306b\u3088\u308a\u6e2c\u5b9a\u3055\u308c\u308b\u6bd4\u8868\u9762\u7a4d\u304c\uff11\uff0c\uff15\uff10\uff10\uff4d\uff12\uff0f\uff47\u4ee5\u4e0a\uff13\uff0c\uff10\uff10\uff10\uff4d\uff12\uff0f\uff47\u4ee5\u4e0b\u3092\u793a\u3059\u6d3b\u6027\u70ad\u3067\u3042\u308b\u3001\n\u8acb\u6c42\u9805\uff11\u301c\uff11\uff10\u306e\u3044\u305a\u308c\u304b\u4e00\u9805\u306b\u8a18\u8f09\u306e\u975e\u6c34\u7cfb\u30ea\u30c1\u30a6\u30e0\u578b\u84c4\u96fb\u7d20\u5b50\u3002\nThe positive electrode active material is  The amount of mesopores derived from pores with a diameter of 20 to 500 mm calculated by the BJH method is V1 (cc / g), and the amount of micropores derived from pores with a diameter of less than 20 mm calculated by the MP method is V2 (cc / g ) Satisfies 0.3 <V1 \u2266 0.8 and 0.5 \u2266 V2 \u2266 1.0, and  It is activated carbon having a specific surface area measured by the BET method of 1,500 m 2 / g to 3,000 m 2 / g,  The non-aqueous lithium storage element according to any one of claims 1 to 10.",
+    "\u524d\u8a18\u6b63\u6975\u6d3b\u7269\u8cea\u304c\u3001\n\uff22\uff2a\uff28\u6cd5\u306b\u3088\u308a\u7b97\u51fa\u3057\u305f\u76f4\u5f84\uff12\uff10\u212b\u4ee5\u4e0a\uff15\uff10\uff10\u212b\u4ee5\u4e0b\u306e\u7d30\u5b54\u306b\u7531\u6765\u3059\u308b\u30e1\u30bd\u5b54\u91cf\uff36\uff11\uff08\uff43\uff43\uff0f\uff47\uff09\u304c\uff10\uff0e\uff18\uff1c\uff36\uff11\u2266\uff12\uff0e\uff15\u3092\u6e80\u305f\u3057\u3001\n\uff2d\uff30\u6cd5\u306b\u3088\u308a\u7b97\u51fa\u3057\u305f\u76f4\u5f84\uff12\uff10\u212b\u672a\u6e80\u306e\u7d30\u5b54\u306b\u7531\u6765\u3059\u308b\u30de\u30a4\u30af\u30ed\u5b54\u91cf\uff36\uff12\uff08\uff43\uff43\uff0f\uff47\uff09\u304c\uff10\uff0e\uff18\uff1c\uff36\uff12\u2266\uff13\uff0e\uff10\u3092\u6e80\u305f\u3057\u3001\u304b\u3064\u3001\n\uff22\uff25\uff34\u6cd5\u306b\u3088\u308a\u6e2c\u5b9a\u3055\u308c\u308b\u6bd4\u8868\u9762\u7a4d\u304c\uff13\uff0c\uff10\uff10\uff10\uff4d\uff12\uff0f\uff47\u4ee5\u4e0a\uff14\uff0c\uff10\uff10\uff10\uff4d\uff12\uff0f\uff47\u4ee5\u4e0b\u3092\u793a\u3059\u6d3b\u6027\u70ad\u3067\u3042\u308b\u3001\n\u8acb\u6c42\u9805\uff11\u301c\uff11\uff10\u306e\u3044\u305a\u308c\u304b\u4e00\u9805\u306b\u8a18\u8f09\u306e\u975e\u6c34\u7cfb\u30ea\u30c1\u30a6\u30e0\u578b\u84c4\u96fb\u7d20\u5b50\u3002\nThe positive electrode active material is  The amount of mesopores V1 (cc / g) derived from pores having a diameter of 20 mm or more and 500 mm or less calculated by the BJH method satisfies 0.8 <V1 \u2266 2.5,  The amount of micropores V2 (cc / g) derived from pores having a diameter of less than 20 mm calculated by the MP method satisfies 0.8 <V2 \u2266 3.0, and  It is activated carbon having a specific surface area measured by the BET method of 3,000 m 2 / g or more and 4,000 m 2 / g or less.  The non-aqueous lithium storage element according to any one of claims 1 to 10.",
+    "\u8ca0\u6975\u96fb\u6975\u4f53\u3001\u6b63\u6975\u96fb\u6975\u4f53\u3001\u53ca\u3073\u30bb\u30d1\u30ec\u30fc\u30bf\u3092\u6709\u3059\u308b\u96fb\u6975\u7a4d\u5c64\u4f53\u3068\u3001\u975e\u6c34\u7cfb\u96fb\u89e3\u6db2\u3068\u304c\u5916\u88c5\u4f53\u306b\u53ce\u5bb9\u3055\u308c\u3066\u6210\u308b\u975e\u6c34\u7cfb\u30ea\u30c1\u30a6\u30e0\u578b\u84c4\u96fb\u7d20\u5b50\u3067\u3042\u3063\u3066\u3001\n  \u524d\u8a18\u8ca0\u6975\u96fb\u6975\u4f53\u304c\u3001\u8ca0\u6975\u96c6\u96fb\u4f53\u3068\u3001\u8a72\u8ca0\u6975\u96c6\u96fb\u4f53\u306e\u7247\u9762\u4e0a\u53c8\u306f\u4e21\u9762\u4e0a\u306b\u8a2d\u3051\u3089\u308c\u305f\u8ca0\u6975\u6d3b\u7269\u8cea\u5c64\u3068\u3092\u6709\u3057\u3001\u524d\u8a18\u8ca0\u6975\u6d3b\u7269\u8cea\u5c64\u306f\u3001\u30ea\u30c1\u30a6\u30e0\u30a4\u30aa\u30f3\u3092\u5438\u8535\u653e\u51fa\u3067\u304d\u308b\u70ad\u7d20\u6750\u6599\u3092\u542b\u3080\u8ca0\u6975\u6d3b\u7269\u8cea\u3092\u542b\u6709\u3057\u3001\n  \u524d\u8a18\u6b63\u6975\u96fb\u6975\u4f53\u304c\u3001\u6b63\u6975\u96c6\u96fb\u4f53\u3068\u3001\u8a72\u6b63\u6975\u96c6\u96fb\u4f53\u306e\u7247\u9762\u4e0a\u53c8\u306f\u4e21\u9762\u4e0a\u306b\u8a2d\u3051\u3089\u308c\u305f\u6b63\u6975\u6d3b\u7269\u8cea\u5c64\u3068\u3092\u6709\u3057\u3001\u524d\u8a18\u6b63\u6975\u6d3b\u7269\u8cea\u5c64\u306f\u3001\u6d3b\u6027\u70ad\u3092\u542b\u3080\u6b63\u6975\u6d3b\u7269\u8cea\u3092\u542b\u6709\u3057\u3001\n\u524d\u8a18\u975e\u6c34\u7cfb\u96fb\u89e3\u6db2\u304c\u3001\n    \uff08\uff41\uff09\u30a8\u30c1\u30ec\u30f3\u30ab\u30fc\u30dc\u30cd\u30fc\u30c8\u53ca\u3073\u30d7\u30ed\u30d4\u30ec\u30f3\u30ab\u30fc\u30dc\u30cd\u30fc\u30c8\u304b\u3089\u9078\u629e\u3055\u308c\u308b\u5c11\u306a\u304f\u3068\u3082\uff11\u7a2e\u3068\u3001\n    \uff08\uff42\uff09\u30b8\u30e1\u30c1\u30eb\u30ab\u30fc\u30dc\u30cd\u30fc\u30c8\u3001\u30b8\u30a8\u30c1\u30eb\u30ab\u30fc\u30dc\u30cd\u30fc\u30c8\u3001\u53ca\u3073\u30a8\u30c1\u30eb\u30e1\u30c1\u30eb\u30ab\u30fc\u30dc\u30cd\u30fc\u30c8\u304b\u3089\u9078\u629e\u3055\u308c\u308b\u5c11\u306a\u304f\u3068\u3082\uff11\u7a2e\u3068\u3001\n    \uff08\uff43\uff09\u4e0b\u8a18\u4e00\u822c\u5f0f\uff08\uff43\uff11\uff09\uff1a\n      \uff32\uff11\u2212\uff2f\u2212\uff32\uff12    \uff08\uff43\uff11\uff09\n\uff5b\u5f0f\u4e2d\u3001\uff32\uff11\u53ca\u3073\uff32\uff12\u306f\u3001\u305d\u308c\u305e\u308c\u72ec\u7acb\u306b\u3001\u6c34\u7d20\u539f\u5b50\u3001\u70ad\u7d20\u6570\uff11\u301c\uff11\uff12\u306e\u30a2\u30eb\u30ad\u30eb\u57fa\u3001\u53c8\u306f\u2212\uff32\uff41\u2212\uff2f\u2212\uff32\uff42\uff08\u3053\u3053\u3067\u3001\uff32\uff41\u306f\u3001\u30e1\u30c1\u30ec\u30f3\u57fa\u53c8\u306f\u70ad\u7d20\u6570\uff12\u301c\uff16\u306e\u30a2\u30eb\u30ad\u30ec\u30f3\u57fa\u3067\u3042\u308a\u3001\u305d\u3057\u3066\uff32\uff42\u306f\u3001\u6c34\u7d20\u539f\u5b50\u53c8\u306f\u70ad\u7d20\u6570\uff11\u301c\uff16\u306e\u30a2\u30eb\u30ad\u30eb\u57fa\u3067\u3042\u308b\u3002\uff09\u3067\u3042\u308a\u3001\u4e92\u3044\u306b\u540c\u4e00\u3067\u3042\u3063\u3066\u3082\u7570\u306a\u3063\u3066\u3044\u3066\u3082\u3088\u3044\u304c\u3001\uff32\uff11\u53ca\u3073\uff32\uff12\u304c\u3068\u3082\u306b\u6c34\u7d20\u539f\u5b50\u3067\u3042\u308b\u3053\u3068\u306f\u306a\u3044\u3002\uff5d\u3001\u53ca\u3073\u4e0b\u8a18\u4e00\u822c\u5f0f\uff08\uff43\uff12\uff09\uff1a\n      \uff32\uff13\u2212\uff2f\uff23\uff08\uff1d\uff2f\uff09\u2212\uff32\uff14    \uff08\uff43\uff12\uff09\n\uff5b\u5f0f\u4e2d\u3001\uff32\uff13\u53ca\u3073\uff32\uff14\u306f\u3001\u305d\u308c\u305e\u308c\u72ec\u7acb\u306b\u3001\u6c34\u7d20\u539f\u5b50\u3001\u53c8\u306f\u70ad\u7d20\u6570\uff11\u301c\uff11\uff12\u306e\u30a2\u30eb\u30ad\u30eb\u57fa\u3067\u3042\u308a\u3001\u4e92\u3044\u306b\u540c\u4e00\u3067\u3042\u3063\u3066\u3082\u7570\u306a\u3063\u3066\u3044\u3066\u3082\u3088\u3044\u3002\uff5d\u306e\u305d\u308c\u305e\u308c\u3067\u8868\u3055\u308c\u308b\u5316\u5408\u7269\u304b\u3089\u9078\u629e\u3055\u308c\u308b\u5c11\u306a\u304f\u3068\u3082\uff11\u7a2e\u306e\u5316\u5408\u7269\u3068\n\u3092\u542b\u3080\u6709\u6a5f\u6eb6\u5a92\u3092\u542b\u6709\u3057\u3001\n  \u524d\u8a18\uff08\uff42\uff09\u6210\u5206\u306e\u4f53\u7a4d\u6bd4\u7387\u304c\u3001\u524d\u8a18\u6709\u6a5f\u6eb6\u5a92\u306e\u7dcf\u91cf\u3092\u57fa\u6e96\u3068\u3057\u3066\u3001\uff12\uff10\uff05\u4ee5\u4e0a\u3067\u3042\u308a\u3001\n  \u524d\u8a18\u975e\u6c34\u7cfb\u96fb\u89e3\u6db2\u304c\u3001\u30ea\u30c1\u30a6\u30e0\u30d3\u30b9\u30d5\u30eb\u30aa\u30ed\u30b9\u30eb\u30db\u30cb\u30eb\u30a4\u30df\u30c9\uff08\uff2c\uff49\uff2e\uff08\uff33\uff2f\uff12\uff26\uff09\uff12\uff09\u3092\u542b\u6709\u3057\u3001\u305d\u3057\u3066\n  \u8a72\u975e\u6c34\u7cfb\u30ea\u30c1\u30a6\u30e0\u578b\u84c4\u96fb\u7d20\u5b50\u306b\u304a\u3044\u3066\u3001\u30bb\u30eb\u96fb\u5727\uff14\uff36\u53ca\u3073\u74b0\u5883\u6e29\u5ea6\uff16\uff10\u2103\u306b\u304a\u3044\u3066\uff12\u304b\u6708\u9593\u4fdd\u5b58\u3057\u305f\u5f8c\u306e\uff12\uff15\u2103\u306b\u304a\u3051\u308b\u5185\u90e8\u62b5\u6297\u3092\uff32\uff42\uff08\u03a9\uff09\u3001\u4fdd\u5b58\u524d\u306e\uff12\uff15\u2103\u306b\u304a\u3051\u308b\u5185\u90e8\u62b5\u6297\u3092\uff32\uff41\uff08\u03a9\uff09\u3001\u4fdd\u5b58\u524d\u306e\u2212\uff13\uff10\u2103\u306b\u304a\u3051\u308b\u5185\u90e8\u62b5\u6297\u3092\uff32\uff43\uff08\u03a9\uff09\u3001\u4fdd\u5b58\u524d\u306e\uff12\uff15\u2103\u306b\u304a\u3051\u308b\u9759\u96fb\u5bb9\u91cf\u3092\uff26\uff08\uff26\uff09\u3068\u3057\u305f\u6642\u3001\u4ee5\u4e0b\u306e\uff08\uff41\uff09\u304b\u3089\uff08\uff44\uff09\uff1a\n  \uff08\uff41\uff09\uff32\uff41\u3068\uff26\u306e\u7a4d\uff32\uff41\u30fb\uff26\u304c\uff11\uff0e\uff19\u4ee5\u4e0b\u3067\u3042\u308b\u3001\n  \uff08\uff42\uff09\uff32\uff42\uff0f\uff32\uff41\u304c\uff11\uff0e\uff18\u4ee5\u4e0b\u3067\u3042\u308b\u3001\n  \uff08\uff43\uff09\u30bb\u30eb\u96fb\u5727\uff14\uff36\u53ca\u3073\u74b0\u5883\u6e29\u5ea6\uff16\uff10\u2103\u306b\u304a\u3044\u3066\uff12\u304b\u6708\u9593\u4fdd\u5b58\u3057\u305f\u6642\u306b\u767a\u751f\u3059\u308b\u30ac\u30b9\u91cf\u304c\u3001\uff12\uff15\u2103\u306b\u304a\u3044\u3066\uff11\uff13\u00d7\uff11\uff10\u2212\uff13\uff43\uff43\uff0f\uff26\u4ee5\u4e0b\u3067\u3042\u308b\u3001\u4e26\u3073\u306b\n  \uff08\uff44\uff09\uff32\uff43\u3068\uff26\u306e\u7a4d\uff32\uff43\u30fb\uff26\u304c\uff12\uff10\u4ee5\u4e0b\u3067\u3042\u308b\u3001\n\u306e\u3059\u3079\u3066\u3092\u540c\u6642\u306b\u6e80\u305f\u3059\u3053\u3068\u3092\u7279\u5fb4\u3068\u3059\u308b\u3001\u975e\u6c34\u7cfb\u30ea\u30c1\u30a6\u30e0\u578b\u84c4\u96fb\u7d20\u5b50\u3002\nAn electrode laminate including a negative electrode body, a positive electrode body, and a separator, and a non-aqueous electrolyte solution that is housed in an exterior body,  The negative electrode body has a negative electrode current collector and a negative electrode active material layer provided on one or both sides of the negative electrode current collector, and the negative electrode active material layer is a carbon that can occlude and release lithium ions. A negative electrode active material containing a material,  The positive electrode body includes a positive electrode current collector, and a positive electrode active material layer provided on one or both surfaces of the positive electrode current collector, and the positive electrode active material layer includes a positive electrode active material containing activated carbon. Contains,  The non-aqueous electrolyte solution is  (A) at least one selected from ethylene carbonate and propylene carbonate;  (B) at least one selected from dimethyl carbonate, diethyl carbonate, and ethyl methyl carbonate;  (C) The following general formula (c1):  R 1 \u2014O\u2014R 2 (c1)  {In the formula, R 1 and R 2 are each independently a hydrogen atom, an alkyl group having 1 to 12 carbon atoms, or -Ra-O-Rb (where Ra is a methylene group or 2 to 6 carbon atoms. An alkylene group, and Rb is a hydrogen atom or an alkyl group having 1 to 6 carbon atoms, which may be the same or different from each other, but R 1 and R 2 are both hydrogen atoms. There is never. }, And the following general formula (c2):  R 3 \u2014OC (\u2550O) \u2014R 4 (c2)  {In formula, R < 3 > and R < 4 > are respectively independently a hydrogen atom or a C1-C12 alkyl group, and may mutually be same or different. An organic solvent containing at least one compound selected from the compounds represented by each of:  The volume ratio of the component (b) is 20% or more based on the total amount of the organic solvent,  The non-aqueous electrolyte contains lithium bisfluorosulfonylimide (LiN (SO 2 F) 2 ), and in the non-aqueous lithium storage element, after being stored for 2 months at a cell voltage of 4 V and an environmental temperature of 60 \u00b0 C. The internal resistance at 25 \u00b0 C. is Rb (\u03a9), the internal resistance at 25 \u00b0 C. before storage is Ra (\u03a9), the internal resistance at \u221230 \u00b0 C. before storage is Rc (\u03a9), and the capacitance at 25 \u00b0 C. before storage is Assuming F (F), the following (a) to (d):  (A) The product Ra \u00b7 F of Ra and F is 1.9 or less,  (B) Rb / Ra is 1.8 or less,  (C) The amount of gas generated when stored for 2 months at a cell voltage of 4 V and an environmental temperature of 60 \u00b0 C. is 13 \u00d7 10 \u22123 cc / F or less at 25 \u00b0 C., and (d) the product Rc \u00b7 F of Rc and F F is 20 or less,  A non-aqueous lithium storage element characterized by satisfying all of the above simultaneously."
+  ],
+  "priority_applications": [
+    {
+      "application_number": "JP2015055305A",
+      "representative_publication": "JP6675146B2",
+      "primary_language": "en",
+      "priority_date": "2015-03-18",
+      "filing_date": "2015-03-18",
+      "title": "Non-aqueous lithium storage element"
+    }
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "JP2015055305A",
+      "representative_publication": "JP6675146B2",
+      "primary_language": "en",
+      "priority_date": "2015-03-18",
+      "filing_date": "2015-03-18",
+      "title": "Non-aqueous lithium storage element"
+    }
+  ],
+  "family_id": "57070187",
+  "patent_citations": {
+    "original": [
+      {
+        "publication_number": "JP2011096643A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-09-29",
+        "publication_date": "2011-05-12",
+        "assignee_original": "Mitsubishi Chemicals Corp",
+        "title": "Nonaqueous electrolyte battery",
+        "patent_id": "patent/JP2011096643A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2011096643A%2Fen"
+      },
+      {
+        "publication_number": "JP2013065765A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-09-20",
+        "publication_date": "2013-04-11",
+        "assignee_original": "Asahi Kasei Corp",
+        "title": "Nonaqueous lithium type storage device",
+        "patent_id": "patent/JP2013065765A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2013065765A%2Fen"
+      },
+      {
+        "publication_number": "JP2013225388A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-04-20",
+        "publication_date": "2013-10-31",
+        "assignee_original": "Sony Corp",
+        "title": "Battery and electrolyte, and battery pack, electronic apparatus, electric vehicle, power storage device and electric power system",
+        "patent_id": "patent/JP2013225388A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2013225388A%2Fen"
+      },
+      {
+        "publication_number": "JP2013258392A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-05-18",
+        "publication_date": "2013-12-26",
+        "assignee_original": "Jsr Corp",
+        "title": "Electrode active material, electrode, and power storage device",
+        "patent_id": "patent/JP2013258392A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2013258392A%2Fen"
+      },
+      {
+        "publication_number": "JP2014027196A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-07-30",
+        "publication_date": "2014-02-06",
+        "assignee_original": "Jm Energy Corp",
+        "title": "Power storage device",
+        "patent_id": "patent/JP2014027196A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2014027196A%2Fen"
+      },
+      {
+        "publication_number": "WO2014054599A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-10-01",
+        "publication_date": "2014-04-10",
+        "assignee_original": "\u65ed\u5316\u6210\u682a\u5f0f\u4f1a\u793e",
+        "title": "Electrode for electrical storage element, and nonaqueous lithium electrical storage element",
+        "patent_id": "patent/WO2014054599A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2014054599A1%2Fen"
+      },
+      {
+        "publication_number": "WO2014088074A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-12-06",
+        "publication_date": "2014-06-12",
+        "assignee_original": "\u65ed\u5316\u6210\u682a\u5f0f\u4f1a\u793e",
+        "title": "Nonaqueous lithium storage element",
+        "patent_id": "patent/WO2014088074A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2014088074A1%2Fen"
+      }
+    ]
+  },
+  "cited_by": {
+    "original": [
+      {
+        "publication_number": "WO2018169028A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-03-17",
+        "publication_date": "2018-09-20",
+        "assignee_original": "\u65ed\u5316\u6210\u682a\u5f0f\u4f1a\u793e",
+        "title": "Nonaqueous electrolyte, nonaqueous secondary battery, cell pack, and hybrid system",
+        "patent_id": "patent/WO2018169028A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2018169028A1%2Fen"
+      },
+      {
+        "publication_number": "WO2018169029A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-03-17",
+        "publication_date": "2018-09-20",
+        "assignee_original": "\u65ed\u5316\u6210\u682a\u5f0f\u4f1a\u793e",
+        "title": "Nonaqueous electrolyte, nonaqueous secondary battery, cell pack, and hybrid system",
+        "patent_id": "patent/WO2018169029A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2018169029A1%2Fen"
+      },
+      {
+        "publication_number": "JP2019021775A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-07-18",
+        "publication_date": "2019-02-07",
+        "assignee_original": "\u65ed\u5316\u6210\u682a\u5f0f\u4f1a\u793e",
+        "title": "Nonaqueous lithium type power-storage device",
+        "patent_id": "patent/JP2019021775A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2019021775A%2Fen"
+      },
+      {
+        "publication_number": "WO2019138724A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-01-15",
+        "publication_date": "2019-07-18",
+        "assignee_original": "\u30d1\u30ca\u30bd\u30cb\u30c3\u30af\uff29\uff50\u30de\u30cd\u30b8\u30e1\u30f3\u30c8\u682a\u5f0f\u4f1a\u793e",
+        "title": "Secondary battery and electrolyte solution",
+        "patent_id": "patent/WO2019138724A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2019138724A1%2Fen"
+      },
+      {
+        "publication_number": "CN111613771A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-06-29",
+        "publication_date": "2020-09-01",
+        "assignee_original": "\u8702\u5de2\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Battery negative electrode and preparation method and application thereof",
+        "patent_id": "patent/CN111613771A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111613771A%2Fen"
+      },
+      {
+        "publication_number": "JPWO2021166663A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-02-20",
+        "publication_date": "2021-08-26",
+        "patent_id": "patent/JPWO2021166663A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPWO2021166663A1%2Fen"
+      },
+      {
+        "publication_number": "JP2022169131A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-04-27",
+        "publication_date": "2022-11-09",
+        "assignee_original": "\u6771\u6d77\u30ab\u30fc\u30dc\u30f3\u682a\u5f0f\u4f1a\u793e",
+        "title": "Negative electrode material for lithium ion secondary battery and manufacturing method of negative electrode material for lithium ion secondary battery",
+        "patent_id": "patent/JP2022169131A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2022169131A%2Fen"
+      },
+      {
+        "publication_number": "JP2022550173A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-12-25",
+        "publication_date": "2022-11-30",
+        "assignee_original": "\u5be7\u5fb3\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "electrochemical devices and electronic devices containing the same",
+        "patent_id": "patent/JP2022550173A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2022550173A%2Fen"
+      },
+      {
+        "publication_number": "WO2025015923A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2023-07-18",
+        "publication_date": "2025-01-23",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Lithium secondary battery and electric device",
+        "patent_id": "patent/WO2025015923A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2025015923A1%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "KR20240086328A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2022-12-09",
+        "publication_date": "2024-06-18",
+        "assignee_original": "\uc5d0\uc2a4\ucf00\uc774\uc628 \uc8fc\uc2dd\ud68c\uc0ac",
+        "title": "Electrolyte solution for lithium secondary battery and lithium secondary battery comprising the same",
+        "patent_id": "patent/KR20240086328A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20240086328A%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "JP6227144B2",
+      "primary_language": "en",
+      "publication_date": "2017-11-08",
+      "title": "Non-aqueous lithium storage element",
+      "patent_id": "patent/JP6227144B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6227144B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6675146B2",
+      "primary_language": "en",
+      "publication_date": "2020-04-01",
+      "title": "Non-aqueous lithium storage element",
+      "patent_id": "patent/JP6675146B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6675146B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6410417B2",
+      "primary_language": "en",
+      "publication_date": "2018-10-24",
+      "title": "Non-aqueous lithium storage element",
+      "patent_id": "patent/JP6410417B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6410417B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5654820B2",
+      "primary_language": "en",
+      "publication_date": "2015-01-14",
+      "title": "Positive electrode material, method for producing the same, and power storage device",
+      "patent_id": "patent/JP5654820B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5654820B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10242809B2",
+      "primary_language": "en",
+      "publication_date": "2019-03-26",
+      "title": "Non-aqueous lithium-type power storage element",
+      "patent_id": "patent/US10242809B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10242809B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5463144B2",
+      "primary_language": "en",
+      "publication_date": "2014-04-09",
+      "title": "Cathode material for non-aqueous lithium storage element",
+      "patent_id": "patent/JP5463144B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5463144B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5479969B2",
+      "primary_language": "en",
+      "publication_date": "2014-04-23",
+      "title": "Anode material for non-aqueous lithium storage element and non-aqueous lithium storage element using the same",
+      "patent_id": "patent/JP5479969B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5479969B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6223466B2",
+      "primary_language": "en",
+      "publication_date": "2017-11-01",
+      "title": "Lithium ion capacitor",
+      "patent_id": "patent/JP6223466B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6223466B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN111095453B",
+      "primary_language": "en",
+      "publication_date": "2022-04-05",
+      "title": "Nonaqueous lithium-type storage element",
+      "patent_id": "patent/CN111095453B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111095453B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2015225876A",
+      "primary_language": "en",
+      "publication_date": "2015-12-14",
+      "title": "Positive electrode active material for nonaqueous lithium type power-storage device, and nonaqueous lithium type power-storage device arranged by use thereof",
+      "patent_id": "patent/JP2015225876A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2015225876A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2019091792A",
+      "primary_language": "en",
+      "publication_date": "2019-06-13",
+      "title": "Nonaqueous lithium-type power storage element",
+      "patent_id": "patent/JP2019091792A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2019091792A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6292833B2",
+      "primary_language": "en",
+      "publication_date": "2018-03-14",
+      "title": "Non-aqueous lithium storage element",
+      "patent_id": "patent/JP6292833B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6292833B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5827085B2",
+      "primary_language": "en",
+      "publication_date": "2015-12-02",
+      "title": "Non-aqueous lithium storage element",
+      "patent_id": "patent/JP5827085B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5827085B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2013219152A",
+      "primary_language": "en",
+      "publication_date": "2013-10-24",
+      "title": "Positive electrode material, manufacturing method thereof, and power storage element",
+      "patent_id": "patent/JP2013219152A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2013219152A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2016178126A",
+      "primary_language": "en",
+      "publication_date": "2016-10-06",
+      "title": "Non-aqueous lithium storage element",
+      "patent_id": "patent/JP2016178126A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2016178126A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5785014B2",
+      "primary_language": "en",
+      "publication_date": "2015-09-24",
+      "title": "Non-aqueous lithium storage element",
+      "patent_id": "patent/JP5785014B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5785014B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2017212339A",
+      "primary_language": "en",
+      "publication_date": "2017-11-30",
+      "title": "Nonaqueous lithium type power storage device",
+      "patent_id": "patent/JP2017212339A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2017212339A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6972087B2",
+      "primary_language": "en",
+      "publication_date": "2021-11-24",
+      "title": "Non-aqueous lithium storage element",
+      "patent_id": "patent/JP6972087B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6972087B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2013080780A",
+      "primary_language": "en",
+      "publication_date": "2013-05-02",
+      "title": "Negative electrode material for nonaqueous lithium type power storage element, and nonaqueous lithium type power storage element using the same",
+      "patent_id": "patent/JP2013080780A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2013080780A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6665033B2",
+      "primary_language": "en",
+      "publication_date": "2020-03-13",
+      "title": "Non-aqueous lithium storage element",
+      "patent_id": "patent/JP6665033B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6665033B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2014017286A",
+      "primary_language": "en",
+      "publication_date": "2014-01-30",
+      "title": "Nonaqueous lithium type storage element",
+      "patent_id": "patent/JP2014017286A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2014017286A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5894725B2",
+      "primary_language": "en",
+      "publication_date": "2016-03-30",
+      "title": "Anode material for non-aqueous lithium storage element and non-aqueous lithium storage element using the same",
+      "patent_id": "patent/JP5894725B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5894725B2%2Fen"
+    }
+  ],
+  "legal_events": [
+    {
+      "date": "2018-02-02",
+      "code": "A621",
+      "title": "Written request for application examination",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: A621"
+        },
+        {
+          "label": "Effective date",
+          "value": "20180202"
+        }
+      ]
+    },
+    {
+      "date": "2019-01-25",
+      "code": "A977",
+      "title": "Report on retrieval",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: A971007"
+        },
+        {
+          "label": "Effective date",
+          "value": "20190125"
+        }
+      ]
+    },
+    {
+      "date": "2019-03-05",
+      "code": "A131",
+      "title": "Notification of reasons for refusal",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: A131"
+        },
+        {
+          "label": "Effective date",
+          "value": "20190305"
+        }
+      ]
+    },
+    {
+      "date": "2019-04-26",
+      "code": "A521",
+      "title": "Request for written amendment filed",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: A523"
+        },
+        {
+          "label": "Effective date",
+          "value": "20190426"
+        }
+      ]
+    },
+    {
+      "date": "2019-09-03",
+      "code": "A131",
+      "title": "Notification of reasons for refusal",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: A131"
+        },
+        {
+          "label": "Effective date",
+          "value": "20190903"
+        }
+      ]
+    },
+    {
+      "date": "2019-10-31",
+      "code": "A521",
+      "title": "Request for written amendment filed",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: A523"
+        },
+        {
+          "label": "Effective date",
+          "value": "20191031"
+        }
+      ]
+    },
+    {
+      "date": "2020-02-21",
+      "code": "TRDD",
+      "title": "Decision of grant or rejection written"
+    },
+    {
+      "date": "2020-03-03",
+      "code": "A01",
+      "title": "Written decision to grant a patent or to grant a registration (utility model)",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: A01"
+        },
+        {
+          "label": "Effective date",
+          "value": "20200303"
+        }
+      ]
+    },
+    {
+      "date": "2020-03-12",
+      "code": "A61",
+      "title": "First payment of annual fees (during grant procedure)",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: A61"
+        },
+        {
+          "label": "Effective date",
+          "value": "20200310"
+        }
+      ]
+    },
+    {
+      "date": "2020-03-12",
+      "code": "R150",
+      "title": "Certificate of patent or registration of utility model",
+      "attributes": [
+        {
+          "label": "Ref document number",
+          "value": "6675146"
+        },
+        {
+          "label": "Country of ref document",
+          "value": "JP"
+        },
+        {
+          "label": "Free format text",
+          "value": "JAPANESE INTERMEDIATE CODE: R150"
+        }
+      ]
+    }
+  ]
+}

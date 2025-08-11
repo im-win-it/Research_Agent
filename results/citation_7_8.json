@@ -1,0 +1,869 @@
+{
+  "search_metadata": {
+    "id": "6894655d5abea5e4ce1841c1",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/76d59f71f933cb68/6894655d5abea5e4ce1841c1.json",
+    "created_at": "2025-08-07 08:35:41 UTC",
+    "processed_at": "2025-08-07 08:35:41 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/CN108666525A/en",
+    "raw_html_file": "https://serpapi.com/searches/76d59f71f933cb68/6894655d5abea5e4ce1841c1.html",
+    "total_time_taken": 0.57
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/CN108666525A/en"
+  },
+  "title": "Negative pole piece, preparation method thereof and secondary battery",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/61/46/85/24af532602c66b/CN108666525A.pdf",
+  "publication_number": "CN108666525A",
+  "country": "China",
+  "prior_art_keywords": [
+    "negative electrode",
+    "coating layer",
+    "insulating",
+    "heat",
+    "binder"
+  ],
+  "prior_art_date": "2017-04-01",
+  "application_number": "CN201710212614.XA",
+  "inventors": [
+    {
+      "name": "\u9a6c\u4e91\u5efa",
+      "link": "https://patents.google.com/?inventor=%E9%A9%AC%E4%BA%91%E5%BB%BA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E9%A9%AC%E4%BA%91%E5%BB%BA"
+    },
+    {
+      "name": "\u674e\u4f1f",
+      "link": "https://patents.google.com/?inventor=%E6%9D%8E%E4%BC%9F",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E6%9D%8E%E4%BC%9F"
+    },
+    {
+      "name": "\u91d1\u6d77\u65cf",
+      "link": "https://patents.google.com/?inventor=%E9%87%91%E6%B5%B7%E6%97%8F",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E9%87%91%E6%B5%B7%E6%97%8F"
+    },
+    {
+      "name": "\u91d1\u4e49\u77ff",
+      "link": "https://patents.google.com/?inventor=%E9%87%91%E4%B9%89%E7%9F%BF",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E9%87%91%E4%B9%89%E7%9F%BF"
+    }
+  ],
+  "assignees": [
+    "Contemporary Amperex Technology Co Ltd"
+  ],
+  "priority_date": "2017-04-01",
+  "filing_date": "2017-04-01",
+  "publication_date": "2018-10-16",
+  "worldwide_applications": {
+    "2017": [
+      {
+        "filing_date": "2017-04-01",
+        "country_code": "CN",
+        "application_number": "CN201710212614.XA",
+        "document_id": "patent/CN108666525A/en",
+        "legal_status_cat": "active",
+        "legal_status": "Pending",
+        "this_app": true
+      }
+    ],
+    "2018": [
+      {
+        "filing_date": "2018-03-10",
+        "country_code": "US",
+        "application_number": "US15/917,612",
+        "document_id": "patent/US20180287158A1/en",
+        "legal_status_cat": "not_active",
+        "legal_status": "Abandoned"
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2017-04-01",
+      "title": "Application filed by Contemporary Amperex Technology Co Ltd",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "Contemporary Amperex Technology Co Ltd"
+    },
+    {
+      "date": "2017-04-01",
+      "title": "Priority to CN201710212614.XA",
+      "type": "priority",
+      "critical": true,
+      "document_id": "patent/CN108666525A/en"
+    },
+    {
+      "date": "2018-03-10",
+      "title": "Priority to US15/917,612",
+      "type": "priority",
+      "document_id": "patent/US20180287158A1/en"
+    },
+    {
+      "date": "2018-10-16",
+      "title": "Publication of CN108666525A",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/CN108666525A/en"
+    },
+    {
+      "date": "Status",
+      "title": "Pending",
+      "type": "legal-status",
+      "critical": true,
+      "current": true
+    }
+  ],
+  "external_links": [
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=CN&NR=108666525A&KC=A&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/CN/201710212614/1"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/CN108666525A"
+    }
+  ],
+  "classifications": [
+    {
+      "code": "H01M4/13",
+      "description": "Electrodes for accumulators with non-aqueous electrolyte, e.g. for lithium-accumulators; Processes of manufacture thereof",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/62",
+      "description": "Selection of inactive substances as ingredients for active masses, e.g. binders, fillers",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/4235",
+      "description": "Safety or regulating additives or arrangements in electrodes, separators or electrolyte",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/0404",
+      "description": "Methods of deposition of the material by coating on electrode collectors",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/139",
+      "description": "Processes of manufacture",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/627",
+      "description": "Expanders for lead-acid accumulators",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/052",
+      "description": "Li-accumulators",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0525",
+      "description": "Rocking-chair batteries, i.e. batteries with lithium insertion or intercalation in both electrodes; Lithium-ion batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2004/027",
+      "description": "Negative electrodes",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/1391",
+      "description": "Processes of manufacture of electrodes based on mixed oxides or hydroxides, or on mixtures of oxides or hydroxides, e.g. LiCoOx",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/366",
+      "description": "Composites as layered products",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02E60/10",
+      "description": "Energy storage using batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    }
+  ],
+  "abstract": "The present application relates to a negative electrode sheet, the negative electrode sheet includes a negative electrode collector, and a first coating layer located on the surface of the negative electrode collector, and also includes a second coating layer located on the surface of the first coating layer, The first coating layer contains negative electrode active materials, and the second coating layer contains insulating and heat-resistant materials, and the insulating and heat-resistant materials are selected from oxides of at least one element among Mg, Si, Zr, and Y or hydroxide. In the present application, the second coating layer containing insulating and heat-resistant materials is coated on the surface of the conventional negative electrode active material layer, which can avoid instantaneous high-power discharge when the internal short circuit of the secondary battery occurs, and improve the safety performance of the battery.",
+  "abstract_original": "\u672c\u7533\u8bf7\u6d89\u53ca\u4e00\u79cd\u8d1f\u6781\u6781\u7247\uff0c\u6240\u8ff0\u8d1f\u6781\u6781\u7247\u5305\u62ec\u8d1f\u6781\u96c6\u6d41\u4f53\uff0c\u4ee5\u53ca\u4f4d\u4e8e\u6240\u8ff0\u8d1f\u6781\u96c6\u6d41\u4f53\u8868\u9762\u7684\u7b2c\u4e00\u6d82\u8986\u5c42\uff0c\u8fd8\u5305\u62ec\u4f4d\u4e8e\u7b2c\u4e00\u6d82\u8986\u5c42\u8868\u9762\u7684\u7b2c\u4e8c\u6d82\u8986\u5c42\uff0c\u6240\u8ff0\u7b2c\u4e00\u6d82\u8986\u5c42\u4e2d\u542b\u6709\u8d1f\u6781\u6d3b\u6027\u7269\u8d28\uff0c\u6240\u8ff0\u7b2c\u4e8c\u6d82\u8986\u5c42\u4e2d\u542b\u6709\u7edd\u7f18\u8010\u70ed\u6750\u6599\uff0c\u6240\u8ff0\u7edd\u7f18\u8010\u70ed\u6750\u6599\u9009\u81eaMg\u3001Si\u3001Zr\u3001Y\u4e2d\u81f3\u5c11\u4e00\u79cd\u5143\u7d20\u7684\u6c27\u5316\u7269\u6216\u6c22\u6c27\u5316\u7269\u3002\u672c\u7533\u8bf7\u5728\u5e38\u89c4\u7684\u8d1f\u6781\u6d3b\u6027\u7269\u8d28\u5c42\u8868\u9762\u6d82\u8986\u542b\u6709\u7edd\u7f18\u8010\u70ed\u6750\u6599\u7684\u7b2c\u4e8c\u6d82\u8986\u5c42\uff0c\u80fd\u591f\u907f\u514d\u4e8c\u6b21\u7535\u6c60\u5185\u90e8\u77ed\u8def\u65f6\u77ac\u95f4\u5927\u529f\u7387\u653e\u7535\uff0c\u63d0\u9ad8\u7535\u6c60\u7684\u5b89\u5168\u6027\u80fd\u3002",
+  "description_link": "https://serpapi.com/searches/6894655d5abea5e4ce1841c1/google_patents_details/description.html",
+  "claims": [
+    "1.\u4e00\u79cd\u8d1f\u6781\u6781\u7247\uff0c\u6240\u8ff0\u8d1f\u6781\u6781\u7247\u5305\u62ec\u8d1f\u6781\u96c6\u6d41\u4f53\uff0c\u4ee5\u53ca\u4f4d\u4e8e\u6240\u8ff0\u8d1f\u6781\u96c6\u6d41\u4f53\u8868\u9762\u7684\u7b2c\u4e00\u6d82\u8986\u5c42\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c1. A negative electrode pole piece, the negative pole pole piece comprises a negative electrode current collector, and a first coating layer positioned at the surface of the negative electrode current collector, characterized in that,\n      \n      \n         \u8fd8\u5305\u62ec\u4f4d\u4e8e\u7b2c\u4e00\u6d82\u8986\u5c42\u8868\u9762\u7684\u7b2c\u4e8c\u6d82\u8986\u5c42\uff0c\u6240\u8ff0\u7b2c\u4e00\u6d82\u8986\u5c42\u4e2d\u542b\u6709\u8d1f\u6781\u6d3b\u6027\u6750\u6599\uff0c\u6240\u8ff0\u7b2c\u4e8c\u6d82\u8986\u5c42\u4e2d\u542b\u6709\u7edd\u7f18\u8010\u70ed\u6750\u6599\uff0c\u6240\u8ff0\u7edd\u7f18\u8010\u70ed\u6750\u6599\u9009\u81eaMg\u3001Si\u3001Zr\u3001Y\u4e2d\u81f3\u5c11\u4e00\u79cd\u5143\u7d20\u7684\u6c27\u5316\u7269\u6216\u6c22\u6c27\u5316\u7269\u3002It also includes a second coating layer located on the surface of the first coating layer, the first coating layer contains negative electrode active materials, the second coating layer contains insulating and heat-resistant materials, and the insulating and heat-resistant materials are selected from Oxides or hydroxides of at least one element selected from Mg, Si, Zr, and Y.",
+    "2.\u6839\u636e\u6743\u5229\u8981\u6c421\u6240\u8ff0\u7684\u8d1f\u6781\u6781\u7247\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u7edd\u7f18\u8010\u70ed\u6750\u6599\u9009\u81eaMg(OH)2\u3001SiO2\u3001ZrO2\u3001Y2O3\u3001ZrxYyO2\u4e2d\u7684\u81f3\u5c11\u4e00\u79cd\uff0c\u5176\u4e2dx\ufe650\uff0cy\ufe650\uff0cx+3/4y\uff1d1\u30022. The negative electrode sheet according to claim 1, characterized in that, the insulating heat-resistant material is selected from Mg(OH) 2 , SiO 2 , ZrO 2 , Y 2 O 3 , Zr x Y y O 2 At least one, where x\ufe650, y\ufe650, x+3/4y=1.",
+    "3.\u6839\u636e\u6743\u5229\u8981\u6c422\u6240\u8ff0\u7684\u8d1f\u6781\u6781\u7247\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u7edd\u7f18\u8010\u70ed\u6750\u6599\u4e3aZrxYyO2\uff0c\u5176\u4e2dZr\u4e0eY\u7684\u8d28\u91cf\u6bd4\u4e3a(95:5)\uff5e(85:15)\uff0c\u4f18\u9009\u4e3a91:9\u30023. The negative pole piece according to claim 2, characterized in that the insulating and heat-resistant material is Zr x Y y O 2 , wherein the mass ratio of Zr to Y is (95:5) to (85:15) , preferably 91:9.",
+    "4.\u6839\u636e\u6743\u5229\u8981\u6c421\u6240\u8ff0\u7684\u8d1f\u6781\u6781\u7247\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u7edd\u7f18\u8010\u70ed\u6750\u6599\u7684\u7c92\u5f84\u4e3a1-50nm\uff0c\u4f18\u9009\u4e3a20-50nm\u30024. The negative electrode sheet according to claim 1, characterized in that the particle size of the insulating and heat-resistant material is 1-50 nm, preferably 20-50 nm.",
+    "5.\u6839\u636e\u6743\u5229\u8981\u6c421\u6240\u8ff0\u7684\u8d1f\u6781\u6781\u7247\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u7b2c\u4e8c\u6d82\u8986\u5c42\u7684\u539a\u5ea6\u4e3a1-5\u03bcm\u30025 . The negative electrode sheet according to claim 1 , wherein the thickness of the second coating layer is 1-5 \u03bcm.",
+    "6.\u6839\u636e\u6743\u5229\u8981\u6c421\u6240\u8ff0\u7684\u8d1f\u6781\u6781\u7247\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u7edd\u7f18\u8010\u70ed\u6750\u6599\u7684\u7528\u91cf\u4e3a\u8d1f\u6781\u6d3b\u6027\u6750\u6599\u8d28\u91cf\u76841-10\uff05\u30026 . The negative pole piece according to claim 1 , wherein the amount of the insulating and heat-resistant material is 1-10% of the mass of the negative active material.",
+    "7.\u6839\u636e\u6743\u5229\u8981\u6c421\u6240\u8ff0\u7684\u8d1f\u6781\u6781\u7247\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u7b2c\u4e8c\u6d82\u8986\u5c42\u4e2d\u8fd8\u542b\u6709\u7c98\u7ed3\u5242\u548c\u589e\u7a20\u5242\uff0c\u4f18\u9009\u6240\u8ff0\u7edd\u7f18\u8010\u70ed\u6750\u6599\u3001\u6240\u8ff0\u7c98\u7ed3\u5242\u4e0e\u6240\u8ff0\u589e\u7a20\u5242\u7684\u8d28\u91cf\u6bd4\u4e3a(95-97)\uff1a(2-3)\uff1a(1-2)\u30027. The negative electrode sheet according to claim 1, characterized in that, the second coating layer also contains a binder and a thickener, preferably the insulating heat-resistant material, the binder and the The mass ratio of the thickener is (95-97): (2-3): (1-2).",
+    "8.\u6839\u636e\u6743\u5229\u8981\u6c427\u6240\u8ff0\u7684\u8d1f\u6781\u6781\u7247\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u7c98\u7ed3\u5242\u4e3a\u6c34\u6027\u7c98\u7ed3\u5242\u6216\u6cb9\u6027\u7c98\u7ed3\u5242\uff0c\u6240\u8ff0\u6c34\u6027\u7c98\u7ed3\u5242\u9009\u81ea\u4e01\u82ef\u6a61\u80f6\u3001\u6c34\u7cfb\u4e19\u70ef\u9178\u6811\u8102\u3001\u7fa7\u7532\u57fa\u7ea4\u7ef4\u7d20\u4e2d\u7684\u81f3\u5c11\u4e00\u79cd\uff0c\u6240\u8ff0\u6cb9\u6027\u7c98\u7ed3\u5242\u9009\u81ea\u805a\u504f\u6c1f\u4e59\u70ef\u3001\u4e59\u70ef-\u918b\u9178\u4e59\u70ef\u916f\u5171\u805a\u7269\u3001\u805a\u4e59\u70ef\u9187\u4e2d\u7684\u81f3\u5c11\u4e00\u79cd\u30028. The negative pole sheet according to claim 7, wherein the binder is a water-based binder or an oily binder, and the water-based binder is selected from styrene-butadiene rubber, water-based acrylic resin, carboxylate At least one of methyl cellulose, and the oily binder is selected from at least one of polyvinylidene fluoride, ethylene-vinyl acetate copolymer, and polyvinyl alcohol.",
+    "9.\u6839\u636e\u6743\u5229\u8981\u6c421\u81f38\u4efb\u4e00\u9879\u6240\u8ff0\u8d1f\u6781\u6781\u7247\u7684\u5236\u5907\u65b9\u6cd5\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u81f3\u5c11\u5305\u62ec\u4ee5\u4e0b\u6b65\u9aa4\uff1a9. According to the preparation method of the negative electrode sheet described in any one of claims 1 to 8, it is characterized in that at least comprising the following steps:\n      \n      \n         \u6b65\u9aa4\u4e00\u3001\u5c06\u5305\u62ec\u6240\u8ff0\u8d1f\u6781\u6d3b\u6027\u7269\u8d28\u3001\u5bfc\u7535\u5242\u548c\u7c98\u7ed3\u5242\u7684\u7b2c\u4e00\u6d46\u6599\u6d82\u8986\u4e8e\u8d1f\u6781\u96c6\u6d41\u4f53\u8868\u9762\uff0c\u5f62\u6210\u7b2c\u4e00\u6d82\u8986\u5c42\uff1bStep 1, coating the first slurry comprising the negative electrode active material, conductive agent and binder on the surface of the negative electrode current collector to form a first coating layer;\n      \n      \n         \u6b65\u9aa4\u4e8c\u3001\u5c06\u5305\u62ec\u6240\u8ff0\u7edd\u7f18\u8010\u70ed\u6750\u6599\u3001\u7c98\u7ed3\u5242\u548c\u589e\u7a20\u5242\u7684\u7b2c\u4e8c\u6d46\u6599\u6d82\u8986\u4e8e\u6240\u8ff0\u7b2c\u4e00\u6d82\u8986\u5c42\u8868\u9762\uff0c\u5f62\u6210\u7b2c\u4e8c\u6d82\u8986\u5c42\uff0c\u5f97\u5230\u6240\u8ff0\u8d1f\u6781\u6781\u7247\u3002Step 2, coating the second slurry including the insulating and heat-resistant material, the binder and the thickener on the surface of the first coating layer to form a second coating layer to obtain the negative electrode sheet.",
+    "10.\u4e00\u79cd\u4e8c\u6b21\u7535\u6c60\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u4e8c\u6b21\u7535\u6c60\u4f7f\u7528\u6743\u5229\u8981\u6c421\u81f38\u4e2d\u4efb\u4e00\u9879\u6240\u8ff0\u7684\u8d1f\u6781\u6781\u7247\u300210. A secondary battery, characterized in that the secondary battery uses the negative electrode sheet according to any one of claims 1-8."
+  ],
+  "priority_applications": [
+    {
+      "application_number": "CN201710212614.XA",
+      "representative_publication": "CN108666525A",
+      "primary_language": "en",
+      "priority_date": "2017-04-01",
+      "filing_date": "2017-04-01",
+      "title": "Negative pole piece, preparation method thereof and secondary battery"
+    },
+    {
+      "application_number": "US15/917,612",
+      "representative_publication": "US20180287158A1",
+      "primary_language": "en",
+      "priority_date": "2017-04-01",
+      "filing_date": "2018-03-10",
+      "title": "Negative electrode plate, method for producing the same, and secondary battery using the same"
+    }
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "CN201710212614.XA",
+      "representative_publication": "CN108666525A",
+      "primary_language": "en",
+      "priority_date": "2017-04-01",
+      "filing_date": "2017-04-01",
+      "title": "Negative pole piece, preparation method thereof and secondary battery"
+    }
+  ],
+  "family_id": "63669951",
+  "patent_citations": {
+    "original": [
+      {
+        "publication_number": "CN101501895A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2006-02-16",
+        "publication_date": "2009-08-05",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793eLg\u5316\u5b66",
+        "title": "Lithium secondary battery with enhanced heat resistance",
+        "patent_id": "patent/CN101501895A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN101501895A%2Fen"
+      },
+      {
+        "publication_number": "CN102245810A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2008-12-15",
+        "publication_date": "2011-11-16",
+        "assignee_original": "\u963f\u5c14\u65af\u901a\u6280\u672f\u6709\u9650\u516c\u53f8",
+        "title": "Thermal barrier coating system, components coated therewith and method for applying a thermal barrier coating system to components",
+        "patent_id": "patent/CN102245810A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN102245810A%2Fen"
+      },
+      {
+        "publication_number": "CN102881863A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-10-26",
+        "publication_date": "2013-01-16",
+        "assignee_original": "\u6df1\u5733\u5e02\u7f8e\u62dc\u7535\u5b50\u6709\u9650\u516c\u53f8",
+        "title": "Method for treating pole pieces of lithium ion battery",
+        "patent_id": "patent/CN102881863A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN102881863A%2Fen"
+      },
+      {
+        "publication_number": "CN103647034A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2013-12-04",
+        "publication_date": "2014-03-19",
+        "assignee_original": "\u5408\u80a5\u56fd\u8f69\u9ad8\u79d1\u52a8\u529b\u80fd\u6e90\u80a1\u4efd\u516c\u53f8",
+        "title": "Method for preparing nitride ceramic coating applied to lithium ion battery",
+        "patent_id": "patent/CN103647034A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN103647034A%2Fen"
+      },
+      {
+        "publication_number": "CN103828092A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-04-10",
+        "publication_date": "2014-05-28",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793eLg\u5316\u5b66",
+        "title": "Electrode with porous coating, manufacturing method thereof, and electrochemical device comprising same",
+        "patent_id": "patent/CN103828092A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN103828092A%2Fen"
+      },
+      {
+        "publication_number": "CN104362289A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2014-09-26",
+        "publication_date": "2015-02-18",
+        "assignee_original": "\u73e0\u6d77\u5e02\u8baf\u8fbe\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Lithium ion battery pole piece provided with inorganic isolating layers, battery comprising the pole piece and preparation method for pole piece",
+        "patent_id": "patent/CN104362289A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN104362289A%2Fen"
+      },
+      {
+        "publication_number": "CN105742566A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-04-11",
+        "publication_date": "2016-07-06",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Electrode plate and lithium ion battery",
+        "patent_id": "patent/CN105742566A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN105742566A%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "CN107004841B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2014-12-05",
+        "publication_date": "2021-08-17",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793eLg \u5316\u5b66",
+        "title": "Positive electrode active material, method for producing the same, and lithium secondary battery including the same",
+        "patent_id": "patent/CN107004841B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN107004841B%2Fen"
+      }
+    ]
+  },
+  "cited_by": {
+    "original": [
+      {
+        "publication_number": "CN110148706A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-05-17",
+        "publication_date": "2019-08-20",
+        "assignee_original": "\u6851\u987f\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Battery pole piece and preparation method thereof, battery core and battery",
+        "patent_id": "patent/CN110148706A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110148706A%2Fen"
+      },
+      {
+        "publication_number": "CN110556510A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-09-24",
+        "publication_date": "2019-12-10",
+        "assignee_original": "\u73e0\u6d77\u683c\u529b\u7535\u5668\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Lithium ion battery pole piece, preparation method thereof and battery containing pole piece",
+        "patent_id": "patent/CN110556510A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110556510A%2Fen"
+      },
+      {
+        "publication_number": "CN110943201A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-04-15",
+        "publication_date": "2020-03-31",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "A positive electrode plate and electrochemical device",
+        "patent_id": "patent/CN110943201A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110943201A%2Fen"
+      },
+      {
+        "publication_number": "WO2020088232A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-10-31",
+        "publication_date": "2020-05-07",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Negative pole piece, secondary battery, battery module, battery pack, and device",
+        "patent_id": "patent/WO2020088232A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2020088232A1%2Fen"
+      },
+      {
+        "publication_number": "CN111129503A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-10-31",
+        "publication_date": "2020-05-08",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Negative pole piece and secondary battery",
+        "patent_id": "patent/CN111129503A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111129503A%2Fen"
+      },
+      {
+        "publication_number": "CN111755671A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-03-29",
+        "publication_date": "2020-10-09",
+        "assignee_original": "\u5b81\u5fb7\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Positive electrode material and lithium ion secondary battery",
+        "patent_id": "patent/CN111755671A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111755671A%2Fen"
+      },
+      {
+        "publication_number": "WO2021189424A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-03-27",
+        "publication_date": "2021-09-30",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Secondary battery and apparatus comprising same",
+        "patent_id": "patent/WO2021189424A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2021189424A1%2Fen"
+      },
+      {
+        "publication_number": "CN114975854A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2022-06-13",
+        "publication_date": "2022-08-30",
+        "assignee_original": "\u73e0\u6d77\u51a0\u5b87\u7535\u6c60\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Negative plate containing metal fibers and battery comprising negative plate",
+        "patent_id": "patent/CN114975854A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN114975854A%2Fen"
+      },
+      {
+        "publication_number": "CN115715429A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-06-11",
+        "publication_date": "2023-02-24",
+        "assignee_original": "\u8fdc\u666fAesc\u65e5\u672c\u6709\u9650\u516c\u53f8",
+        "title": "Negative electrode, lithium ion secondary battery, method for manufacturing negative electrode for lithium ion secondary battery, and method for manufacturing negative electrode tab for lithium ion secondary battery",
+        "patent_id": "patent/CN115715429A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN115715429A%2Fen"
+      },
+      {
+        "publication_number": "US12051811B2",
+        "primary_language": "en",
+        "priority_date": "2018-12-29",
+        "publication_date": "2024-07-30",
+        "assignee_original": "Contemporary Amperex Technology Co., Limited",
+        "title": "Electrode plate, electrochemical apparatus, battery module, battery pack, and device",
+        "patent_id": "patent/US12051811B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS12051811B2%2Fen"
+      },
+      {
+        "publication_number": "US12148932B2",
+        "primary_language": "en",
+        "priority_date": "2018-12-29",
+        "publication_date": "2024-11-19",
+        "assignee_original": "Contemporary Amperex Technology (Hong Kong) Limited",
+        "title": "Electrode plate, electrochemical apparatus, battery module, battery pack, and device",
+        "patent_id": "patent/US12148932B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS12148932B2%2Fen"
+      },
+      {
+        "publication_number": "US12212006B2",
+        "primary_language": "en",
+        "priority_date": "2019-04-15",
+        "publication_date": "2025-01-28",
+        "assignee_original": "Contemporary Amperex Technology (Hong Kong) Limited",
+        "title": "Electrode plate, electrochemical device, and apparatus",
+        "patent_id": "patent/US12212006B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS12212006B2%2Fen"
+      },
+      {
+        "publication_number": "US12294090B2",
+        "primary_language": "en",
+        "priority_date": "2019-06-28",
+        "publication_date": "2025-05-06",
+        "assignee_original": "Contemporary Amperex Technology (Hong Kong) Limited",
+        "title": "Electrode plate, electrochemical apparatus, and apparatus thereof",
+        "patent_id": "patent/US12294090B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS12294090B2%2Fen"
+      },
+      {
+        "publication_number": "US12315936B2",
+        "primary_language": "en",
+        "priority_date": "2019-04-15",
+        "publication_date": "2025-05-27",
+        "assignee_original": "Contemporary Amperex Technology (Hong Kong) Limited",
+        "title": "Electrode plate, electrochemical apparatus, and apparatus",
+        "patent_id": "patent/US12315936B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS12315936B2%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "US11038176B1",
+        "primary_language": "en",
+        "priority_date": "2020-07-09",
+        "publication_date": "2021-06-15",
+        "assignee_original": "Enevate Corporation",
+        "title": "Method and system for water based phenolic binders for silicon-dominant anodes",
+        "patent_id": "patent/US11038176B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11038176B1%2Fen"
+      },
+      {
+        "publication_number": "JP6874617B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-09-21",
+        "publication_date": "2021-05-19",
+        "assignee_original": "\u30c8\u30e8\u30bf\u81ea\u52d5\u8eca\u682a\u5f0f\u4f1a\u793e",
+        "title": "Negative electrode sheet manufacturing method",
+        "patent_id": "patent/JP6874617B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6874617B2%2Fen"
+      },
+      {
+        "publication_number": "CN110660963B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-12-29",
+        "publication_date": "2021-04-27",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "An electrode pole piece and electrochemical device",
+        "patent_id": "patent/CN110660963B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110660963B%2Fen"
+      },
+      {
+        "publication_number": "CN110400972B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-06-03",
+        "publication_date": "2022-03-18",
+        "assignee_original": "\u6c5f\u897f\u529b\u80fd\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Novel lithium battery structure",
+        "patent_id": "patent/CN110400972B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110400972B%2Fen"
+      },
+      {
+        "publication_number": "CN114695835B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-12-31",
+        "publication_date": "2024-01-23",
+        "assignee_original": "\u5317\u4eac\u536b\u84dd\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Electrode plate with high safety structure and lithium battery",
+        "patent_id": "patent/CN114695835B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN114695835B%2Fen"
+      },
+      {
+        "publication_number": "CN113851609B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-08-26",
+        "publication_date": "2023-07-14",
+        "assignee_original": "\u8702\u5de2\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Silicon-based negative pole piece and preparation method thereof, all-solid lithium ion battery",
+        "patent_id": "patent/CN113851609B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN113851609B%2Fen"
+      },
+      {
+        "publication_number": "CN114447283A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-12-13",
+        "publication_date": "2022-05-06",
+        "assignee_original": "\u4e0a\u6d77\u5170\u94a7\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "A kind of lithium ion battery negative pole piece with safety coating and preparation method thereof",
+        "patent_id": "patent/CN114447283A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN114447283A%2Fen"
+      },
+      {
+        "publication_number": "CN116190562A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2023-02-10",
+        "publication_date": "2023-05-30",
+        "assignee_original": "\u745e\u6d66\u5170\u94a7\u80fd\u6e90\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Negative electrode sheet, preparation method thereof and battery",
+        "patent_id": "patent/CN116190562A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN116190562A%2Fen"
+      },
+      {
+        "publication_number": "CN119009069B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2024-10-23",
+        "publication_date": "2025-07-25",
+        "assignee_original": "\u6d59\u6c5f\u6676\u79d1\u50a8\u80fd\u6709\u9650\u516c\u53f8",
+        "title": "Secondary battery and method for preparing the same",
+        "patent_id": "patent/CN119009069B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN119009069B%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "CN108666525A",
+      "primary_language": "en",
+      "publication_date": "2018-10-16",
+      "title": "Negative pole piece, preparation method thereof and secondary battery",
+      "patent_id": "patent/CN108666525A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN108666525A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN106784617B",
+      "primary_language": "en",
+      "publication_date": "2020-05-05",
+      "title": "A lithium ion battery positive pole piece, its preparation method and a battery using the pole piece",
+      "patent_id": "patent/CN106784617B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN106784617B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2022204967A1",
+      "primary_language": "en",
+      "publication_date": "2022-10-06",
+      "title": "Electrochemical device and electronic device",
+      "patent_id": "patent/WO2022204967A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2022204967A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN110265627A",
+      "primary_language": "en",
+      "publication_date": "2019-09-20",
+      "title": "Positive electrode and lithium ion secondary battery",
+      "patent_id": "patent/CN110265627A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110265627A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2020063740A1",
+      "primary_language": "en",
+      "publication_date": "2020-04-02",
+      "title": "Positive pole piece, and lithium ion battery, battery module, battery pack and device using positive pole piece",
+      "patent_id": "patent/WO2020063740A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2020063740A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN108172823A",
+      "primary_language": "en",
+      "publication_date": "2018-06-15",
+      "title": "Lithium-rich manganese material, lithium ion battery cathode material, lithium ion battery cathode sheet, lithium ion battery and preparation method thereof",
+      "patent_id": "patent/CN108172823A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN108172823A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US11677074B2",
+      "primary_language": "en",
+      "publication_date": "2023-06-13",
+      "title": "Positive electrode plate, method for preparing the same and lithium-ion secondary battery",
+      "patent_id": "patent/US11677074B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11677074B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN109361018B",
+      "primary_language": "en",
+      "publication_date": "2020-12-15",
+      "title": "Electrolytes and Electrochemical Devices",
+      "patent_id": "patent/CN109361018B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109361018B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN110265622B",
+      "primary_language": "en",
+      "publication_date": "2020-12-08",
+      "title": "Positive electrode and lithium ion secondary battery",
+      "patent_id": "patent/CN110265622B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110265622B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN103975474A",
+      "primary_language": "en",
+      "publication_date": "2014-08-06",
+      "title": "Lithium secondary battery",
+      "patent_id": "patent/CN103975474A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN103975474A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN110556510B",
+      "primary_language": "en",
+      "publication_date": "2021-05-25",
+      "title": "Lithium ion battery pole piece, preparation method thereof and battery containing pole piece",
+      "patent_id": "patent/CN110556510B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110556510B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN106684320B",
+      "primary_language": "en",
+      "publication_date": "2020-05-05",
+      "title": "A kind of positive pole piece, its preparation method and secondary battery",
+      "patent_id": "patent/CN106684320B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN106684320B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2023082247A1",
+      "primary_language": "en",
+      "publication_date": "2023-05-19",
+      "title": "Electrode and preparation method therefor, electrochemical device, and electronic device",
+      "patent_id": "patent/WO2023082247A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2023082247A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN102332579A",
+      "primary_language": "en",
+      "publication_date": "2012-01-25",
+      "title": "A kind of lithium ion battery and negative electrode active material thereof",
+      "patent_id": "patent/CN102332579A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN102332579A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN114864867B",
+      "primary_language": "en",
+      "publication_date": "2024-03-22",
+      "title": "Positive pole piece of lithium ion battery and preparation method and application thereof",
+      "patent_id": "patent/CN114864867B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN114864867B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN111342137A",
+      "primary_language": "en",
+      "publication_date": "2020-06-26",
+      "title": "An electrolyte and electrochemical device",
+      "patent_id": "patent/CN111342137A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111342137A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2022142241A1",
+      "primary_language": "en",
+      "publication_date": "2022-07-07",
+      "title": "Negative electrode active material, electrochemical device, and electronic device",
+      "patent_id": "patent/WO2022142241A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2022142241A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN106848163A",
+      "primary_language": "en",
+      "publication_date": "2017-06-13",
+      "title": "A kind of ceramic coating membrane and its preparation method and application",
+      "patent_id": "patent/CN106848163A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN106848163A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN115136357A",
+      "primary_language": "en",
+      "publication_date": "2022-09-30",
+      "title": "Positive pole piece and lithium ion secondary battery comprising same",
+      "patent_id": "patent/CN115136357A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN115136357A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN108695487B",
+      "primary_language": "en",
+      "publication_date": "2021-09-21",
+      "title": "Positive plate and energy storage device",
+      "patent_id": "patent/CN108695487B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN108695487B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2023070992A1",
+      "primary_language": "en",
+      "publication_date": "2023-05-04",
+      "title": "Electrochemical device and electronic device comprising same",
+      "patent_id": "patent/WO2023070992A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2023070992A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN115336068A",
+      "primary_language": "en",
+      "publication_date": "2022-11-11",
+      "title": "Electrochemical device and electronic device including same",
+      "patent_id": "patent/CN115336068A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN115336068A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2023102766A1",
+      "primary_language": "en",
+      "publication_date": "2023-06-15",
+      "title": "Electrode, electrochemical device, and electronic device",
+      "patent_id": "patent/WO2023102766A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2023102766A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2025118888A1",
+      "primary_language": "en",
+      "publication_date": "2025-06-12",
+      "title": "Electrolyte additive, electrolyte and battery",
+      "patent_id": "patent/WO2025118888A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2025118888A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN111600065B",
+      "primary_language": "en",
+      "publication_date": "2022-07-05",
+      "title": "Electrolyte and electrochemical device using the same",
+      "patent_id": "patent/CN111600065B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111600065B%2Fen"
+    }
+  ],
+  "legal_events": [
+    {
+      "date": "2018-10-16",
+      "code": "PB01",
+      "title": "Publication"
+    },
+    {
+      "date": "2018-10-16",
+      "code": "PB01",
+      "title": "Publication"
+    },
+    {
+      "date": "2018-11-09",
+      "code": "SE01",
+      "title": "Entry into force of request for substantive examination"
+    },
+    {
+      "date": "2018-11-09",
+      "code": "SE01",
+      "title": "Entry into force of request for substantive examination"
+    },
+    {
+      "date": "2021-01-15",
+      "code": "RJ01",
+      "title": "Rejection of invention patent application after publication",
+      "attributes": [
+        {
+          "label": "Application publication date",
+          "value": "20181016"
+        }
+      ]
+    },
+    {
+      "date": "2021-01-15",
+      "code": "RJ01",
+      "title": "Rejection of invention patent application after publication"
+    }
+  ]
+}

@@ -1,0 +1,995 @@
+{
+  "search_metadata": {
+    "id": "68946517f5c2f831123d065d",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/303b7f669a8396de/68946517f5c2f831123d065d.json",
+    "created_at": "2025-08-07 08:34:31 UTC",
+    "processed_at": "2025-08-07 08:34:31 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/CN105580193A/en",
+    "raw_html_file": "https://serpapi.com/searches/303b7f669a8396de/68946517f5c2f831123d065d.html",
+    "total_time_taken": 0.91
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/CN105580193A/en"
+  },
+  "title": "Non-aqueous electrolyte solution for secondary battery and lithium ion secondary battery",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/38/25/37/d3cb1f3ef52a73/CN105580193A.pdf",
+  "publication_number": "CN105580193A",
+  "country": "China",
+  "prior_art_keywords": [
+    "compound",
+    "electrolytic solution",
+    "fluorine",
+    "mass",
+    "aqueous electrolytic"
+  ],
+  "prior_art_date": "2013-09-24",
+  "application_number": "CN201480052252.7A",
+  "inventors": [
+    {
+      "name": "\u5c0f\u91ce\u5d0e\u7950",
+      "link": "https://patents.google.com/?inventor=%E5%B0%8F%E9%87%8E%E5%B4%8E%E7%A5%90",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E5%B0%8F%E9%87%8E%E5%B4%8E%E7%A5%90"
+    },
+    {
+      "name": "\u5ba4\u8c37\u82f1\u4ecb",
+      "link": "https://patents.google.com/?inventor=%E5%AE%A4%E8%B0%B7%E8%8B%B1%E4%BB%8B",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E5%AE%A4%E8%B0%B7%E8%8B%B1%E4%BB%8B"
+    },
+    {
+      "name": "\u8fdc\u7530\u4e30\u548c",
+      "link": "https://patents.google.com/?inventor=%E8%BF%9C%E7%94%B0%E4%B8%B0%E5%92%8C",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E8%BF%9C%E7%94%B0%E4%B8%B0%E5%92%8C"
+    }
+  ],
+  "assignees": [
+    "AGC Inc"
+  ],
+  "priority_date": "2013-09-24",
+  "filing_date": "2014-09-22",
+  "publication_date": "2016-05-11",
+  "worldwide_applications": {
+    "2014": [
+      {
+        "filing_date": "2014-09-22",
+        "country_code": "WO",
+        "application_number": "PCT/JP2014/075139",
+        "document_id": "patent/WO2015046175A1/en",
+        "legal_status_cat": "active",
+        "legal_status": "Application Filing"
+      },
+      {
+        "filing_date": "2014-09-22",
+        "country_code": "JP",
+        "application_number": "JP2015539222A",
+        "document_id": "patent/JP6428631B2/en",
+        "legal_status_cat": "not_active",
+        "legal_status": "Expired - Fee Related"
+      },
+      {
+        "filing_date": "2014-09-22",
+        "country_code": "CN",
+        "application_number": "CN201480052252.7A",
+        "document_id": "patent/CN105580193B/en",
+        "legal_status_cat": "not_active",
+        "legal_status": "Expired - Fee Related",
+        "this_app": true
+      }
+    ],
+    "2016": [
+      {
+        "filing_date": "2016-01-28",
+        "country_code": "US",
+        "application_number": "US15/008,638",
+        "document_id": "patent/US9960450B2/en",
+        "legal_status_cat": "not_active",
+        "legal_status": "Expired - Fee Related"
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2014-09-22",
+      "title": "Application filed by Asahi Glass Co Ltd",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "Asahi Glass Co Ltd"
+    },
+    {
+      "date": "2016-05-11",
+      "title": "Publication of CN105580193A",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/CN105580193A/en"
+    },
+    {
+      "date": "2018-01-09",
+      "title": "Application granted",
+      "type": "granted",
+      "critical": true
+    },
+    {
+      "date": "2018-01-09",
+      "title": "Publication of CN105580193B",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/CN105580193B/en"
+    },
+    {
+      "date": "Status",
+      "title": "Expired - Fee Related",
+      "type": "legal-status",
+      "critical": true,
+      "current": true
+    },
+    {
+      "date": "2034-09-22",
+      "title": "Anticipated expiration",
+      "type": "legal-status",
+      "critical": true
+    }
+  ],
+  "external_links": [
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=CN&NR=105580193A&KC=A&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/CN/201480052252/1"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/CN105580193A"
+    }
+  ],
+  "classifications": [
+    {
+      "code": "H01M10/0569",
+      "description": "Liquid materials characterised by the solvents",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0525",
+      "description": "Rocking-chair batteries, i.e. batteries with lithium insertion or intercalation in both electrodes; Lithium-ion batteries",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0567",
+      "description": "Liquid materials characterised by the additives",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0568",
+      "description": "Liquid materials characterised by the solutes",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2220/20",
+      "description": "Batteries in motive systems, e.g. vehicle, ship, plane",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2220/30",
+      "description": "Batteries in portable systems, e.g. mobile phone, laptop",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2300/0028",
+      "description": "Organic electrolyte characterised by the solvent",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2300/0037",
+      "description": "Mixture of solvents",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02E60/10",
+      "description": "Energy storage using batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02T10/70",
+      "description": "Energy storage systems for electromobility, e.g. batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    }
+  ],
+  "abstract": "This invention provides: a fire-retarding nonaqueous liquid electrolyte, for use in a secondary battery, that results in a lithium-ion secondary battery that is not prone to thermal runaway and exhibits excellent high-temperature storage characteristics; and a lithium-ion battery using said nonaqueous liquid electrolyte. This nonaqueous liquid electrolyte for use in a secondary battery contains electrolytes and a liquid composition and contains monofluorophosphate anions and/or difluorophosphate anions from at least some of said electrolytes. At least one of the electrolytes is a lithium salt. The aforementioned liquid composition contains the following: at least one fluorine-containing solvent ([alpha]) selected from the group consisting of fluorine-containing ether compounds, fluorine-containing chain carboxylic acid ester compounds, and fluorine-containing chain carbonate compounds; and a cyclic carboxylic acid ester compound. This lithium-ion battery uses said nonaqueous liquid electrolyte.",
+  "description_link": "https://serpapi.com/searches/68946517f5c2f831123d065d/google_patents_details/description.html",
+  "claims": [
+    "1.\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u4e3a\u5305\u542b\u7535\u89e3\u8d28\u548c\u6db2\u6001\u7ec4\u5408\u7269\u7684\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u5305\u542b\u6765\u6e90\u4e8e\u6240\u8ff0\u7535\u89e3\u8d28\u4e2d\u7684\u81f3\u5c11\u4e00\u90e8\u5206\u7535\u89e3\u8d28\u7684\u5355\u6c1f\u78f7\u9178\u9634\u79bb\u5b50\u548c\u4e8c\u6c1f\u78f7\u9178\u9634\u79bb\u5b50\u4e2d\u7684\u4efb\u4f55\u4e00\u65b9\u6216\u53cc\u65b9\uff1b\u6240\u8ff0\u7535\u89e3\u8d28\u7684\u81f3\u5c111\u79cd\u662f\u9502\u76d0\uff1b\u6240\u8ff0\u6db2\u6001\u7ec4\u5408\u7269\u5305\u542b\u542b\u6c1f\u6eb6\u5242(\u03b1)\u548c\u73af\u72b6\u7fa7\u9178\u916f\u5316\u5408\u7269\uff0c\u6240\u8ff0\u542b\u6c1f\u6eb6\u5242(\u03b1)\u4e3a\u9009\u81ea\u542b\u6c1f\u919a\u5316\u5408\u7269\u3001\u542b\u6c1f\u94fe\u72b6\u7fa7\u9178\u916f\u5316\u5408\u7269\u548c\u542b\u6c1f\u94fe\u72b6\u78b3\u9178\u916f\u5316\u5408\u7269\u7684\u81f3\u5c111\u79cd\u30021. A non-aqueous electrolytic solution for a secondary battery, which is a non-aqueous electrolytic solution comprising an electrolyte and a liquid composition, characterized in that it contains monofluorophosphate anions and difluorophosphate anions derived from at least a part of the electrolytes in the electrolyte Any one or both of them; at least one of the electrolytes is a lithium salt; the liquid composition includes a fluorine-containing solvent (\u03b1) and a cyclic carboxylate compound, and the fluorine-containing solvent (\u03b1) is selected from the group consisting of At least one of a fluoroether compound, a fluorine-containing chain carboxylate compound, and a fluorine-containing chain carbonate compound.",
+    "2.\u5982\u6743\u5229\u8981\u6c421\u6240\u8ff0\u7684\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u5355\u6c1f\u78f7\u9178\u9634\u79bb\u5b50\u548c\u4e8c\u6c1f\u78f7\u9178\u9634\u79bb\u5b50\u7684\u5408\u8ba1\u8d28\u91cf\u76f8\u5bf9\u4e8e\u6240\u8ff0\u975e\u6c34\u7535\u89e3\u6db2\u7684\u603b\u8d28\u91cf\u7684\u6bd4\u4f8b\u4e3a0.001\uff5e2\u8d28\u91cf\uff05\u30022. The non-aqueous electrolytic solution for secondary batteries according to claim 1, wherein the ratio of the total mass of the monofluorophosphate anion and the difluorophosphate anion to the total mass of the non-aqueous electrolytic solution is 0.001\uff5e 2% by mass.",
+    "3.\u5982\u6743\u5229\u8981\u6c421\u62162\u6240\u8ff0\u7684\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u6db2\u6001\u7ec4\u5408\u7269\u8fd8\u5305\u542b\u9009\u81ea\u9971\u548c\u73af\u72b6\u78b3\u9178\u916f\u5316\u5408\u7269\u3001\u4e0d\u5177\u6709\u6c1f\u539f\u5b50\u7684\u9971\u548c\u94fe\u72b6\u78b3\u9178\u916f\u5316\u5408\u7269\u3001\u9971\u548c\u73af\u72b6\u781c\u5316\u5408\u7269(\u4f46\u662f\u3001\u9502\u76d0\u9664\u5916)\u53ca\u78f7\u9178\u916f\u5316\u5408\u7269\u7684\u81f3\u5c111\u79cd\u7684\u5316\u5408\u7269(\u03b2)\u30023. The non-aqueous electrolytic solution for secondary batteries as claimed in claim 1 or 2, wherein said liquid composition also comprises a saturated chain carbonate compound selected from saturated cyclic carbonate compounds and a saturated chain carbonate compound not having a fluorine atom. A compound (\u03b2) of at least one of a compound, a saturated cyclic sulfone compound (but lithium salts are excluded) and a phosphate ester compound.",
+    "4.\u5982\u6743\u5229\u8981\u6c423\u6240\u8ff0\u7684\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u4e0d\u5177\u6709\u6c1f\u539f\u5b50\u7684\u9971\u548c\u94fe\u72b6\u78b3\u9178\u916f\u5316\u5408\u7269\u7684\u8d28\u91cf\u76f8\u5bf9\u4e8e\u6240\u8ff0\u975e\u6c34\u7535\u89e3\u6db2\u7684\u603b\u8d28\u91cf\u7684\u6bd4\u4f8b\u4e3a30\u8d28\u91cf\uff05\u4ee5\u4e0b\u30024. nonaqueous electrolytic solution for secondary battery as claimed in claim 3, is characterized in that, the ratio of the quality of the saturated chain carbonate compound that does not have fluorine atom with respect to the gross mass of described nonaqueous electrolytic solution It is 30 mass % or less.",
+    "5.\u5982\u6743\u5229\u8981\u6c423\u62164\u6240\u8ff0\u7684\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u9971\u548c\u73af\u72b6\u78b3\u9178\u916f\u5316\u5408\u7269\u7684\u8d28\u91cf\u548c\u6240\u8ff0\u4e0d\u5177\u6709\u6c1f\u539f\u5b50\u7684\u9971\u548c\u94fe\u72b6\u78b3\u9178\u916f\u5316\u5408\u7269\u7684\u8d28\u91cf\u7684\u5408\u8ba1\u8d28\u91cf\u76f8\u5bf9\u4e8e\u6240\u8ff0\u975e\u6c34\u7535\u89e3\u6db2\u7684\u603b\u8d28\u91cf\u7684\u6bd4\u4f8b\u4e3a30\u8d28\u91cf\uff05\u4ee5\u4e0b\u30025. as claimed in claim 3 or 4 described non-aqueous electrolytic solution for secondary battery, it is characterized in that, the quality of described saturated cyclic carbonate compound and the described quality of the saturated chain carbonate compound that does not have fluorine atom The ratio of the total mass of the non-aqueous electrolytic solution to the total mass of the non-aqueous electrolyte solution is 30% by mass or less.",
+    "6.\u5982\u6743\u5229\u8981\u6c423\uff5e5\u4e2d\u4efb\u4e00\u9879\u6240\u8ff0\u7684\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u73af\u72b6\u7fa7\u9178\u916f\u5316\u5408\u7269\u7684\u603b\u6469\u5c14\u6570(NA)\u548c\u6240\u8ff0\u5316\u5408\u7269(\u03b2)\u7684\u603b\u6469\u5c14\u6570(NB)\u4e4b\u548c\u76f8\u5bf9\u4e8e\u6765\u6e90\u4e8e\u6240\u8ff0\u9502\u76d0\u7684\u9502\u539f\u5b50\u7684\u603b\u6469\u5c14\u6570(NLi)\u7684\u6bd4\u7387(NA+NB)/NLi\u4e3a3.0\uff5e7.0\u30026. The non-aqueous electrolytic solution for secondary batteries according to any one of claims 3 to 5, wherein the total molar number (NA ) of the cyclic carboxylate compound and the compound (\u03b2 The ratio (N A + NB )/N Li of the sum of the total number of moles (NB ) of the lithium salt to the total number of moles of lithium atoms (N Li ) derived from the lithium salt is 3.0 to 7.0.",
+    "7.\u5982\u6743\u5229\u8981\u6c421\uff5e6\u4e2d\u4efb\u4e00\u9879\u6240\u8ff0\u7684\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u542b\u6c1f\u6eb6\u5242(\u03b1)\u5305\u542b\u542b\u6c1f\u919a\u5316\u5408\u7269\u30027 . The non-aqueous electrolytic solution for secondary batteries according to claim 1 , wherein the fluorine-containing solvent (\u03b1) contains a fluorine-containing ether compound.",
+    "8.\u5982\u6743\u5229\u8981\u6c427\u6240\u8ff0\u7684\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u542b\u6c1f\u919a\u5316\u5408\u7269\u4e3a\u9009\u81ea\u4e0b\u5f0f(1)\u8868\u793a\u7684\u5316\u5408\u7269\u7684\u81f3\u5c111\u79cd\uff1a8. The non-aqueous electrolytic solution for secondary batteries as claimed in claim 7, wherein the fluorine-containing ether compound is at least one selected from the compounds represented by the following formula (1):\n      \n      \n         R1-O-R2\u00b7\u00b7\u00b7(1)R 1 -OR 2 \u00b7\u00b7\u00b7(1)\n      \n      \n         \u5176\u4e2d\uff0cR1\u548cR2\u5206\u522b\u72ec\u7acb\u5730\u4e3a\u78b3\u65701\uff5e10\u7684\u70f7\u57fa\u3001\u78b3\u65703\uff5e10\u7684\u73af\u70f7\u57fa\u3001\u78b3\u65701\uff5e10\u7684\u6c1f\u4ee3\u70f7\u57fa\u3001\u78b3\u65703\uff5e10\u7684\u6c1f\u4ee3\u73af\u70f7\u57fa\u3001\u5177\u67091\u4e2a\u4ee5\u4e0a\u7684\u919a\u6027\u6c27\u539f\u5b50\u7684\u78b3\u65702\uff5e10\u7684\u70f7\u57fa\u3001\u6216\u5177\u67091\u4e2a\u4ee5\u4e0a\u7684\u919a\u6027\u6c27\u539f\u5b50\u7684\u78b3\u65702\uff5e10\u7684\u6c1f\u4ee3\u70f7\u57fa\uff1bR1\u548cR2\u4e2d\u7684\u4e00\u65b9\u6216\u53cc\u65b9\u662f\u78b3\u65701\uff5e10\u7684\u6c1f\u4ee3\u70f7\u57fa\u3001\u78b3\u65703\uff5e10\u7684\u6c1f\u4ee3\u73af\u70f7\u57fa\u3001\u6216\u5177\u67091\u4e2a\u4ee5\u4e0a\u7684\u919a\u6027\u6c27\u539f\u5b50\u7684\u78b3\u65702\uff5e10\u7684\u6c1f\u4ee3\u70f7\u57fa\u3002Wherein, R 1 and R 2 are independently an alkyl group with 1 to 10 carbons, a cycloalkyl group with 3 to 10 carbons, a fluoroalkyl group with 1 to 10 carbons, a fluorinated ring with 3 to 10 carbons Alkyl, an alkyl group with 2 to 10 carbons having one or more etheric oxygen atoms, or a fluoroalkyl group with 2 to 10 carbons having one or more etheric oxygen atoms; R1 and R2 One or both of them are a fluoroalkyl group having 1 to 10 carbons, a fluorocycloalkyl group having 3 to 10 carbons, or a fluoroalkyl group having 2 to 10 carbons having one or more etheric oxygen atoms.",
+    "9.\u5982\u6743\u5229\u8981\u6c428\u6240\u8ff0\u7684\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u4ee5\u5f0f(1)\u8868\u793a\u7684\u5316\u5408\u7269\u5305\u542b\u9009\u81eaCF3CH2OCF2CHF2\u3001CF3CH2OCF2CHFCF3\u3001CHF2CF2CH2OCF2CHF2\u3001CH3CH2CH2OCF2CHF2\u3001CH3CH2OCF2CHF2\u3001\u548cCHF2CF2CH2OCF2CHFCF3\u7684\u81f3\u5c111\u79cd\u30029. The non-aqueous electrolyte solution for secondary batteries according to claim 8, wherein the compound represented by formula (1) comprises a compound selected from CF 3 CH 2 OCF 2 CHF 2 , CF 3 CH 2 OCF 2 At least one of CHFCF 3 , CHF 2 CF 2 CH 2 OCF 2 CHF 2 , CH 3 CH 2 CH 2 OCF 2 CHF 2 , CH 3 CH 2 OCF 2 CHF 2 , and CHF 2 CF 2 CH 2 OCF 2 CHFCF 3 .",
+    "10.\u5982\u6743\u5229\u8981\u6c421\uff5e9\u4e2d\u4efb\u4e00\u9879\u6240\u8ff0\u7684\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u9502\u76d0\u5305\u542bLiPF6\u300210 . The nonaqueous electrolytic solution for secondary batteries according to claim 1 , wherein the lithium salt contains LiPF 6 . 11 .",
+    "11.\u5982\u6743\u5229\u8981\u6c421\uff5e10\u4e2d\u4efb\u4e00\u9879\u6240\u8ff0\u7684\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u542b\u6c1f\u94fe\u72b6\u7fa7\u9178\u916f\u5316\u5408\u7269\u4e3a\u9009\u81ea\u4e0b\u5f0f(2)\u8868\u793a\u7684\u5316\u5408\u7269\u76841\u79cd\u4ee5\u4e0a\uff1a11. The non-aqueous electrolytic solution for secondary batteries as claimed in any one of claims 1 to 10, wherein the fluorine-containing chain carboxylate compound is selected from compounds represented by the following formula (2) 1 or more:\n      \n      \n         [\u53161][chemical 1]\n      \n      \n        \n          \n            \n          \n          \n        \n      \n      \n         \u5176\u4e2d\uff0cR3\u548cR4\u5206\u522b\u72ec\u7acb\u5730\u4e3a\u78b3\u65701\uff5e3\u7684\u70f7\u57fa\u3001\u6216\u78b3\u65701\uff5e3\u7684\u6c1f\u4ee3\u70f7\u57fa\uff0cR3\u548cR4\u4e2d\u7684\u4e00\u65b9\u6216\u53cc\u65b9\u4e3a\u6c1f\u4ee3\u70f7\u57fa\u3002Wherein, R 3 and R 4 are each independently an alkyl group having 1 to 3 carbons, or a fluoroalkyl group having 1 to 3 carbons, and one or both of R 3 and R 4 are fluoroalkyl groups.",
+    "12.\u5982\u6743\u5229\u8981\u6c421\uff5e11\u4e2d\u4efb\u4e00\u9879\u6240\u8ff0\u7684\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u73af\u72b6\u7fa7\u9178\u916f\u5316\u5408\u7269\u4e3a\u9009\u81ea\u4e0b\u5f0f(4)\u8868\u793a\u7684\u5316\u5408\u7269\u76841\u79cd\u4ee5\u4e0a\uff1a12. The non-aqueous electrolytic solution for secondary batteries according to any one of claims 1 to 11, wherein the cyclic carboxylate compound is selected from the compounds represented by the following formula (4) above:\n      \n      \n         [\u53162][Chem 2]\n      \n      \n        \n          \n            \n          \n          \n        \n      \n      \n         \u5176\u4e2d\uff0cR7\uff5eR12\u5206\u522b\u72ec\u7acb\u5730\u4e3a\u6c22\u539f\u5b50\u3001\u6c1f\u539f\u5b50\u3001\u6c2f\u539f\u5b50\u3001\u78b3\u65701\uff5e2\u7684\u70f7\u57fa\u3001\u78b3\u65701\uff5e2\u7684\u6c1f\u4ee3\u70f7\u57fa\u3001\u6216\u5177\u6709\u919a\u6027\u6c27\u539f\u5b50\u7684\u78b3\u65702\uff5e3\u7684\u70f7\u57fa\uff0cn\u4e3a1\uff5e3\u7684\u6574\u6570\u3002Among them, R 7 to R 12 are each independently a hydrogen atom, a fluorine atom, a chlorine atom, an alkyl group having 1 to 2 carbons, a fluoroalkyl group having 1 to 2 carbons, or a 2 carbons group having an etheric oxygen atom. ~3 alkyl, n is an integer of 1~3.",
+    "13.\u5982\u6743\u5229\u8981\u6c4212\u6240\u8ff0\u7684\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u4ee5\u5f0f(4)\u8868\u793a\u7684\u5316\u5408\u7269\u662f\u9009\u81ea\u03b3-\u4e01\u5185\u916f\u3001\u03b3-\u620a\u5185\u916f\u548c\u03b5-\u5df1\u5185\u916f\u7684\u81f3\u5c111\u79cd\u300213. The non-aqueous electrolytic solution for secondary battery as claimed in claim 12, characterized in that, the compound represented by formula (4) is selected from gamma-butyrolactone, gamma-valerolactone and epsilon-hexyl At least one kind of lactone.",
+    "14.\u5982\u6743\u5229\u8981\u6c421\uff5e13\u4e2d\u4efb\u4e00\u9879\u6240\u8ff0\u7684\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u542b\u6c1f\u6eb6\u5242(\u03b1)\u7684\u8d28\u91cf\u76f8\u5bf9\u4e8e\u6240\u8ff0\u975e\u6c34\u7535\u89e3\u6db2\u7684\u603b\u8d28\u91cf\u7684\u6bd4\u4f8b\u4e3a30\uff5e80\u8d28\u91cf\uff05\u300214. The non-aqueous electrolytic solution for secondary batteries according to any one of claims 1 to 13, wherein the mass of the fluorine-containing solvent (\u03b1) is relative to the total mass of the non-aqueous electrolytic solution The ratio is 30 to 80% by mass.",
+    "15.\u5982\u6743\u5229\u8981\u6c421\uff5e14\u4e2d\u4efb\u4e00\u9879\u6240\u8ff0\u7684\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u73af\u72b6\u7fa7\u9178\u916f\u5316\u5408\u7269\u7684\u603b\u6469\u5c14\u6570(NA)\u76f8\u5bf9\u4e8e\u6765\u6e90\u4e8e\u6240\u8ff0\u9502\u76d0\u7684\u9502\u539f\u5b50\u7684\u603b\u6469\u5c14\u6570(NLi)\u7684\u6bd4\u7387NA/NLi\u4e3a1.5\uff5e7.0\u300215. The non-aqueous electrolytic solution for secondary batteries according to any one of claims 1 to 14, wherein the total molar number (NA ) of the cyclic carboxylate compound is derived from the The ratio N A /N Li of the total number of moles of lithium atoms (N Li ) in the lithium salt is 1.5 to 7.0.",
+    "16.\u5982\u6743\u5229\u8981\u6c421\uff5e15\u4e2d\u4efb\u4e00\u9879\u6240\u8ff0\u7684\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u975e\u6c34\u7535\u89e3\u6db2\u4e2d\u7684\u6240\u8ff0\u9502\u76d0\u7684\u542b\u91cf\u4e3a0.7\uff5e1.5mol/L\u300216. The non-aqueous electrolytic solution for secondary batteries according to any one of claims 1-15, characterized in that the content of the lithium salt in the non-aqueous electrolytic solution is 0.7-1.5 mol/L.",
+    "17.\u5982\u6743\u5229\u8981\u6c421\uff5e16\u4e2d\u4efb\u4e00\u9879\u6240\u8ff0\u7684\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u6240\u8ff0\u73af\u72b6\u7fa7\u9178\u916f\u5316\u5408\u7269\u7684\u8d28\u91cf\u76f8\u5bf9\u4e8e\u6240\u8ff0\u975e\u6c34\u7535\u89e3\u6db2\u7684\u603b\u8d28\u91cf\u7684\u6bd4\u4f8b\u4e3a4\uff5e50\u8d28\u91cf\uff05\u300217. The non-aqueous electrolytic solution for secondary batteries according to any one of claims 1 to 16, wherein the mass of the cyclic carboxylate compound is relative to the total mass of the non-aqueous electrolytic solution The ratio is 4 to 50% by mass.",
+    "18.\u9502\u79bb\u5b50\u4e8c\u6b21\u7535\u6c60\uff0c\u5176\u7279\u5f81\u5728\u4e8e\uff0c\u5305\u62ec\uff1a\u4ee5\u80fd\u591f\u50a8\u85cf\u548c\u91ca\u653e\u9502\u79bb\u5b50\u7684\u6750\u6599\u4f5c\u4e3a\u6d3b\u6027\u7269\u8d28\u7684\u6b63\u6781\uff0c\u4ee5\u9009\u81ea\u91d1\u5c5e\u9502\u3001\u9502\u5408\u91d1\u3001\u4ee5\u53ca\u80fd\u591f\u50a8\u85cf\u548c\u91ca\u653e\u9502\u79bb\u5b50\u7684\u78b3\u6750\u6599\u76841\u79cd\u4ee5\u4e0a\u4f5c\u4e3a\u6d3b\u6027\u7269\u8d28\u7684\u8d1f\u6781\uff0c\u548c\u6743\u5229\u8981\u6c421\uff5e17\u4e2d\u4efb\u4e00\u9879\u6240\u8ff0\u7684\u4e8c\u6b21\u7535\u6c60\u7528\u975e\u6c34\u7535\u89e3\u6db2\u300218. Lithium-ion secondary battery, it is characterized in that, comprises: With the material that can store and release lithium ion as the positive electrode of active material, be selected from metallic lithium, lithium alloy, and the carbon material that can store and release lithium ion More than one negative electrode as an active material, and the non-aqueous electrolyte solution for a secondary battery according to any one of claims 1-17."
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "JP2013-197592",
+      "filing_date": "2013-09-24"
+    },
+    {
+      "application_number": "JP2013197592",
+      "filing_date": "2013-09-24"
+    },
+    {
+      "application_number": "PCT/JP2014/075139",
+      "representative_publication": "WO2015046175A1",
+      "primary_language": "en",
+      "priority_date": "2013-09-24",
+      "filing_date": "2014-09-22",
+      "title": "Nonaqueous liquid electrolyte for use in secondary battery, and lithium-ion secondary battery"
+    }
+  ],
+  "family_id": "52743311",
+  "patent_citations": {
+    "original": [
+      {
+        "publication_number": "CN100459273C",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2003-07-15",
+        "publication_date": "2009-02-04",
+        "assignee_original": "\u4e09\u661fSdi\u682a\u5f0f\u4f1a\u793e",
+        "title": "Electrolyte for lithium secondary battery and lithium secondary battery comprising same",
+        "patent_id": "patent/CN100459273C/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN100459273C%2Fen"
+      },
+      {
+        "publication_number": "CN100459272C",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2002-08-22",
+        "publication_date": "2009-02-04",
+        "assignee_original": "\u4e09\u661fSdi\u682a\u5f0f\u4f1a\u793e",
+        "title": "Electrolyte for chargeable lithium cell and chargeable lithium cell containg the same",
+        "patent_id": "patent/CN100459272C/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN100459272C%2Fen"
+      },
+      {
+        "publication_number": "CN101626978A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2007-03-12",
+        "publication_date": "2010-01-13",
+        "assignee_original": "\u4e2d\u592e\u785d\u5b50\u682a\u5f0f\u4f1a\u793e",
+        "title": "Method for producing lithium difluorophosphate and nonaqueous electrolyte battery using the same",
+        "patent_id": "patent/CN101626978A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN101626978A%2Fen"
+      },
+      {
+        "publication_number": "CN101803100A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2007-09-12",
+        "publication_date": "2010-08-11",
+        "assignee_original": "\u5927\u91d1\u5de5\u4e1a\u682a\u5f0f\u4f1a\u793e",
+        "title": "Electrolyte solution",
+        "patent_id": "patent/CN101803100A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN101803100A%2Fen"
+      },
+      {
+        "publication_number": "CN102569893A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2007-04-05",
+        "publication_date": "2012-07-11",
+        "assignee_original": "\u4e09\u83f1\u5316\u5b66\u682a\u5f0f\u4f1a\u793e",
+        "title": "Nonaqueous electrolytic solution for secondary battery and nonaqueous electrolyte secondary battery using the nonaqueous electrolytic solution",
+        "patent_id": "patent/CN102569893A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN102569893A%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "JP4671589B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2003-07-15",
+        "publication_date": "2011-04-20",
+        "assignee_original": "\u4e09\u661f\u30a8\u30b9\u30c7\u30a3\u30a2\u30a4\u682a\u5f0f\u4f1a\u793e",
+        "title": "Electrolyte for lithium secondary battery and lithium secondary battery",
+        "patent_id": "patent/JP4671589B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4671589B2%2Fen"
+      },
+      {
+        "publication_number": "JP2006049037A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2004-08-03",
+        "publication_date": "2006-02-16",
+        "assignee_original": "Three M Innovative Properties Co",
+        "title": "Nonaqueous electrolyte for electrochemical energy device",
+        "patent_id": "patent/JP2006049037A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2006049037A%2Fen"
+      },
+      {
+        "publication_number": "JP2008192504A",
+        "primary_language": "en",
+        "priority_date": "2007-02-06",
+        "publication_date": "2008-08-21",
+        "assignee_original": "Daikin Ind Ltd",
+        "title": "Non-aqueous electrolyte",
+        "patent_id": "patent/JP2008192504A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2008192504A%2Fen"
+      },
+      {
+        "publication_number": "KR20140136017A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2007-04-20",
+        "publication_date": "2014-11-27",
+        "assignee_original": "\ubbf8\uc4f0\ube44\uc2dc \uac00\uac00\uafb8 \uac00\ubd80\uc2dc\ud0a4\uac00\uc774\uc0e4",
+        "title": "Nonaqueous electrolyte, and rechargeable battery with the nonaqueous electrolyte",
+        "patent_id": "patent/KR20140136017A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20140136017A%2Fen"
+      },
+      {
+        "publication_number": "US9048508B2",
+        "primary_language": "en",
+        "priority_date": "2007-04-20",
+        "publication_date": "2015-06-02",
+        "assignee_original": "Mitsubishi Chemical Corporation",
+        "title": "Nonaqueous electrolytes and nonaqueous-electrolyte secondary batteries employing the same",
+        "patent_id": "patent/US9048508B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9048508B2%2Fen"
+      },
+      {
+        "publication_number": "JP5374828B2",
+        "primary_language": "en",
+        "priority_date": "2007-04-20",
+        "publication_date": "2013-12-25",
+        "assignee_original": "\u4e09\u83f1\u5316\u5b66\u682a\u5f0f\u4f1a\u793e",
+        "title": "Non-aqueous electrolyte for secondary battery and non-aqueous electrolyte secondary battery using the same",
+        "patent_id": "patent/JP5374828B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5374828B2%2Fen"
+      },
+      {
+        "publication_number": "JP5359163B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2008-10-02",
+        "publication_date": "2013-12-04",
+        "assignee_original": "\u30c0\u30a4\u30ad\u30f3\u5de5\u696d\u682a\u5f0f\u4f1a\u793e",
+        "title": "Non-aqueous electrolyte",
+        "patent_id": "patent/JP5359163B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5359163B2%2Fen"
+      },
+      {
+        "publication_number": "JP5699465B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-08-31",
+        "publication_date": "2015-04-08",
+        "assignee_original": "\u4e09\u83f1\u5316\u5b66\u682a\u5f0f\u4f1a\u793e",
+        "title": "Non-aqueous electrolyte and lithium secondary battery using the same",
+        "patent_id": "patent/JP5699465B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5699465B2%2Fen"
+      },
+      {
+        "publication_number": "EP2475041A4",
+        "primary_language": "en",
+        "priority_date": "2009-08-31",
+        "publication_date": "2014-03-12",
+        "assignee_original": "Mitsubishi Chem Corp",
+        "title": "NONAQUEOUS ELECTROLYTIC SOLUTION, AND NONAQUEOUS ELECTROLYTE BATTERY COMPRISING SAME",
+        "patent_id": "patent/EP2475041A4/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP2475041A4%2Fen"
+      },
+      {
+        "publication_number": "JP2012064472A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2010-09-16",
+        "publication_date": "2012-03-29",
+        "assignee_original": "Mitsubishi Chemicals Corp",
+        "title": "Nonaqueous electrolyte and lithium secondary battery",
+        "patent_id": "patent/JP2012064472A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2012064472A%2Fen"
+      },
+      {
+        "publication_number": "JP5488768B2",
+        "primary_language": "en",
+        "priority_date": "2012-03-27",
+        "publication_date": "2014-05-14",
+        "assignee_original": "\u65ed\u785d\u5b50\u682a\u5f0f\u4f1a\u793e",
+        "title": "Nonaqueous electrolyte for secondary battery and lithium ion secondary battery",
+        "patent_id": "patent/JP5488768B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5488768B2%2Fen"
+      }
+    ]
+  },
+  "cited_by": {
+    "original": [
+      {
+        "publication_number": "CN106025175A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-06-15",
+        "publication_date": "2016-10-12",
+        "assignee_original": "\u4e2d\u56fd\u79d1\u5b66\u9662\u5b81\u6ce2\u6750\u6599\u6280\u672f\u4e0e\u5de5\u7a0b\u7814\u7a76\u6240",
+        "title": "Battery slurry, battery pole piece and preparation method of battery pole piece",
+        "patent_id": "patent/CN106025175A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN106025175A%2Fen"
+      },
+      {
+        "publication_number": "CN107492660A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-06-13",
+        "publication_date": "2017-12-19",
+        "assignee_original": "\u5b81\u5fb7\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Anode sizing agent, positive plate and lithium ion battery",
+        "patent_id": "patent/CN107492660A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN107492660A%2Fen"
+      },
+      {
+        "publication_number": "CN107565135A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-06-30",
+        "publication_date": "2018-01-09",
+        "assignee_original": "\u6c5f\u82cf\u56fd\u6cf0\u8d85\u5a01\u65b0\u6750\u6599\u6709\u9650\u516c\u53f8",
+        "title": "Application, lithium ion cell electrode, its preparation method and application of a kind of fluorophosphates in lithium ion cell electrode is prepared",
+        "patent_id": "patent/CN107565135A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN107565135A%2Fen"
+      },
+      {
+        "publication_number": "CN107732163A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-08-12",
+        "publication_date": "2018-02-23",
+        "assignee_original": "\u5fae\u5b8f\u52a8\u529b\u7cfb\u7edf\uff08\u6e56\u5dde\uff09\u6709\u9650\u516c\u53f8",
+        "title": "A kind of lithium rechargeable battery",
+        "patent_id": "patent/CN107732163A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN107732163A%2Fen"
+      },
+      {
+        "publication_number": "CN109509912A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-09-15",
+        "publication_date": "2019-03-22",
+        "assignee_original": "\u6d59\u6c5f\u7701\u5316\u5de5\u7814\u7a76\u9662\u6709\u9650\u516c\u53f8",
+        "title": "A method of inhibiting metal lithium dendrite growth",
+        "patent_id": "patent/CN109509912A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109509912A%2Fen"
+      },
+      {
+        "publication_number": "CN109546218A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-12-19",
+        "publication_date": "2019-03-29",
+        "assignee_original": "\u73e0\u6d77\u5149\u5b87\u7535\u6c60\u6709\u9650\u516c\u53f8",
+        "title": "A kind of silicon-carbon lithium-ion battery electrolytes and the silicon-carbon lithium ion battery using the electrolyte",
+        "patent_id": "patent/CN109546218A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109546218A%2Fen"
+      },
+      {
+        "publication_number": "CN110352527A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-03-17",
+        "publication_date": "2019-10-18",
+        "assignee_original": "\u65ed\u5316\u6210\u682a\u5f0f\u4f1a\u793e",
+        "title": "Non-aqueous electrolyte, non-aqueous secondary battery, battery pack and hybrid power system",
+        "patent_id": "patent/CN110352527A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110352527A%2Fen"
+      },
+      {
+        "publication_number": "CN110495041A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-08-07",
+        "publication_date": "2019-11-22",
+        "assignee_original": "\u5927\u91d1\u5de5\u4e1a\u682a\u5f0f\u4f1a\u793e",
+        "title": "Electrolyte, electrochemical device, lithium ion secondary battery and component",
+        "patent_id": "patent/CN110495041A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110495041A%2Fen"
+      },
+      {
+        "publication_number": "CN111180796A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-01-07",
+        "publication_date": "2020-05-19",
+        "assignee_original": "\u4e73\u6e90\u4e1c\u9633\u5149\u78c1\u6027\u6750\u6599\u6709\u9650\u516c\u53f8",
+        "title": "Non-aqueous electrolyte, preparation method thereof and application thereof in lithium ion battery",
+        "patent_id": "patent/CN111180796A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111180796A%2Fen"
+      },
+      {
+        "publication_number": "US11515567B2",
+        "primary_language": "en",
+        "priority_date": "2017-03-17",
+        "publication_date": "2022-11-29",
+        "assignee_original": "Asahi Kasei Kabushiki Kaisha",
+        "title": "Non-aqueous electrolyte solution, non-aqueous secondary battery, cell pack, and hybrid power system",
+        "patent_id": "patent/US11515567B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11515567B2%2Fen"
+      },
+      {
+        "publication_number": "WO2023108571A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-12-16",
+        "publication_date": "2023-06-22",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Battery cell, battery, electric apparatus, manufacturing method and manufacturing device",
+        "patent_id": "patent/WO2023108571A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2023108571A1%2Fen"
+      },
+      {
+        "publication_number": "CN116830315A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-11-23",
+        "publication_date": "2023-09-29",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Electrode assembly, secondary battery, battery module, battery pack and electricity utilization device",
+        "patent_id": "patent/CN116830315A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN116830315A%2Fen"
+      },
+      {
+        "publication_number": "TWI819336B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-07-29",
+        "publication_date": "2023-10-21",
+        "assignee_original": "\u8f1d\u80fd\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Thermal runaway suppressant of lithium batteries and the lithium battery capable of suppressing thermal runaway",
+        "patent_id": "patent/TWI819336B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FTWI819336B%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "US10707531B1",
+        "primary_language": "en",
+        "priority_date": "2016-09-27",
+        "publication_date": "2020-07-07",
+        "assignee_original": "New Dominion Enterprises Inc.",
+        "title": "All-inorganic solvents for electrolytes",
+        "patent_id": "patent/US10707531B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10707531B1%2Fen"
+      },
+      {
+        "publication_number": "JP6812827B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-02-17",
+        "publication_date": "2021-01-13",
+        "assignee_original": "Tdk\u682a\u5f0f\u4f1a\u793e",
+        "title": "Non-aqueous electrolyte and non-aqueous electrolyte battery using it",
+        "patent_id": "patent/JP6812827B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6812827B2%2Fen"
+      },
+      {
+        "publication_number": "TWI710160B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-12-26",
+        "publication_date": "2020-11-11",
+        "assignee_original": "\u65e5\u5546\u662d\u548c\u96fb\u5de5\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Binder for nonaqueous battery electrode, slurry for nonaqueous battery electrode, nonaqueous battery electrode, and nonaqueous battery",
+        "patent_id": "patent/TWI710160B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FTWI710160B%2Fen"
+      },
+      {
+        "publication_number": "WO2019217759A1",
+        "primary_language": "en",
+        "priority_date": "2018-05-09",
+        "publication_date": "2019-11-14",
+        "assignee_original": "Amtek Research International Llc",
+        "title": "Acid stratification mitigation, electrolytes, devices, and methods related thereto",
+        "patent_id": "patent/WO2019217759A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2019217759A1%2Fen"
+      },
+      {
+        "publication_number": "WO2020090922A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-10-31",
+        "publication_date": "2020-05-07",
+        "assignee_original": "\u30d1\u30ca\u30bd\u30cb\u30c3\u30af\uff29\uff50\u30de\u30cd\u30b8\u30e1\u30f3\u30c8\u682a\u5f0f\u4f1a\u793e",
+        "title": "Non-aqueous electrolyte secondary battery and non-aqueous electrolytic solution",
+        "patent_id": "patent/WO2020090922A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2020090922A1%2Fen"
+      },
+      {
+        "publication_number": "CN110931843B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-10-28",
+        "publication_date": "2021-11-19",
+        "assignee_original": "\u6d59\u6c5f\u950b\u9502\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Novel lithium metal negative electrode high-voltage positive electrode solid-liquid battery",
+        "patent_id": "patent/CN110931843B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110931843B%2Fen"
+      },
+      {
+        "publication_number": "KR20220147609A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-02-26",
+        "publication_date": "2022-11-03",
+        "assignee_original": "\ud14c\uc2ac\ub77c, \uc778\ud06c.",
+        "title": "Difluorophosphate additive compound for use in energy storage device and method for preparing same",
+        "patent_id": "patent/KR20220147609A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20220147609A%2Fen"
+      },
+      {
+        "publication_number": "US12002920B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-07-29",
+        "publication_date": "2024-06-04",
+        "assignee_original": "Prologium Technology Co., Ltd.",
+        "title": "Method for suppressing thermal runaway of lithium batteries",
+        "patent_id": "patent/US12002920B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS12002920B2%2Fen"
+      },
+      {
+        "publication_number": "US11682805B2",
+        "primary_language": "en",
+        "priority_date": "2020-07-29",
+        "publication_date": "2023-06-20",
+        "assignee_original": "Prologium Technology Co., Ltd.",
+        "title": "Thermal runaway suppression element and the related applications",
+        "patent_id": "patent/US11682805B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11682805B2%2Fen"
+      },
+      {
+        "publication_number": "WO2022169347A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-02-08",
+        "publication_date": "2022-08-11",
+        "assignee_original": "\ucda9\ub0a8\ub300\ud559\uad50\uc0b0\ud559\ud611\ub825\ub2e8",
+        "title": "Flame retardant or nonflammable electrolytic solution, and lithium secondary battery comprising same",
+        "patent_id": "patent/WO2022169347A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2022169347A1%2Fen"
+      },
+      {
+        "publication_number": "KR102559718B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2022-08-05",
+        "publication_date": "2023-07-25",
+        "assignee_original": "\ucda9\ub0a8\ub300\ud559\uad50\uc0b0\ud559\ud611\ub825\ub2e8",
+        "title": "Electrolyte for fast charging of lithium secondary battery for fast charging lithium secondary battery, lithium secondary battery including same, and method for manufacturing lithium secondary battery",
+        "patent_id": "patent/KR102559718B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102559718B1%2Fen"
+      },
+      {
+        "publication_number": "WO2024228345A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2023-05-01",
+        "publication_date": "2024-11-07",
+        "assignee_original": "\u30c0\u30a4\u30ad\u30f3\u5de5\u696d\u682a\u5f0f\u4f1a\u793e",
+        "title": "Electrolyte composition, electrolyte, and secondary battery",
+        "patent_id": "patent/WO2024228345A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2024228345A1%2Fen"
+      },
+      {
+        "publication_number": "JP2024160690A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2023-05-01",
+        "publication_date": "2024-11-14",
+        "assignee_original": "\u30c0\u30a4\u30ad\u30f3\u5de5\u696d\u682a\u5f0f\u4f1a\u793e",
+        "title": "Electrolyte and secondary battery",
+        "patent_id": "patent/JP2024160690A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2024160690A%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "CN105580193B",
+      "primary_language": "en",
+      "publication_date": "2018-01-09",
+      "title": "Non-aqueous electrolyte for secondary battery and lithium rechargeable battery",
+      "patent_id": "patent/CN105580193B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN105580193B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN103875116B",
+      "primary_language": "en",
+      "publication_date": "2016-08-17",
+      "title": "Non-aqueous electrolyte for secondary battery and lithium rechargeable battery",
+      "patent_id": "patent/CN103875116B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN103875116B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "EP2911231B1",
+      "primary_language": "en",
+      "publication_date": "2017-03-22",
+      "title": "Non-aqueous electrolytic solution for secondary batteries and lithium-ion secondary battery comprising the same",
+      "patent_id": "patent/EP2911231B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP2911231B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN104335409A",
+      "primary_language": "en",
+      "publication_date": "2015-02-04",
+      "title": "Nonaqueous electrolyte solution for secondary batteries and lithium ion secondary battery",
+      "patent_id": "patent/CN104335409A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN104335409A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN105580188A",
+      "primary_language": "en",
+      "publication_date": "2016-05-11",
+      "title": "Non-aqueous electrolyte solution for secondary battery and lithium ion secondary battery",
+      "patent_id": "patent/CN105580188A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN105580188A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6018820B2",
+      "primary_language": "en",
+      "publication_date": "2016-11-02",
+      "title": "Non-aqueous electrolyte for lithium secondary battery and lithium secondary battery provided with the same",
+      "patent_id": "patent/JP6018820B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6018820B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2015069704A",
+      "primary_language": "en",
+      "publication_date": "2015-04-13",
+      "title": "Nonaqueous electrolyte for secondary battery and lithium ion secondary battery",
+      "patent_id": "patent/JP2015069704A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2015069704A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2015069705A",
+      "primary_language": "en",
+      "publication_date": "2015-04-13",
+      "title": "Nonaqueous electrolytic solution for secondary batteries, and lithium ion secondary battery",
+      "patent_id": "patent/JP2015069705A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2015069705A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2013161706A",
+      "primary_language": "en",
+      "publication_date": "2013-08-19",
+      "title": "Nonaqueous electrolytic solution for secondary battery, and lithium ion secondary battery",
+      "patent_id": "patent/JP2013161706A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2013161706A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2015046174A1",
+      "primary_language": "en",
+      "publication_date": "2015-04-02",
+      "title": "Non-aqueous electrolyte secondary battery",
+      "patent_id": "patent/WO2015046174A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2015046174A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2015064990A",
+      "primary_language": "en",
+      "publication_date": "2015-04-09",
+      "title": "Nonaqueous electrolytic solution for secondary batteries, and lithium ion secondary battery",
+      "patent_id": "patent/JP2015064990A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2015064990A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2015065131A",
+      "primary_language": "en",
+      "publication_date": "2015-04-09",
+      "title": "Nonaqueous electrolyte for secondary battery and lithium ion secondary battery",
+      "patent_id": "patent/JP2015065131A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2015065131A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2014128940A1",
+      "primary_language": "en",
+      "publication_date": "2014-08-28",
+      "title": "Nonaqueous electrolyte solution for secondary batteries and lithium ion secondary battery",
+      "patent_id": "patent/WO2014128940A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2014128940A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2017107639A",
+      "primary_language": "en",
+      "publication_date": "2017-06-15",
+      "title": "Nonaqueous electrolyte for secondary battery and lithium ion secondary battery",
+      "patent_id": "patent/JP2017107639A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2017107639A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2015064991A",
+      "primary_language": "en",
+      "publication_date": "2015-04-09",
+      "title": "Nonaqueous electrolyte for secondary battery and lithium ion secondary battery",
+      "patent_id": "patent/JP2015064991A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2015064991A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2015065130A",
+      "primary_language": "en",
+      "publication_date": "2015-04-09",
+      "title": "Nonaqueous electrolytic solution for secondary batteries, and lithium ion secondary battery",
+      "patent_id": "patent/JP2015065130A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2015065130A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2013101766A",
+      "primary_language": "en",
+      "publication_date": "2013-05-23",
+      "title": "Nonaqueous electrolytic solution for secondary batteries, and secondary battery",
+      "patent_id": "patent/JP2013101766A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2013101766A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2015069703A",
+      "primary_language": "en",
+      "publication_date": "2015-04-13",
+      "title": "Nonaqueous electrolytic solution for secondary batteries, and lithium ion secondary battery",
+      "patent_id": "patent/JP2015069703A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2015069703A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2012173253A1",
+      "primary_language": "en",
+      "publication_date": "2012-12-20",
+      "title": "Nonaqueous electrolyte for secondary cell and secondary cell",
+      "patent_id": "patent/WO2012173253A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2012173253A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2012115112A1",
+      "primary_language": "en",
+      "publication_date": "2012-08-30",
+      "title": "Non-aqueous electrolytic solution for secondary cell and secondary cell",
+      "patent_id": "patent/WO2012115112A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2012115112A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2015046172A1",
+      "primary_language": "en",
+      "publication_date": "2015-04-02",
+      "title": "Non-aqueous electrolyte secondary battery",
+      "patent_id": "patent/WO2015046172A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2015046172A1%2Fen"
+    }
+  ],
+  "legal_events": [
+    {
+      "date": "2016-05-11",
+      "code": "C06",
+      "title": "Publication"
+    },
+    {
+      "date": "2016-05-11",
+      "code": "PB01",
+      "title": "Publication"
+    },
+    {
+      "date": "2016-06-08",
+      "code": "C10",
+      "title": "Entry into substantive examination"
+    },
+    {
+      "date": "2016-06-08",
+      "code": "SE01",
+      "title": "Entry into force of request for substantive examination"
+    },
+    {
+      "date": "2018-01-09",
+      "code": "GR01",
+      "title": "Patent grant"
+    },
+    {
+      "date": "2018-01-09",
+      "code": "GR01",
+      "title": "Patent grant"
+    },
+    {
+      "date": "2018-09-07",
+      "code": "CP01",
+      "title": "Change in the name or title of a patent holder"
+    },
+    {
+      "date": "2018-09-07",
+      "code": "CP01",
+      "title": "Change in the name or title of a patent holder",
+      "attributes": [
+        {
+          "label": "Address after",
+          "value": "Tokyo, Japan"
+        },
+        {
+          "label": "Patentee after",
+          "value": "AGC Corporation"
+        },
+        {
+          "label": "Address before",
+          "value": "Tokyo, Japan"
+        },
+        {
+          "label": "Patentee before",
+          "value": "Asahi Glass Co., Ltd."
+        }
+      ]
+    },
+    {
+      "date": "2021-09-03",
+      "code": "CF01",
+      "title": "Termination of patent right due to non-payment of annual fee"
+    },
+    {
+      "date": "2021-09-03",
+      "code": "CF01",
+      "title": "Termination of patent right due to non-payment of annual fee",
+      "attributes": [
+        {
+          "label": "Granted publication date",
+          "value": "20180109"
+        },
+        {
+          "label": "Termination date",
+          "value": "20200922"
+        }
+      ]
+    }
+  ]
+}

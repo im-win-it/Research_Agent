@@ -1,0 +1,1422 @@
+{
+  "search_metadata": {
+    "id": "6894654180f30e13f8efad5f",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/d27d6f041c807d3d/6894654180f30e13f8efad5f.json",
+    "created_at": "2025-08-07 08:35:13 UTC",
+    "processed_at": "2025-08-07 08:35:13 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/US20150263382A1/en",
+    "raw_html_file": "https://serpapi.com/searches/d27d6f041c807d3d/6894654180f30e13f8efad5f.html",
+    "total_time_taken": 1.09
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/US20150263382A1/en"
+  },
+  "title": "High capacity cathode",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/aa/f2/91/0bbff4b72972ab/US20150263382A1.pdf",
+  "publication_number": "US20150263382A1",
+  "country": "United States",
+  "prior_art_keywords": [
+    "cathode",
+    "nanoparticles",
+    "lithium",
+    "voids",
+    "electrolyte"
+  ],
+  "prior_art_date": "2008-08-01",
+  "application_number": "US14/700,260",
+  "inventors": [
+    {
+      "name": "Mohit Singh",
+      "link": "https://patents.google.com/?inventor=Mohit+Singh",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Mohit+Singh"
+    },
+    {
+      "name": "Hany Basam Eitouni",
+      "link": "https://patents.google.com/?inventor=Hany+Basam+Eitouni",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Hany+Basam+Eitouni"
+    }
+  ],
+  "assignees": [
+    "Seeo Inc"
+  ],
+  "priority_date": "2008-08-01",
+  "filing_date": "2015-04-30",
+  "publication_date": "2015-09-17",
+  "worldwide_applications": {
+    "2015": [
+      {
+        "filing_date": "2015-04-30",
+        "country_code": "US",
+        "application_number": "US14/700,260",
+        "document_id": "patent/US9882241B2/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active",
+        "this_app": true
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2009-07-31",
+      "title": "Priority claimed from PCT/US2009/052511",
+      "type": "external-priority",
+      "document_id": "patent/WO2010014966A1/en"
+    },
+    {
+      "date": "2015-04-30",
+      "title": "Application filed by Seeo Inc",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "Seeo Inc"
+    },
+    {
+      "date": "2015-04-30",
+      "title": "Priority to US14/700,260",
+      "type": "priority",
+      "critical": true,
+      "document_id": "patent/US9882241B2/en"
+    },
+    {
+      "date": "2015-09-17",
+      "title": "Publication of US20150263382A1",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US20150263382A1/en"
+    },
+    {
+      "date": "2015-10-22",
+      "title": "Assigned to SEEO, INC.",
+      "type": "reassignment",
+      "assignee_search": "SEEO, INC.",
+      "description": [
+        "ASSIGNMENT OF ASSIGNORS INTEREST (SEE DOCUMENT FOR DETAILS).",
+        "Assignors: SINGH, MOHIT, EITOUNI, HANY BASAM"
+      ]
+    },
+    {
+      "date": "2018-01-30",
+      "title": "Application granted",
+      "type": "granted",
+      "critical": true
+    },
+    {
+      "date": "2018-01-30",
+      "title": "Publication of US9882241B2",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US9882241B2/en"
+    },
+    {
+      "date": "Status",
+      "title": "Active",
+      "type": "legal-status",
+      "critical": true,
+      "current": true
+    },
+    {
+      "date": "2030-03-30",
+      "title": "Adjusted expiration",
+      "type": "legal-status",
+      "critical": true
+    }
+  ],
+  "external_links": [
+    {
+      "text": "USPTO",
+      "link": "https://appft.uspto.gov/netacgi/nph-Parser?Sect1=PTO1&Sect2=HITOFF&p=1&u=/netahtml/PTO/srchnum.html&r=1&f=G&l=50&d=PG01&s1=20150263382.PGNR."
+    },
+    {
+      "text": "USPTO PatentCenter",
+      "link": "https://patentcenter.uspto.gov/applications/14700260"
+    },
+    {
+      "text": "USPTO Assignment",
+      "link": "https://assignment.uspto.gov/patent/index.html#/patent/search/resultFilter?searchInput=20150263382"
+    },
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=US&NR=2015263382A1&KC=A1&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/US/14700260/1"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/US20150263382"
+    }
+  ],
+  "images": [
+    "https://patentimages.storage.googleapis.com/2d/36/11/4ed5fdb2647900/US20150263382A1-20150917-D00000.png",
+    "https://patentimages.storage.googleapis.com/cf/b2/b2/77d93c8682cd1a/US20150263382A1-20150917-D00001.png",
+    "https://patentimages.storage.googleapis.com/57/08/a9/f6b7b13090eb57/US20150263382A1-20150917-D00002.png",
+    "https://patentimages.storage.googleapis.com/51/34/ac/74a00cb755b86b/US20150263382A1-20150917-D00003.png",
+    "https://patentimages.storage.googleapis.com/9d/66/62/800a342cf0068b/US20150263382A1-20150917-D00004.png",
+    "https://patentimages.storage.googleapis.com/e7/c9/4f/80acca90034551/US20150263382A1-20150917-D00005.png",
+    "https://patentimages.storage.googleapis.com/3c/73/6b/710a2f2aba1a83/US20150263382A1-20150917-D00006.png",
+    "https://patentimages.storage.googleapis.com/3e/30/85/277b693046719c/US20150263382A1-20150917-D00007.png",
+    "https://patentimages.storage.googleapis.com/31/9c/14/37cf627d0d242c/US20150263382A1-20150917-D00008.png"
+  ],
+  "classifications": [
+    {
+      "code": "H01M10/0565",
+      "description": "Polymeric materials, e.g. gel-type or solid-type",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0525",
+      "description": "Rocking-chair batteries, i.e. batteries with lithium insertion or intercalation in both electrodes; Lithium-ion batteries",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/131",
+      "description": "Electrodes based on mixed oxides or hydroxides, or on mixtures of oxides or hydroxides, e.g. LiCoOx",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/134",
+      "description": "Electrodes based on metals, Si or alloys",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/136",
+      "description": "Electrodes based on inorganic compounds other than oxides or hydroxides, e.g. sulfides, selenides, tellurides, halogenides or LiCoFy",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/364",
+      "description": "Composites as mixtures",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/38",
+      "description": "Selection of substances as active materials, active masses, active liquids of elements or alloys",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/485",
+      "description": "Selection of substances as active materials, active masses, active liquids of inorganic oxides or hydroxides of mixed oxides or hydroxides for inserting or intercalating light metals, e.g. LiTi2O4 or LiTi2OxFy",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/525",
+      "description": "Selection of substances as active materials, active masses, active liquids of inorganic oxides or hydroxides of nickel, cobalt or iron of mixed oxides or hydroxides containing iron, cobalt or nickel for inserting or intercalating light metals, e.g. LiNiO2, LiCoO2 or LiCoOxFy",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/5815",
+      "description": "Sulfides",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/5825",
+      "description": "Oxygenated metallic salts or polyanionic structures, e.g. borates, phosphates, silicates, olivines",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/623",
+      "description": "Binders being polymers fluorinated polymers",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2004/021",
+      "description": "Physical characteristics, e.g. porosity, surface area",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2004/028",
+      "description": "Positive electrodes",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2300/0082",
+      "description": "Organic polymers",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02E60/10",
+      "description": "Energy storage using batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    }
+  ],
+  "abstract": "A novel electrode for a battery is provided. The electrode may contain active material nanoparticles embedded in a solid polymer electrolyte. The electrolyte can also act as a binder for the nanoparticles. A plurality of voids is dispersed throughout the solid polymer electrolyte. The electrode may also contain electronically conductive carbon particles. Upon charging or discharging of the cell, the nanoparticles expand as they take up active material ions. The solid polymer electrolyte can deform reversibly in response to the expansion of the nanoparticles and transfer the volume expansion to the voids.",
+  "description_link": "https://serpapi.com/searches/6894654180f30e13f8efad5f/google_patents_details/description.html",
+  "claims": [
+    "1. A cathode for an electrochemical cell comprising:\na solid polymer electrolyte comprising a plurality of voids; and nanoparticles comprising active material and distributed within and throughout the solid polymer electrolyte, wherein upon charge of the electrochemical cell, the solid polymer electrolyte expands into the plurality of voids upon incorporation of the active material into the nanoparticles.",
+    "2. The cathode of claim 1, further comprising a binder to bind the nanoparticles within the cathode.",
+    "3. The cathode of claim 2, wherein the binder comprises polyvinylidene fluoride.",
+    "4. The cathode of claim 1, wherein the cathode contains no additional electrolytes.",
+    "5. The cathode of claim 1, wherein the solid polymer electrolyte has a yield strain of 50%-500% and an elastic modulus of greater than 1\u00d7105 Pa.",
+    "6. The cathode of claim 1, wherein the nanoparticles are selected from the group consisting of nanorods, nanowires, and nanotubes.",
+    "7. The cathode of claim 1, wherein the nanoparticles comprise FeS2, FeOF, FeF3, FeF2, MoO3, sulfur, lithium polysulfides, CuO, Cu2O, FeO, Fe2O3, V6O13, VO2, Li1+xV3O8 (0\u2266x\u22663), AgxV2O5 (0<x\u22662), CuxV4O11 (0<x\u22663), VOPO4, LiCoO2, lithium iron phosphate (LFP), nickel-cobalt manganese (NCM), nickel cobalt aluminum (NCA), or mixtures thereof.",
+    "8. The cathode of claim 1, wherein the nanoparticles comprise V2O5.",
+    "9. The cathode of claim 1, wherein the nanoparticles comprise sulfur.",
+    "10. The cathode of claim 1, wherein the nanoparticles comprise lithium polysulfides.",
+    "11. The cathode of claim 1, wherein the nanoparticles comprise a metal oxide.",
+    "12. The cathode of claim 1, wherein the nanoparticles have no dimension larger than their critical fracture length.",
+    "13. The cathode of claim 1, wherein the nanoparticles have no more than one dimension larger than their critical fracture length.",
+    "14. The cathode of claim 1, wherein the nanoparticles are approximately equiaxed and have a diameter between about 5 nm and 1 \u03bcm.",
+    "15. The cathode of claim 1, wherein the nanoparticles are approximately equiaxed and have a diameter between about 5 nm and 500 nm.",
+    "16. The cathode of claim 1, wherein the nanoparticles are approximately equiaxed and have a diameter between about 5 nm and 100 nm.",
+    "17. The cathode of claim 1, wherein the nanoparticles are approximately equiaxed and have a diameter between about 5 nm and 50 nm.",
+    "18. The cathode of claim 1, wherein the nanoparticles are linear and have a diameter between about 1 nm and 1 \u03bcm.",
+    "19. The cathode of claim 1, wherein the nanoparticles are linear and have a diameter between about 1 nm and 500 nm.",
+    "20. The cathode of claim 1, wherein the nanoparticles are linear and have a diameter between about 1 nm and 100 nm.",
+    "21. The cathode of claim 1, wherein the plurality of voids has a total volume no smaller than four times the total volume of the nanoparticles before lithiation.",
+    "22. The cathode of claim 1, wherein the plurality of voids has a total volume no smaller than three times the total volume of the nanoparticles before lithiation.",
+    "23. The cathode of claim 1, wherein the plurality of voids has a total volume no smaller than two and a half times the total volume of the nanoparticles before lithiation.",
+    "24. The cathode of claim 1, wherein the plurality of voids has a total volume no smaller than twice the total volume of the nanoparticles before lithiation.",
+    "25. The cathode of claim 1, wherein the voids have a volume that is between about 10% and 60% of the cathode.",
+    "26. The cathode of claim 1, further comprising between about 0 and 10 weight percent conductive carbon particles.",
+    "27. The cathode of claim 1, wherein the solid polymer electrolyte comprises one or more polymers selected from the group consisting of the following optionally cross-linked polymers: polyethylene oxide, polysulfone, polyacrylonitrile, siloxane, polyether, polyamine, linear copolymers containing ethers or amines, ethylene carbonate based polymers, Nafion, and polysiloxane grafted with small molecules or oligomers that include polyethers and/or alkylcarbonates.",
+    "28. The cathode of claim 1, wherein the solid polymer electrolyte comprises a block copolymer.",
+    "29. The cathode of claim 28, wherein the solid polymer electrolyte further comprises at least one lithium salt.",
+    "30. The cathode of claim 28, wherein the block copolymer is a diblock copolymer or a triblock copolymer.",
+    "31. The cathode of claim 30, wherein the block copolymer comprises at least a first block and a second block, wherein the first block is ionically conductive.",
+    "32. The cathode of claim 31, wherein the first block is selected from the group consisting of polyethers, polyamines, polyimides, polyamides, alkyl carbonate based polymers, polynitriles, polysiloxanes, polyphosphazines, polyolefins, polydienes, and combinations thereof.",
+    "32. The cathode of claim 31, wherein the first block comprises an ionically-conductive comb polymer, which comb polymer comprises a backbone and a pendant group.",
+    "33. The cathode of claim 32, wherein the backbone comprises a polysiloxane, polyphosphazine, polyether, polydiene, polyolefin, polyacrylate, polymethacrylate, or combinations thereof.",
+    "34. The cathode of claim 32, wherein the pendant group comprises an oligoether, substituted oligoether, nitrile group, sulfone, thiol, polyether, polyamine, polyimide, polyamide, alkyl carbonate, polynitrile, other polar group, or combinations thereof.",
+    "35. The cathode of claim 31, wherein the second block is selected from the group consisting of polystyrene, polymethacrylate, poly(methyl methacrylate), polyvinylpyridine, polyvinylcyclohexane, polyimide, polyamide, polypropylene, polyolefins, poly(t-butyl vinyl ether), poly(cyclohexyl methacrylate), poly(cyclohexyl vinyl ether), poly(t-butyl vinyl ether), polyethylene, polyxylenylether, fluorocarbons, polyvinylidene fluoride, and copolymers that contain styrene, methacrylate, and/or vinylpyridine.",
+    "36. The cathode of claim 28, wherein the block copolymer is nanostructured.",
+    "37. The cathode of claim 28, wherein the block polymer comprises a plurality of blocks, and wherein the plurality of blocks is cross-linked.",
+    "39. A battery, comprising:\na cathode according to claim 1; and an anode spaced apart from the cathode.",
+    "40. The cathode of claim 1, wherein the plurality of voids does not contain the nanoparticles."
+  ],
+  "parent_applications": [
+    {
+      "application_number": "PCT/US2009/052511",
+      "relation_type": "Continuation-In-Part",
+      "representative_publication": "WO2010014966A1",
+      "primary_language": "en",
+      "priority_date": "2008-08-01",
+      "filing_date": "2009-07-31",
+      "title": "High capacity anodes"
+    },
+    {
+      "application_number": "US13/056,745",
+      "relation_type": "Continuation-In-Part",
+      "representative_publication": "US9054372B2",
+      "primary_language": "en",
+      "priority_date": "2008-08-01",
+      "filing_date": "2009-07-31",
+      "title": "High capacity anodes"
+    }
+  ],
+  "priority_applications": [
+    {
+      "application_number": "US14/700,260",
+      "representative_publication": "US9882241B2",
+      "primary_language": "en",
+      "priority_date": "2008-08-01",
+      "filing_date": "2015-04-30",
+      "title": "High capacity cathode"
+    }
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "US8579008P",
+      "priority_date": "2008-08-01",
+      "filing_date": "2008-08-01"
+    },
+    {
+      "application_number": "PCT/US2009/052511",
+      "representative_publication": "WO2010014966A1",
+      "primary_language": "en",
+      "priority_date": "2008-08-01",
+      "filing_date": "2009-07-31",
+      "title": "High capacity anodes"
+    },
+    {
+      "application_number": "US201113056745A",
+      "priority_date": "2011-01-31",
+      "filing_date": "2011-01-31"
+    },
+    {
+      "application_number": "US14/700,260",
+      "representative_publication": "US9882241B2",
+      "primary_language": "en",
+      "priority_date": "2008-08-01",
+      "filing_date": "2015-04-30",
+      "title": "High capacity cathode"
+    }
+  ],
+  "family_id": "54069953",
+  "patent_citations": {
+    "original": [
+      {
+        "publication_number": "US6051343A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1996-09-25",
+        "publication_date": "2000-04-18",
+        "assignee_original": "Tdk Corporation",
+        "title": "Polymeric solid electrolyte and lithium secondary cell using the same",
+        "patent_id": "patent/US6051343A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS6051343A%2Fen"
+      },
+      {
+        "publication_number": "US6130007A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1997-07-21",
+        "publication_date": "2000-10-10",
+        "assignee_original": "Nanogram Corporation",
+        "title": "Batteries with electroactive nanoparticles",
+        "patent_id": "patent/US6130007A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS6130007A%2Fen"
+      },
+      {
+        "publication_number": "US20040101753A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2002-11-26",
+        "publication_date": "2004-05-27",
+        "assignee_original": "Hwang Duck-Chul",
+        "title": "Positive electrode for lithium-sulfur battery and lithium-sulfur battery comprising same",
+        "patent_id": "patent/US20040101753A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20040101753A1%2Fen"
+      },
+      {
+        "publication_number": "US20040157122A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2001-03-30",
+        "publication_date": "2004-08-12",
+        "assignee_original": "Katsuhiko Naoi",
+        "title": "Energy storage device material from heterocyclic organic sulfur compounds and method of designing it",
+        "patent_id": "patent/US20040157122A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20040157122A1%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "JP3385516B2",
+        "primary_language": "en",
+        "priority_date": "1995-01-18",
+        "publication_date": "2003-03-10",
+        "assignee_original": "\u65e5\u672c\u96fb\u6c60\u682a\u5f0f\u4f1a\u793e",
+        "title": "Non-aqueous polymer battery and method for producing polymer film for non-aqueous polymer battery",
+        "patent_id": "patent/JP3385516B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP3385516B2%2Fen"
+      },
+      {
+        "publication_number": "US6645675B1",
+        "primary_language": "en",
+        "priority_date": "1999-09-02",
+        "publication_date": "2003-11-11",
+        "assignee_original": "Lithium Power Technologies, Inc.",
+        "title": "Solid polymer electrolytes",
+        "patent_id": "patent/US6645675B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS6645675B1%2Fen"
+      },
+      {
+        "publication_number": "EP1313158A3",
+        "primary_language": "en",
+        "priority_date": "2001-11-20",
+        "publication_date": "2004-09-08",
+        "assignee_original": "Canon Kabushiki Kaisha",
+        "title": "Electrode material for rechargeable lithium battery, electrode comprising said electrode material, rechargeable lithium battery having said electrode , and process for the production thereof",
+        "patent_id": "patent/EP1313158A3/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP1313158A3%2Fen"
+      },
+      {
+        "publication_number": "US7226702B2",
+        "primary_language": "en",
+        "priority_date": "2002-03-22",
+        "publication_date": "2007-06-05",
+        "assignee_original": "Quallion Llc",
+        "title": "Solid polymer electrolyte and method of preparation",
+        "patent_id": "patent/US7226702B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS7226702B2%2Fen"
+      },
+      {
+        "publication_number": "CA2394056A1",
+        "primary_language": "en",
+        "priority_date": "2002-07-12",
+        "publication_date": "2004-01-12",
+        "assignee_original": "Hydro-Quebec",
+        "title": "Particles with a non-conductive or semi-conductive core covered by a conductive layer, the processes for obtaining these particles and their use in electrochemical devices",
+        "patent_id": "patent/CA2394056A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCA2394056A1%2Fen"
+      },
+      {
+        "publication_number": "JP4037229B2",
+        "primary_language": "en",
+        "priority_date": "2002-09-30",
+        "publication_date": "2008-01-23",
+        "assignee_original": "\u65e5\u7acb\u30de\u30af\u30bb\u30eb\u682a\u5f0f\u4f1a\u793e",
+        "title": "Lithium secondary battery electrode and lithium secondary battery using this as a negative electrode",
+        "patent_id": "patent/JP4037229B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4037229B2%2Fen"
+      },
+      {
+        "publication_number": "CA2432397A1",
+        "primary_language": "en",
+        "priority_date": "2003-06-25",
+        "publication_date": "2004-12-25",
+        "assignee_original": "Hydro-Quebec",
+        "title": "Procedure for preparing an electrode from porous silicon, the electrode so obtained, and an electrochemical system containing at least one such electrode",
+        "patent_id": "patent/CA2432397A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCA2432397A1%2Fen"
+      },
+      {
+        "publication_number": "US20050037262A1",
+        "primary_language": "en",
+        "priority_date": "2003-08-01",
+        "publication_date": "2005-02-17",
+        "assignee_original": "Alain Vallee",
+        "title": "Cathode material for polymer batteries and method of preparing same",
+        "patent_id": "patent/US20050037262A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20050037262A1%2Fen"
+      },
+      {
+        "publication_number": "US20050236732A1",
+        "primary_language": "en",
+        "priority_date": "2004-01-13",
+        "publication_date": "2005-10-27",
+        "assignee_original": "Bernd Brosch",
+        "title": "Method and apparatus for making positive electrode films for polymer batteries",
+        "patent_id": "patent/US20050236732A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20050236732A1%2Fen"
+      },
+      {
+        "publication_number": "US8231810B2",
+        "primary_language": "en",
+        "priority_date": "2004-04-15",
+        "publication_date": "2012-07-31",
+        "assignee_original": "Fmc Corporation",
+        "title": "Composite materials of nano-dispersed silicon and tin and methods of making the same",
+        "patent_id": "patent/US8231810B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8231810B2%2Fen"
+      },
+      {
+        "publication_number": "JP4078338B2",
+        "primary_language": "en",
+        "priority_date": "2004-04-20",
+        "publication_date": "2008-04-23",
+        "assignee_original": "\u4e09\u6d0b\u96fb\u6a5f\u682a\u5f0f\u4f1a\u793e",
+        "title": "Electrode for lithium secondary battery and lithium secondary battery",
+        "patent_id": "patent/JP4078338B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4078338B2%2Fen"
+      },
+      {
+        "publication_number": "FR2880198B1",
+        "primary_language": "en",
+        "priority_date": "2004-12-23",
+        "publication_date": "2007-07-06",
+        "assignee_original": "Commissariat Energie Atomique",
+        "title": "NANOSTRUCTURED ELECTRODE FOR MICROBATTERY",
+        "patent_id": "patent/FR2880198B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FFR2880198B1%2Fen"
+      },
+      {
+        "publication_number": "JP4739781B2",
+        "primary_language": "en",
+        "priority_date": "2005-03-11",
+        "publication_date": "2011-08-03",
+        "assignee_original": "\u4e09\u6d0b\u96fb\u6a5f\u682a\u5f0f\u4f1a\u793e",
+        "title": "Lithium secondary battery",
+        "patent_id": "patent/JP4739781B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4739781B2%2Fen"
+      },
+      {
+        "publication_number": "JP5115989B2",
+        "primary_language": "en",
+        "priority_date": "2005-09-06",
+        "publication_date": "2013-01-09",
+        "assignee_original": "\u30a8\u30eb\u30b8\u30fc\u30fb\u30b1\u30e0\u30fb\u30ea\u30df\u30c6\u30c3\u30c9",
+        "title": "Composite binder containing carbon nanotube and lithium secondary battery using the same",
+        "patent_id": "patent/JP5115989B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5115989B2%2Fen"
+      },
+      {
+        "publication_number": "EP1770817A3",
+        "primary_language": "en",
+        "priority_date": "2005-09-29",
+        "publication_date": "2007-12-05",
+        "assignee_original": "Air Products and Chemicals, Inc.",
+        "title": "Surface-lithiated metal oxide nanoparticles for lithium battery electrolytes",
+        "patent_id": "patent/EP1770817A3/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP1770817A3%2Fen"
+      },
+      {
+        "publication_number": "KR100759556B1",
+        "primary_language": "en",
+        "priority_date": "2005-10-17",
+        "publication_date": "2007-09-18",
+        "assignee_original": "\uc0bc\uc131\uc5d0\uc2a4\ub514\uc544\uc774 \uc8fc\uc2dd\ud68c\uc0ac",
+        "title": "Anode active material, method of preparing the same, and anode and lithium battery containing the material",
+        "patent_id": "patent/KR100759556B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR100759556B1%2Fen"
+      },
+      {
+        "publication_number": "US8563168B2",
+        "primary_language": "en",
+        "priority_date": "2006-04-04",
+        "publication_date": "2013-10-22",
+        "assignee_original": "The Regents Of The University Of California",
+        "title": "High elastic modulus polymer electrolytes",
+        "patent_id": "patent/US8563168B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8563168B2%2Fen"
+      },
+      {
+        "publication_number": "US7722991B2",
+        "primary_language": "en",
+        "priority_date": "2006-08-09",
+        "publication_date": "2010-05-25",
+        "assignee_original": "Toyota Motor Corporation",
+        "title": "High performance anode material for lithium-ion battery",
+        "patent_id": "patent/US7722991B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS7722991B2%2Fen"
+      },
+      {
+        "publication_number": "JP4321584B2",
+        "primary_language": "en",
+        "priority_date": "2006-12-18",
+        "publication_date": "2009-08-26",
+        "assignee_original": "\u30bd\u30cb\u30fc\u682a\u5f0f\u4f1a\u793e",
+        "title": "Negative electrode for secondary battery and secondary battery",
+        "patent_id": "patent/JP4321584B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4321584B2%2Fen"
+      },
+      {
+        "publication_number": "KR100851969B1",
+        "primary_language": "en",
+        "priority_date": "2007-01-05",
+        "publication_date": "2008-08-12",
+        "assignee_original": "\uc0bc\uc131\uc5d0\uc2a4\ub514\uc544\uc774 \uc8fc\uc2dd\ud68c\uc0ac",
+        "title": "Anode active material, manufacturing method thereof, and anode and lithium battery using same",
+        "patent_id": "patent/KR100851969B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR100851969B1%2Fen"
+      },
+      {
+        "publication_number": "KR20080076813A",
+        "primary_language": "en",
+        "priority_date": "2007-02-16",
+        "publication_date": "2008-08-20",
+        "assignee_original": "\uc18c\ub2c8 \uac00\ubd80\uc2dc\ub07c\uac00\uc774\uc0e4",
+        "title": "Negative electrode, manufacturing method and battery",
+        "patent_id": "patent/KR20080076813A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20080076813A%2Fen"
+      },
+      {
+        "publication_number": "US7816031B2",
+        "primary_language": "en",
+        "priority_date": "2007-08-10",
+        "publication_date": "2010-10-19",
+        "assignee_original": "The Board Of Trustees Of The Leland Stanford Junior University",
+        "title": "Nanowire battery methods and arrangements",
+        "patent_id": "patent/US7816031B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS7816031B2%2Fen"
+      },
+      {
+        "publication_number": "US8225824B2",
+        "primary_language": "en",
+        "priority_date": "2007-11-16",
+        "publication_date": "2012-07-24",
+        "assignee_original": "Intelligent Hospital Systems, Ltd.",
+        "title": "Method and apparatus for automated fluid transfer operations",
+        "patent_id": "patent/US8225824B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8225824B2%2Fen"
+      },
+      {
+        "publication_number": "WO2009092058A1",
+        "primary_language": "en",
+        "priority_date": "2008-01-16",
+        "publication_date": "2009-07-23",
+        "assignee_original": "Seeo, Inc",
+        "title": "Gel polymer electrolytes for batteries",
+        "patent_id": "patent/WO2009092058A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2009092058A1%2Fen"
+      },
+      {
+        "publication_number": "WO2009146340A1",
+        "primary_language": "en",
+        "priority_date": "2008-05-28",
+        "publication_date": "2009-12-03",
+        "assignee_original": "Seeo, Inc",
+        "title": "Polymer electrolyte materials based on polysiloxanes",
+        "patent_id": "patent/WO2009146340A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2009146340A1%2Fen"
+      },
+      {
+        "publication_number": "WO2010014966A1",
+        "primary_language": "en",
+        "priority_date": "2008-08-01",
+        "publication_date": "2010-02-04",
+        "assignee_original": "Seeo, Inc",
+        "title": "High capacity anodes",
+        "patent_id": "patent/WO2010014966A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2010014966A1%2Fen"
+      },
+      {
+        "publication_number": "US8691928B2",
+        "primary_language": "en",
+        "priority_date": "2008-08-25",
+        "publication_date": "2014-04-08",
+        "assignee_original": "Seeo, Inc.",
+        "title": "Polymer electrolyte materials based on block copolymers",
+        "patent_id": "patent/US8691928B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8691928B2%2Fen"
+      },
+      {
+        "publication_number": "WO2010083330A1",
+        "primary_language": "en",
+        "priority_date": "2009-01-16",
+        "publication_date": "2010-07-22",
+        "assignee_original": "Seeo, Inc",
+        "title": "Polymer compositions with oligomeric alkylene oxide pendants",
+        "patent_id": "patent/WO2010083330A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2010083330A1%2Fen"
+      },
+      {
+        "publication_number": "WO2010083325A1",
+        "primary_language": "en",
+        "priority_date": "2009-01-16",
+        "publication_date": "2010-07-22",
+        "assignee_original": "Seeo, Inc",
+        "title": "Polymer electrolytes having alkylene oxide pendants with polar groups",
+        "patent_id": "patent/WO2010083325A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2010083325A1%2Fen"
+      },
+      {
+        "publication_number": "WO2010101794A1",
+        "primary_language": "en",
+        "priority_date": "2009-03-06",
+        "publication_date": "2010-09-10",
+        "assignee_original": "Seeo, Inc",
+        "title": "High ionic conductivity electrolytes from block copolymers of grafted poly(siloxanes-co-ethylene oxide)",
+        "patent_id": "patent/WO2010101794A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2010101794A1%2Fen"
+      },
+      {
+        "publication_number": "WO2010101791A1",
+        "primary_language": "en",
+        "priority_date": "2009-03-06",
+        "publication_date": "2010-09-10",
+        "assignee_original": "Seeo, Inc",
+        "title": "High ionic conductivity electrolytes from poly(siloxanes-co-ethylene oxide)",
+        "patent_id": "patent/WO2010101791A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2010101791A1%2Fen"
+      },
+      {
+        "publication_number": "US20140370380A9",
+        "primary_language": "en",
+        "priority_date": "2009-05-07",
+        "publication_date": "2014-12-18",
+        "assignee_original": "Yi Cui",
+        "title": "Core-shell high capacity nanowires for battery electrodes",
+        "patent_id": "patent/US20140370380A9/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20140370380A9%2Fen"
+      },
+      {
+        "publication_number": "US20100285358A1",
+        "primary_language": "en",
+        "priority_date": "2009-05-07",
+        "publication_date": "2010-11-11",
+        "assignee_original": "Amprius, Inc.",
+        "title": "Electrode Including Nanostructures for Rechargeable Cells",
+        "patent_id": "patent/US20100285358A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20100285358A1%2Fen"
+      },
+      {
+        "publication_number": "US8450012B2",
+        "primary_language": "en",
+        "priority_date": "2009-05-27",
+        "publication_date": "2013-05-28",
+        "assignee_original": "Amprius, Inc.",
+        "title": "Interconnected hollow nanostructures containing high capacity active materials for use in rechargeable batteries",
+        "patent_id": "patent/US8450012B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8450012B2%2Fen"
+      },
+      {
+        "publication_number": "US20100330419A1",
+        "primary_language": "en",
+        "priority_date": "2009-06-02",
+        "publication_date": "2010-12-30",
+        "assignee_original": "Yi Cui",
+        "title": "Electrospinning to fabricate battery electrodes",
+        "patent_id": "patent/US20100330419A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20100330419A1%2Fen"
+      },
+      {
+        "publication_number": "US20120045670A1",
+        "primary_language": "en",
+        "priority_date": "2009-11-11",
+        "publication_date": "2012-02-23",
+        "assignee_original": "Amprius, Inc.",
+        "title": "Auxiliary electrodes for electrochemical cells containing high capacity active materials",
+        "patent_id": "patent/US20120045670A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20120045670A1%2Fen"
+      },
+      {
+        "publication_number": "WO2011060024A2",
+        "primary_language": "en",
+        "priority_date": "2009-11-11",
+        "publication_date": "2011-05-19",
+        "assignee_original": "Amprius, Inc.",
+        "title": "Open structures in substrates for electrodes",
+        "patent_id": "patent/WO2011060024A2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2011060024A2%2Fen"
+      },
+      {
+        "publication_number": "WO2011060023A2",
+        "primary_language": "en",
+        "priority_date": "2009-11-11",
+        "publication_date": "2011-05-19",
+        "assignee_original": "Amprius Inc.",
+        "title": "Preloading lithium ion cell components with lithium",
+        "patent_id": "patent/WO2011060023A2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2011060023A2%2Fen"
+      },
+      {
+        "publication_number": "WO2011060017A2",
+        "primary_language": "en",
+        "priority_date": "2009-11-11",
+        "publication_date": "2011-05-19",
+        "assignee_original": "Amprius, Inc",
+        "title": "Intermediate layers for electrode fabrication",
+        "patent_id": "patent/WO2011060017A2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2011060017A2%2Fen"
+      },
+      {
+        "publication_number": "WO2011085327A2",
+        "primary_language": "en",
+        "priority_date": "2010-01-11",
+        "publication_date": "2011-07-14",
+        "assignee_original": "Amprius Inc.",
+        "title": "Variable capacity cell assembly",
+        "patent_id": "patent/WO2011085327A2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2011085327A2%2Fen"
+      },
+      {
+        "publication_number": "CN105206794B",
+        "primary_language": "en",
+        "priority_date": "2010-03-03",
+        "publication_date": "2018-02-23",
+        "assignee_original": "\u5b89\u666e\u745e\u65af\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Template electrode structure for position activity material",
+        "patent_id": "patent/CN105206794B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN105206794B%2Fen"
+      },
+      {
+        "publication_number": "US9172088B2",
+        "primary_language": "en",
+        "priority_date": "2010-05-24",
+        "publication_date": "2015-10-27",
+        "assignee_original": "Amprius, Inc.",
+        "title": "Multidimensional electrochemically active structures for battery electrodes",
+        "patent_id": "patent/US9172088B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9172088B2%2Fen"
+      },
+      {
+        "publication_number": "US9780365B2",
+        "primary_language": "en",
+        "priority_date": "2010-03-03",
+        "publication_date": "2017-10-03",
+        "assignee_original": "Amprius, Inc.",
+        "title": "High-capacity electrodes with active material coatings on multilayered nanostructured templates",
+        "patent_id": "patent/US9780365B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9780365B2%2Fen"
+      },
+      {
+        "publication_number": "US20110229761A1",
+        "primary_language": "en",
+        "priority_date": "2010-03-22",
+        "publication_date": "2011-09-22",
+        "assignee_original": "Amprius, Inc.",
+        "title": "Interconnecting electrochemically active material nanostructures",
+        "patent_id": "patent/US20110229761A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20110229761A1%2Fen"
+      },
+      {
+        "publication_number": "JP6185841B2",
+        "primary_language": "en",
+        "priority_date": "2010-10-22",
+        "publication_date": "2017-08-23",
+        "assignee_original": "\u30a2\u30f3\u30d7\u30ea\u30a6\u30b9\u3001\u30a4\u30f3\u30b3\u30fc\u30dd\u30ec\u30a4\u30c6\u30c3\u30c9",
+        "title": "Electrode material composite structure, electrode, lithium ion battery, and electrode manufacturing method",
+        "patent_id": "patent/JP6185841B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6185841B2%2Fen"
+      },
+      {
+        "publication_number": "WO2012067943A1",
+        "primary_language": "en",
+        "priority_date": "2010-11-15",
+        "publication_date": "2012-05-24",
+        "assignee_original": "Amprius, Inc.",
+        "title": "Electrolytes for rechargeable batteries",
+        "patent_id": "patent/WO2012067943A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2012067943A1%2Fen"
+      },
+      {
+        "publication_number": "CN103733388A",
+        "primary_language": "en",
+        "priority_date": "2011-07-01",
+        "publication_date": "2014-04-16",
+        "assignee_original": "\u5b89\u666e\u96f7\u65af\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Template electrode structures with enhanced adhesion characteristics",
+        "patent_id": "patent/CN103733388A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN103733388A%2Fen"
+      }
+    ]
+  },
+  "cited_by": {
+    "original": [
+      {
+        "publication_number": "KR20170060856A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-11-25",
+        "publication_date": "2017-06-02",
+        "assignee_original": "\uc0bc\uc131\uc804\uc790\uc8fc\uc2dd\ud68c\uc0ac",
+        "title": "Secondary battery and method for manufacturing thereof",
+        "patent_id": "patent/KR20170060856A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20170060856A%2Fen"
+      },
+      {
+        "publication_number": "US20180138543A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-11-11",
+        "publication_date": "2018-05-17",
+        "assignee_original": "University Of South Carolina",
+        "title": "Solid State Electrolyte and Electrochemical Cell Including the Electrolyte",
+        "patent_id": "patent/US20180138543A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20180138543A1%2Fen"
+      },
+      {
+        "publication_number": "CN110350145A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-04-03",
+        "publication_date": "2019-10-18",
+        "assignee_original": "\u4e30\u7530\u81ea\u52a8\u8f66\u682a\u5f0f\u4f1a\u793e",
+        "title": "All solid state battery",
+        "patent_id": "patent/CN110350145A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110350145A%2Fen"
+      },
+      {
+        "publication_number": "CN110546798A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-02-27",
+        "publication_date": "2019-12-06",
+        "assignee_original": "\u7eb3\u7c73\u6280\u672f\u4eea\u5668\u516c\u53f8",
+        "title": "Cathode active material layer for lithium secondary battery and method of manufacturing the same",
+        "patent_id": "patent/CN110546798A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110546798A%2Fen"
+      },
+      {
+        "publication_number": "CN110582871A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-02-20",
+        "publication_date": "2019-12-17",
+        "assignee_original": "\u7eb3\u7c73\u6280\u672f\u4eea\u5668\u516c\u53f8",
+        "title": "Lithium secondary battery containing protected anode active material particles and method of manufacturing the same",
+        "patent_id": "patent/CN110582871A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110582871A%2Fen"
+      },
+      {
+        "publication_number": "CN110582872A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-02-27",
+        "publication_date": "2019-12-17",
+        "assignee_original": "\u7eb3\u7c73\u6280\u672f\u4eea\u5668\u516c\u53f8",
+        "title": "Lithium battery cathode and method of manufacture",
+        "patent_id": "patent/CN110582872A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110582872A%2Fen"
+      },
+      {
+        "publication_number": "CN110612631A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-02-23",
+        "publication_date": "2019-12-24",
+        "assignee_original": "\u7eb3\u7c73\u6280\u672f\u4eea\u5668\u516c\u53f8",
+        "title": "Alkali metal-sulfur secondary battery containing protected sulfur cathode and manufacturing method",
+        "patent_id": "patent/CN110612631A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110612631A%2Fen"
+      },
+      {
+        "publication_number": "CN110663129A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-04-03",
+        "publication_date": "2020-01-07",
+        "assignee_original": "\u7eb3\u7c73\u6280\u672f\u4eea\u5668\u516c\u53f8",
+        "title": "Encapsulated anode active material particles, lithium secondary battery containing the same, and manufacturing method",
+        "patent_id": "patent/CN110663129A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110663129A%2Fen"
+      },
+      {
+        "publication_number": "CN110720153A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-04-10",
+        "publication_date": "2020-01-21",
+        "assignee_original": "\u7eb3\u7c73\u6280\u672f\u4eea\u5668\u516c\u53f8",
+        "title": "Encapsulated cathode active material particles, lithium secondary battery comprising the same, and method of manufacturing the same",
+        "patent_id": "patent/CN110720153A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110720153A%2Fen"
+      },
+      {
+        "publication_number": "FR3088932A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-11-27",
+        "publication_date": "2020-05-29",
+        "assignee_original": "Blue Solutions",
+        "title": "POLYMER ELECTROLYTE FOR LITHIUM METAL POLYMER BATTERY WITH IMPROVED PERFORMANCE",
+        "patent_id": "patent/FR3088932A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FFR3088932A1%2Fen"
+      },
+      {
+        "publication_number": "CN112864481A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-11-26",
+        "publication_date": "2021-05-28",
+        "assignee_original": "\u73b0\u4ee3\u81ea\u52a8\u8f66\u682a\u5f0f\u4f1a\u793e",
+        "title": "All-solid-state battery using expansion layer to increase life and method of operating the same",
+        "patent_id": "patent/CN112864481A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN112864481A%2Fen"
+      },
+      {
+        "publication_number": "US20210249660A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-02-10",
+        "publication_date": "2021-08-12",
+        "assignee_original": "Toyota Jidosha Kabushiki Kaisha",
+        "title": "Positive electrode material of secondary battery, and secondary battery",
+        "patent_id": "patent/US20210249660A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20210249660A1%2Fen"
+      },
+      {
+        "publication_number": "US11251430B2",
+        "primary_language": "en",
+        "priority_date": "2018-03-05",
+        "publication_date": "2022-02-15",
+        "assignee_original": "The Research Foundation For The State University Of New York",
+        "title": "\u03f5-VOPO4 cathode for lithium ion batteries",
+        "patent_id": "patent/US11251430B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11251430B2%2Fen"
+      },
+      {
+        "publication_number": "US11271251B2",
+        "primary_language": "en",
+        "priority_date": "2017-06-09",
+        "publication_date": "2022-03-08",
+        "assignee_original": "Robert Bosch Gmbh",
+        "title": "Battery cell with anode protective layer",
+        "patent_id": "patent/US11271251B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11271251B2%2Fen"
+      },
+      {
+        "publication_number": "US11289700B2",
+        "primary_language": "en",
+        "priority_date": "2016-06-28",
+        "publication_date": "2022-03-29",
+        "assignee_original": "The Research Foundation For The State University Of New York",
+        "title": "KVOPO4 cathode for sodium ion batteries",
+        "patent_id": "patent/US11289700B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11289700B2%2Fen"
+      },
+      {
+        "publication_number": "US11637291B2",
+        "primary_language": "en",
+        "priority_date": "2020-11-04",
+        "publication_date": "2023-04-25",
+        "assignee_original": "Global Graphene Group, Inc.",
+        "title": "Lithium-protecting polymer layer for an anode-less lithium metal secondary battery and manufacturing method",
+        "patent_id": "patent/US11637291B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11637291B2%2Fen"
+      },
+      {
+        "publication_number": "US11652211B2",
+        "primary_language": "en",
+        "priority_date": "2018-08-24",
+        "publication_date": "2023-05-16",
+        "assignee_original": "Global Graphene Group, Inc.",
+        "title": "Method of producing protected particles of cathode active materials for lithium batteries",
+        "patent_id": "patent/US11652211B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11652211B2%2Fen"
+      },
+      {
+        "publication_number": "US12218346B2",
+        "primary_language": "en",
+        "priority_date": "2018-06-21",
+        "publication_date": "2025-02-04",
+        "assignee_original": "Honeycomb Battery Company",
+        "title": "Method of extending cycle-life of a lithium metal secondary battery",
+        "patent_id": "patent/US12218346B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS12218346B2%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "CN118919883A",
+        "primary_language": "en",
+        "priority_date": "2016-08-31",
+        "publication_date": "2024-11-08",
+        "assignee_original": "\u5a01\u5ec9\u9a6c\u6b47\u83b1\u601d\u5927\u5b66",
+        "title": "Anode, cathode and separator for battery, and manufacturing method and use thereof",
+        "patent_id": "patent/CN118919883A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN118919883A%2Fen"
+      },
+      {
+        "publication_number": "WO2019133994A1",
+        "primary_language": "en",
+        "priority_date": "2017-12-29",
+        "publication_date": "2019-07-04",
+        "assignee_original": "Cornell University",
+        "title": "Porous fe3o4/s composites for li/s batteries",
+        "patent_id": "patent/WO2019133994A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2019133994A1%2Fen"
+      },
+      {
+        "publication_number": "US11605817B2",
+        "primary_language": "en",
+        "priority_date": "2019-09-24",
+        "publication_date": "2023-03-14",
+        "assignee_original": "William Marsh Rice University",
+        "title": "Sulfurized carbon cathodes",
+        "patent_id": "patent/US11605817B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11605817B2%2Fen"
+      },
+      {
+        "publication_number": "US11984576B1",
+        "primary_language": "en",
+        "priority_date": "2019-10-01",
+        "publication_date": "2024-05-14",
+        "assignee_original": "William Marsh Rice University",
+        "title": "Alkali-metal anode with alloy coating applied by friction",
+        "patent_id": "patent/US11984576B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11984576B1%2Fen"
+      },
+      {
+        "publication_number": "JP2023519148A",
+        "primary_language": "en",
+        "priority_date": "2020-03-26",
+        "publication_date": "2023-05-10",
+        "assignee_original": "\u30bc\u30fc\u30bf \u30a8\u30ca\u30b8\u30fc \u30b3\u30fc\u30dd\u30ec\u30fc\u30b7\u30e7\u30f3",
+        "title": "Carbon sulfide cathode with conductive carbon skeleton",
+        "patent_id": "patent/JP2023519148A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2023519148A%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "US9882241B2",
+      "primary_language": "en",
+      "publication_date": "2018-01-30",
+      "title": "High capacity cathode",
+      "patent_id": "patent/US9882241B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9882241B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US9935333B2",
+      "primary_language": "en",
+      "publication_date": "2018-04-03",
+      "title": "High capacity anodes",
+      "patent_id": "patent/US9935333B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9935333B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102673528B1",
+      "primary_language": "en",
+      "publication_date": "2024-06-12",
+      "title": "Lithium metal secondary battery containing anode-protective polymer layer and manufacturing method",
+      "patent_id": "patent/KR102673528B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102673528B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10777810B2",
+      "primary_language": "en",
+      "publication_date": "2020-09-15",
+      "title": "Lithium metal secondary battery containing a protected lithium anode",
+      "patent_id": "patent/US10777810B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10777810B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US8859144B2",
+      "primary_language": "en",
+      "publication_date": "2014-10-14",
+      "title": "Multi-phase separated silicon based alloys as negative electrode material for lithium batteries",
+      "patent_id": "patent/US8859144B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8859144B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102204513B1",
+      "primary_language": "en",
+      "publication_date": "2021-01-19",
+      "title": "Electrode materials with a synthetic solid electrolyte interface",
+      "patent_id": "patent/KR102204513B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102204513B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US9136562B2",
+      "primary_language": "en",
+      "publication_date": "2015-09-15",
+      "title": "Multiple electrolyte electrochemical cells",
+      "patent_id": "patent/US9136562B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9136562B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US8877374B2",
+      "primary_language": "en",
+      "publication_date": "2014-11-04",
+      "title": "Nanowire battery methods and arrangements",
+      "patent_id": "patent/US8877374B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8877374B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2020005868A1",
+      "primary_language": "en",
+      "publication_date": "2020-01-02",
+      "title": "Lithium-selenium battery containing an electrode-protecting layer and method of improving cycle-life",
+      "patent_id": "patent/WO2020005868A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2020005868A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20210151741A1",
+      "primary_language": "en",
+      "publication_date": "2021-05-20",
+      "title": "Metal-containing graphene balls as an anode active material for an alkali metal battery",
+      "patent_id": "patent/US20210151741A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20210151741A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20190393486A1",
+      "primary_language": "en",
+      "publication_date": "2019-12-26",
+      "title": "Method of improving anode stability in a lithium metal secondary battery",
+      "patent_id": "patent/US20190393486A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20190393486A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20220105658A",
+      "primary_language": "en",
+      "publication_date": "2022-07-27",
+      "title": "Bonded Graphene Balls and Metal Particles for Anodes in Alkali Metal Batteries",
+      "patent_id": "patent/KR20220105658A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20220105658A%2Fen"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "6598556328626202394",
+      "scholar_authors": "Sarmah et al.",
+      "publication_date": "2023",
+      "title": "Recent advancement in rechargeable battery technologies",
+      "patent_id": "scholar/6598556328626202394",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F6598556328626202394"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10784509B2",
+      "primary_language": "en",
+      "publication_date": "2020-09-22",
+      "title": "Lithium metal secondary battery containing two anode-protecting layers",
+      "patent_id": "patent/US10784509B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10784509B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10978744B2",
+      "primary_language": "en",
+      "publication_date": "2021-04-13",
+      "title": "Method of protecting anode of a lithium-sulfur battery",
+      "patent_id": "patent/US10978744B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10978744B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2011020073A1",
+      "primary_language": "en",
+      "publication_date": "2011-02-17",
+      "title": "High energy polymer battery",
+      "patent_id": "patent/WO2011020073A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2011020073A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10985365B2",
+      "primary_language": "en",
+      "publication_date": "2021-04-20",
+      "title": "Lithium-sulfur battery containing two anode-protecting layers",
+      "patent_id": "patent/US10985365B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10985365B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2010054272A1",
+      "primary_language": "en",
+      "publication_date": "2010-05-14",
+      "title": "Method of forming an electrode assembly",
+      "patent_id": "patent/WO2010054272A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2010054272A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2020050895A1",
+      "primary_language": "en",
+      "publication_date": "2020-03-12",
+      "title": "Lithium metal secondary battery containing two anode-protecting layers",
+      "patent_id": "patent/WO2020050895A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2020050895A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2020050896A1",
+      "primary_language": "en",
+      "publication_date": "2020-03-12",
+      "title": "Lithium metal secondary battery containing a protected lithium anode",
+      "patent_id": "patent/WO2020050896A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2020050896A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2020046442A1",
+      "primary_language": "en",
+      "publication_date": "2020-03-05",
+      "title": "Lithium-sulfur battery containing an electrode-protecting layer",
+      "patent_id": "patent/WO2020046442A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2020046442A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102623063B1",
+      "primary_language": "en",
+      "publication_date": "2024-01-11",
+      "title": "A composite anode for lithium secondary battery and lithium secondary battery including thereof",
+      "patent_id": "patent/KR102623063B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102623063B1%2Fen"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "12175170775700503597",
+      "scholar_authors": "Zhang et al.",
+      "publication_date": "2012",
+      "title": "Silicon-based anodes for Li-ion batteries",
+      "patent_id": "scholar/12175170775700503597",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F12175170775700503597"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2019246068A1",
+      "primary_language": "en",
+      "publication_date": "2019-12-26",
+      "title": "Alkali metal-sulfur secondary battery containing a conductive electrode- protecting layer",
+      "patent_id": "patent/WO2019246068A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2019246068A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2019246474A1",
+      "primary_language": "en",
+      "publication_date": "2019-12-26",
+      "title": "Lithium metal secondary battery featuring an anode-protecting layer",
+      "patent_id": "patent/WO2019246474A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2019246474A1%2Fen"
+    }
+  ],
+  "legal_events": [
+    {
+      "date": "2015-10-22",
+      "code": "AS",
+      "title": "Assignment",
+      "attributes": [
+        {
+          "label": "Owner name",
+          "value": "SEEO, INC., CALIFORNIA"
+        },
+        {
+          "label": "Free format text",
+          "value": "ASSIGNMENT OF ASSIGNORS INTEREST;ASSIGNORS:SINGH, MOHIT;EITOUNI, HANY BASAM;SIGNING DATES FROM 20151021 TO 20151022;REEL/FRAME:036854/0158"
+        }
+      ]
+    },
+    {
+      "date": "2018-01-10",
+      "code": "STCF",
+      "title": "Information on status: patent grant",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PATENTED CASE"
+        }
+      ]
+    },
+    {
+      "date": "2021-07-26",
+      "code": "MAFP",
+      "title": "Maintenance fee payment",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PAYMENT OF MAINTENANCE FEE, 4TH YEAR, LARGE ENTITY (ORIGINAL EVENT CODE: M1551); ENTITY STATUS OF PATENT OWNER: LARGE ENTITY"
+        },
+        {
+          "label": "Year of fee payment",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "date": "2025-07-16",
+      "code": "MAFP",
+      "title": "Maintenance fee payment",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PAYMENT OF MAINTENANCE FEE, 8TH YEAR, LARGE ENTITY (ORIGINAL EVENT CODE: M1552); ENTITY STATUS OF PATENT OWNER: LARGE ENTITY"
+        },
+        {
+          "label": "Year of fee payment",
+          "value": "8"
+        }
+      ]
+    }
+  ]
+}

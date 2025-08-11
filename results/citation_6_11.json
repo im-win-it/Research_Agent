@@ -1,0 +1,1817 @@
+{
+  "search_metadata": {
+    "id": "689465458c60caddc213ad36",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/980c5cc1340532a3/689465458c60caddc213ad36.json",
+    "created_at": "2025-08-07 08:35:17 UTC",
+    "processed_at": "2025-08-07 08:35:17 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/US20160149261A1/en",
+    "raw_html_file": "https://serpapi.com/searches/980c5cc1340532a3/689465458c60caddc213ad36.html",
+    "total_time_taken": 1.08
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/US20160149261A1/en"
+  },
+  "title": "All-solid-state lithium-sulfur polymer electrochemical cells and production methods thereof",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/41/d8/ec/27a46d70fb5ff0/US20160149261A1.pdf",
+  "publication_number": "US20160149261A1",
+  "country": "United States",
+  "prior_art_keywords": [
+    "electrochemical cell",
+    "positive electrode",
+    "film",
+    "cell according",
+    "electrode film"
+  ],
+  "prior_art_date": "2013-06-21",
+  "application_number": "US14/899,788",
+  "inventors": [
+    {
+      "name": "Karim Zaghib",
+      "link": "https://patents.google.com/?inventor=Karim+Zaghib",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Karim+Zaghib"
+    },
+    {
+      "name": "Chisu Kim",
+      "link": "https://patents.google.com/?inventor=Chisu+Kim",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Chisu+Kim"
+    },
+    {
+      "name": "Abdelbast Guerfi",
+      "link": "https://patents.google.com/?inventor=Abdelbast+Guerfi",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Abdelbast+Guerfi"
+    },
+    {
+      "name": "Francis Barray",
+      "link": "https://patents.google.com/?inventor=Francis+Barray",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Francis+Barray"
+    },
+    {
+      "name": "Catherine GAGNON",
+      "link": "https://patents.google.com/?inventor=Catherine+GAGNON",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Catherine+GAGNON"
+    },
+    {
+      "name": "Julie Trottier",
+      "link": "https://patents.google.com/?inventor=Julie+Trottier",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Julie+Trottier"
+    }
+  ],
+  "assignees": [
+    "Hydro Quebec"
+  ],
+  "priority_date": "2013-06-21",
+  "filing_date": "2014-06-20",
+  "publication_date": "2016-05-26",
+  "worldwide_applications": {
+    "2013": [
+      {
+        "filing_date": "2013-06-21",
+        "country_code": "CA",
+        "application_number": "CA2820635A",
+        "document_id": "patent/CA2820635A1/en",
+        "legal_status_cat": "not_active",
+        "legal_status": "Abandoned"
+      }
+    ],
+    "2014": [
+      {
+        "filing_date": "2014-06-20",
+        "country_code": "WO",
+        "application_number": "PCT/CA2014/050584",
+        "document_id": "patent/WO2014201568A1/en",
+        "legal_status_cat": "active",
+        "legal_status": "Application Filing"
+      },
+      {
+        "filing_date": "2014-06-20",
+        "country_code": "ES",
+        "application_number": "ES14814630T",
+        "document_id": "patent/ES2802926T3/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      },
+      {
+        "filing_date": "2014-06-20",
+        "country_code": "CA",
+        "application_number": "CA2911628A",
+        "document_id": "patent/CA2911628C/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      },
+      {
+        "filing_date": "2014-06-20",
+        "country_code": "EP",
+        "application_number": "EP14814630.1A",
+        "document_id": "patent/EP3011615B1/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      },
+      {
+        "filing_date": "2014-06-20",
+        "country_code": "KR",
+        "application_number": "KR1020167001128A",
+        "document_id": "patent/KR102224361B1/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      },
+      {
+        "filing_date": "2014-06-20",
+        "country_code": "US",
+        "application_number": "US14/899,788",
+        "document_id": "patent/US10320029B2/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active",
+        "this_app": true
+      },
+      {
+        "filing_date": "2014-06-20",
+        "country_code": "JP",
+        "application_number": "JP2016520207A",
+        "document_id": "patent/JP6530385B2/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      },
+      {
+        "filing_date": "2014-06-20",
+        "country_code": "CN",
+        "application_number": "CN201480034816.4A",
+        "document_id": "patent/CN105409032B/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2014-06-20",
+      "title": "Application filed by Hydro Quebec",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "Hydro Quebec"
+    },
+    {
+      "date": "2015-12-18",
+      "title": "Assigned to HYDRO-QU\u00e9BEC",
+      "type": "reassignment",
+      "assignee_search": "HYDRO-QU\u00e9BEC",
+      "description": [
+        "ASSIGNMENT OF ASSIGNORS INTEREST (SEE DOCUMENT FOR DETAILS).",
+        "Assignors: GUERFI, ABDELBAST, BARRY, FRANCIS, TROTTIER, JULIE, KIM, Chisu, ZAGHIB, KARIM, GAGNON, CATHERINE"
+      ]
+    },
+    {
+      "date": "2016-05-26",
+      "title": "Publication of US20160149261A1",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US20160149261A1/en"
+    },
+    {
+      "date": "2019-06-11",
+      "title": "Application granted",
+      "type": "granted",
+      "critical": true
+    },
+    {
+      "date": "2019-06-11",
+      "title": "Publication of US10320029B2",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US10320029B2/en"
+    },
+    {
+      "date": "Status",
+      "title": "Active",
+      "type": "legal-status",
+      "critical": true,
+      "current": true
+    },
+    {
+      "date": "2035-06-09",
+      "title": "Adjusted expiration",
+      "type": "legal-status",
+      "critical": true
+    }
+  ],
+  "external_links": [
+    {
+      "text": "USPTO",
+      "link": "https://appft.uspto.gov/netacgi/nph-Parser?Sect1=PTO1&Sect2=HITOFF&p=1&u=/netahtml/PTO/srchnum.html&r=1&f=G&l=50&d=PG01&s1=20160149261.PGNR."
+    },
+    {
+      "text": "USPTO PatentCenter",
+      "link": "https://patentcenter.uspto.gov/applications/14899788"
+    },
+    {
+      "text": "USPTO Assignment",
+      "link": "https://assignment.uspto.gov/patent/index.html#/patent/search/resultFilter?searchInput=20160149261"
+    },
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=US&NR=2016149261A1&KC=A1&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/US/14899788/1"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/US20160149261"
+    }
+  ],
+  "images": [
+    "https://patentimages.storage.googleapis.com/e8/15/af/e2828fc7311c1e/US20160149261A1-20160526-D00000.png",
+    "https://patentimages.storage.googleapis.com/eb/f0/8a/4ab5bf40ea20f8/US20160149261A1-20160526-D00001.png",
+    "https://patentimages.storage.googleapis.com/bf/6f/74/d9dc034e647106/US20160149261A1-20160526-D00002.png",
+    "https://patentimages.storage.googleapis.com/fe/aa/f9/a35b6f0c631cc5/US20160149261A1-20160526-D00003.png",
+    "https://patentimages.storage.googleapis.com/64/d9/ce/74ee7ef39222e2/US20160149261A1-20160526-D00004.png",
+    "https://patentimages.storage.googleapis.com/98/a7/53/5af1879bfc89c3/US20160149261A1-20160526-D00005.png",
+    "https://patentimages.storage.googleapis.com/1c/3a/ff/c296f62b82f854/US20160149261A1-20160526-D00006.png",
+    "https://patentimages.storage.googleapis.com/9e/04/50/d4f2fabc991dbf/US20160149261A1-20160526-D00007.png",
+    "https://patentimages.storage.googleapis.com/35/50/cb/72b373d72c1a5b/US20160149261A1-20160526-D00008.png"
+  ],
+  "classifications": [
+    {
+      "code": "H01M10/0565",
+      "description": "Polymeric materials, e.g. gel-type or solid-type",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0525",
+      "description": "Rocking-chair batteries, i.e. batteries with lithium insertion or intercalation in both electrodes; Lithium-ion batteries",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/056",
+      "description": "Accumulators with non-aqueous electrolyte characterised by the materials used as electrolytes, e.g. mixed inorganic/organic electrolytes",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0562",
+      "description": "Solid materials",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/058",
+      "description": "Construction or manufacture",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0583",
+      "description": "Construction or manufacture of accumulators with folded construction elements except wound ones, i.e. folded positive or negative electrodes or separators, e.g. with \"Z\"-shaped electrodes or separators",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0585",
+      "description": "Construction or manufacture of accumulators having only flat construction elements, i.e. flat positive electrodes, flat negative electrodes and flat separators",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0587",
+      "description": "Construction or manufacture of accumulators having only wound construction elements, i.e. wound positive electrodes, wound negative electrodes and wound separators",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2/145",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2/1673",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/0404",
+      "description": "Methods of deposition of the material by coating on electrode collectors",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/134",
+      "description": "Electrodes based on metals, Si or alloys",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/136",
+      "description": "Electrodes based on inorganic compounds other than oxides or hydroxides, e.g. sulfides, selenides, tellurides, halogenides or LiCoFy",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/1397",
+      "description": "Processes of manufacture of electrodes based on inorganic compounds other than oxides or hydroxides, e.g. sulfides, selenides, tellurides, halogenides or LiCoFy",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/366",
+      "description": "Composites as layered products",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/382",
+      "description": "Lithium",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/405",
+      "description": "Alloys based on lithium",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/58",
+      "description": "Selection of substances as active materials, active masses, active liquids of inorganic compounds other than oxides or hydroxides, e.g. sulfides, selenides, tellurides, halogenides or LiCoFy; of polyanionic structures, e.g. phosphates, silicates or borates",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/5815",
+      "description": "Sulfides",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/5825",
+      "description": "Oxygenated metallic salts or polyanionic structures, e.g. borates, phosphates, silicates, olivines",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/587",
+      "description": "Carbonaceous material, e.g. graphite-intercalation compounds or CFx for inserting or intercalating light metals",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/622",
+      "description": "Binders being polymers",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/625",
+      "description": "Carbon or graphite",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/661",
+      "description": "Metal or alloys, e.g. alloy coatings",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/667",
+      "description": "Composites in the form of layers, e.g. coatings",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M50/403",
+      "description": "Manufacturing processes of separators, membranes or diaphragms",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M50/46",
+      "description": "Separators, membranes or diaphragms characterised by their combination with electrodes",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2004/027",
+      "description": "Negative electrodes",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2004/028",
+      "description": "Positive electrodes",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2220/20",
+      "description": "Batteries in motive systems, e.g. vehicle, ship, plane",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2220/30",
+      "description": "Batteries in portable systems, e.g. mobile phone, laptop",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02E60/10",
+      "description": "Energy storage using batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02P70/50",
+      "description": "Manufacturing or production processes characterised by the final manufactured product",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    }
+  ],
+  "abstract": "All-solid-state lithium-sulfur electrochemical cells and production methods thereof are described. The Li\u2014S electrochemical cells comprise at least one multilayer component which comprises an ion-conductive solid electrolyte film, a positive electrode film containing a sulfur composite, and a negative electrode film containing lithium. Positive electrodes films, prefabricated electrolyte-positive electrode elements, their uses as well as methods of their production are also described.",
+  "description_link": "https://serpapi.com/searches/689465458c60caddc213ad36/google_patents_details/description.html",
+  "claims": [
+    "1. An electrochemical cell comprising at least one multilayer component which comprises:\na positive electrode film comprising sulfur as an electrochemically active material; a negative electrode film comprising lithium as an electrochemically active material; and a solid electrolyte film between the negative and positive electrode films, said solid electrolyte film comprising at least one lithium salt and at least one polymer.",
+    "2. The electrochemical cell according to claim 1, wherein the solid electrolyte film comprises at least one polymeric layer.",
+    "3. The electrochemical cell according to claim 2, wherein the solid electrolyte film is an ion-conductive film and further comprises at least one inorganic compound in the polymeric layer or in a separate ion-conductive solid layer.",
+    "4. The electrochemical cell according to claim 3, wherein the solid electrolyte film comprises at least one lithium salt dissolved in the ion-conductive solid layer.",
+    "5. The electrochemical cell according to any one of claims 1 to 4, wherein the polymer consists of a block copolymer composed of at least one lithium-ion solvating segment and at least one cross-linkable segment.",
+    "6. The electrochemical cell according to claim 5, wherein the lithium-ion solvating segment is selected from homo- and copolymers having repeating units of Formula (I):\n      \n        \n          \n          \n             \n             \n          \n        \n      \n      wherein,\nR is selected from H, C1-C10 alkyl, or \u2014(CH2\u2014O\u2014RaRb);\nRa is (CH2\u2014CH2\u2014O)y;\nRb is selected from H and a C1-C10 alkyl group;\nx is an integer selected from the range of 10 to 200,000; and\ny is an integer selected from the range of 0 to 10.",
+    "7. The electrochemical cell according to claim 5 or 6, wherein the cross-linkable segment is a polymer segment comprising at least one functional group cross-linkable multi-dimensionally by irradiation or thermal treatment.",
+    "8. The electrochemical cell according to any one of claims 1 to 7, wherein the lithium salt is of formula Li+X\u2212, wherein X\u2212 is an anion with a delocalized charge, preferably an anion selected from PF6 \u2212, BF4 \u2212, AsF6 \u2212, ClO4 \u2212, CF3SO3 \u2212, (CF3SO2)2N\u2212 (TFSI), and (C2F6SO2)2N\u2212 (BETI).",
+    "9. The electrochemical cell according to any one of claims 3 to 8, wherein the inorganic compound in the solid electrolyte film is selected from SiO2, Al2O3, TiO2, lithium ion-conductive glasses or ceramics, and other lithium ion-conductive solids, and combinations thereof.",
+    "10. The electrochemical cell according to claim 9, wherein the lithium ion-conductive glasses or ceramics are selected from NASICON, LISICON, thio-LISICON, Garnet, either in crystalline or amorphous form, and combinations thereof.",
+    "11. The electrochemical cell according to claim 9 or 10, wherein the lithium ion-conductive glass or ceramic has a lithium ion conductivity of at least 10\u22124 S/cm at 25\u00b0 C.",
+    "12. The electrochemical cell according to any one of claims 3 to 11, wherein the solid electrolyte film has a thickness between 10 and 200 \u03bcm, between 10 and 100 \u03bcm, or between 20 and 50 \u03bcm.",
+    "13. The electrochemical cell according to any one of claims 1 to 12, wherein the positive electrode film further comprises a polymer binder.",
+    "14. The electrochemical cell according to claim 13, wherein the polymer binder is a block copolymer composed of at least one lithium ion-solvating segment and at least one cross-linkable segment.",
+    "15. The electrochemical cell according to claim 14, wherein the lithium ion-solvating segment is selected from homo- or copolymers having repeating units of Formula (I) as defined in claim 4.",
+    "16. The electrochemical cell according to any one of claims 13 to 15, wherein the polymer binder is the same as the polymer of the solid electrolyte film.",
+    "17. The electrochemical cell according to any one of claims 13 to 15, wherein the polymer binder is different from the polymer of the solid electrolyte film.",
+    "18. The electrochemical cell according to any one of claims 1 to 17, wherein the positive electrode film comprises a composite material including sulfur encapsulated in a coating material.",
+    "19. The electrochemical cell according to claim 18, wherein the coating material comprises an inorganic material selected from:\nLiaM1 b(XO4), wherein 0\u2266a\u22662, 0<b\u22661; M1 is selected from Fe, Mn, Co, Ni, and Ti, or combinations thereof, and X is selected from P, Si and S; and LicM2 dZe, wherein 0\u2266c\u22664, 0<d\u22665, 0<e\u226612; M2 is selected from Mo, V, Ti, Al, and Si; and Z is selected from O, S, and Se.",
+    "20. The electrochemical cell according to claim 19, wherein the inorganic material is selected from LiFePO4, LiNiPO4, LiMnPO4, LiCoPO4, and LiFe1-xTixPO4, where 0<x<1.",
+    "21. The electrochemical cell according to claim 20, wherein the inorganic material is LiFePO4.",
+    "22. The electrochemical cell according to claim 19, wherein the inorganic material is selected from TiO2, TiS2, V2O5, LiV3O5, Li4Ti5O12, MoS2, MoO2, SiO2, and Al2O3.",
+    "23. The electrochemical cell according to any one of claims 19 to 22, wherein the inorganic material is in the form of particles, optionally coated with carbon.",
+    "24. The electrochemical cell according to any one of claims 18 to 23, wherein the composite material is prepared by mechanofusion.",
+    "25. The electrochemical cell according to any one of claims 13 to 24, wherein the positive electrode film further comprises a conductive carbon.",
+    "26. The electrochemical cell according to claim 25, wherein the conductive carbon is a carbon powder or fiber selected from carbon black, activated carbon, graphite, graphene, and mixtures thereof.",
+    "27. The electrochemical cell according to claim 26, wherein the conductive carbon has a specific surface area of at least 5 m2/g, at least 50 m2/g, or at least 500 m2/g.",
+    "28. The electrochemical cell according to any one of claims 1 to 27, wherein the electrochemically active material of the negative electrode film comprises a lithium metal foil.",
+    "29. The electrochemical cell according to any one of claims 1 to 27, wherein the electrochemically active material of the negative electrode film comprises a lithium metal alloy.",
+    "30. The electrochemical cell according to any one of claims 1 to 29, wherein a surface of the electrochemically active material of the negative electrode film further includes a passivation layer formed in situ.",
+    "31. The electrochemical cell according to any one of claims 1 to 30, wherein the negative electrode film further comprises a protective layer.",
+    "32. The electrochemical cell according to claim 29, wherein the lithium metal alloy comprises at least 90% by weight of lithium.",
+    "33. The electrochemical cell according to any one of claims 24 to 32, wherein the electrochemically active material of the negative electrode film is a film having a thickness from about 5 \u03bcm to about 200 \u03bcm.",
+    "34. The electrochemical cell according to any one of claims 24 to 33, wherein the electrochemical cell further comprises an insulator layer adjacent to the negative electrode film.",
+    "35. The electrochemical cell according to any one of claims 1 to 34, wherein the positive electrode film further comprises a current collector also acting as a support for the electrochemically active material of the positive electrode film, said electrochemically active material being adjacent to the solid electrolyte film.",
+    "36. The electrochemical cell according to claim 35, wherein the current collector comprises an aluminum foil.",
+    "37. The electrochemical cell according to claim 36, wherein the aluminum foil has a thickness between about 10 \u03bcm and about 30 \u03bcm.",
+    "38. The electrochemical cell according to claim 36 or 37, wherein the aluminum foil further includes a carbon layer.",
+    "39. A method for the manufacturing of an electrochemical cell as defined in any one of claims 1 to 38, comprising the following steps:\na) providing the positive electrode film, the electrolyte film, and the negative electrode film; and\nb) stacking and laminating together the positive electrode, electrolyte, and negative electrode films between at least two rollers.",
+    "40. The method according to claim 39, wherein the step of providing the negative electrode film comprises a step of laminating a lithium foil between at least two rollers and, optionally, a step of coating the surface of said film with a protective layer.",
+    "41. The method according to claim 39 or 40, wherein the step of providing the positive electrode film comprises the steps of mixing the electrochemically active material of the positive electrode together with a conductive carbon, polymer precursors, and optionally lithium salt(s), inorganic compound(s) and/or solvent(s), coating the mixture obtained on a current collector, evaporating the solvent (if present) and polymerizing to form the positive electrode film.",
+    "42. The method according to any one of claims 39 to 41, wherein the step of providing the electrolyte film comprises the steps of mixing polymer precursors, lithium salt(s), optionally inorganic compound(s) and/or solvent(s) to adjust viscosity, casting the mixture obtained on a substrate, evaporating the solvent (if present) and polymerizing to form the solid electrolyte film.",
+    "43. The process according to any one of claims 39 to 41, wherein the step of providing the electrolyte film comprises the steps of (i) mixing polymer precursors, lithium salt(s), inorganic compound(s), and optionally solvent(s) to adjust the viscosity, casting the mixture obtained on a substrate, evaporating the solvent (if present) and polymerizing to form the solid electrolyte film, thus obtaining a polymer-inorganic compound film; and (ii) mixing polymer precursors, lithium salt(s), and optionally solvent(s) to adjust the viscosity, casting the mixture obtained on the polymer-inorganic compound film, evaporating the solvent (if necessary) and polymerizing to form the solid electrolyte film.",
+    "44. The method according to any one of claims 39 to 43, wherein step (b) comprises laminating the positive electrode film together with the solid electrolyte film and subsequently laminating the negative electrode film thereon.",
+    "45. The method according to any one of claims 41 to 44, wherein the polymerization step is carried out by UV irradiation by thermal treatment.",
+    "46. The electrochemical cell according to any one of claims 1 to 38 or obtained by a method according to any one of claims 39 to 45, said electrochemical cell comprising one multilayer component rolled or folded.",
+    "47. The electrochemical cell according to any one of claims 1 to 38 or obtained by a method according to any one of claims 39 to 45, said electrochemical cell comprising two or more stacked multilayer components.",
+    "48. A positive electrode film comprising sulfur, a polymer binder and a conductive carbon.",
+    "49. The positive electrode film according to claim 48, wherein the polymer binder is as defined in any one of claims 5 to 7.",
+    "50. The positive electrode film according to claim 48 or 49, further comprising at least one lithium salt.",
+    "51. The positive electrode film according to any one of claims 48 to 50, further comprising at least one inorganic compound.",
+    "52. The positive electrode film according to claim 48, further comprising the positive electrode film elements as defined in any one of claims 13 to 27.",
+    "53. A prefabricated electrolyte-positive electrode element comprising:\na positive electrode film as defined in any one of claims 48 to 52; and a solid electrolyte film comprising the elements of the solid electrolyte film as defined in any one of claims 3 to 12; \n      wherein the positive electrode and solid electrolyte films are stacked and laminated.",
+    "54. A method for the preparation of a prefabricated electrolyte-positive electrode element as defined in claim 53, comprising the steps of:\na) mixing sulfur together with conductive carbon, polymer precursors, and optionally lithium salt(s), inorganic compound(s), and/or solvent(s); b) coating the mixture obtained in step (a) on a current collector, evaporating the solvent (if present) and polymerizing to form the positive electrode film; c) mixing polymer precursors, lithium salt(s) and inorganic compound(s) in a solvent or solvents and coating on a substrate to form an electrolyte film precursor; d) irradiating or heating the electrolyte film precursor of step (c) to form the solid electrolyte film; and e) stacking and laminating the positive electrode film of step (b) together with the solid electrolyte film of step (d) to produce the prefabricated electrolyte-positive electrode element.",
+    "55. A method for the preparation of a prefabricated electrolyte-positive electrode element as defined in claim 53, comprising the steps of:\na) mixing sulfur together with conductive carbon, polymer precursors, and optionally lithium salt(s), inorganic compound(s), and/or solvent(s); b) coating the mixture obtained in step (a) on a current collector and evaporating the solvent (if present) to form a positive electrode film precursor; c) mixing polymer precursors, lithium salt(s), inorganic compound(s) and optionally solvent(s), and coating on a surface of the positive electrode film precursor of step (b) to produce an electrolyte film/positive electrode film precursor; d) irradiating or heating the electrolyte film/positive electrode film precursor obtained in step (c) to form the prefabricated electrolyte-positive electrode element.",
+    "56. A system comprising an electrochemical cell as defined in any one of claims 1 to 38, a positive electrode film as defined in any one of claims 48 to 52, or a prefabricated electrolyte-positive electrode element as defined in claim 53.",
+    "57. Use of a prefabricated electrolyte-positive electrode element as defined in claim 53, or a positive electrode film as defined in any one of claims 48 to 52 in the manufacture of an electrochemical cell.",
+    "58. Use of an electrochemical cell as defined in any one of claims 1 to 38 or obtained by a method as defined in any one of claims 39 to 45, in systems requiring high energy rechargeable batteries, such as electric vehicles and ubiquitous information technology devices."
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "CA2820635A",
+      "representative_publication": "CA2820635A1",
+      "primary_language": "en",
+      "priority_date": "2013-06-21",
+      "filing_date": "2013-06-21",
+      "title": "All-solid state polymer li-s electrochemical cells and their manufacturing processes"
+    },
+    {
+      "application_number": "CA2,820,635",
+      "filing_date": "2013-06-21"
+    },
+    {
+      "application_number": "CA2820635",
+      "filing_date": "2013-06-21"
+    },
+    {
+      "application_number": "PCT/CA2014/050584",
+      "representative_publication": "WO2014201568A1",
+      "primary_language": "en",
+      "priority_date": "2013-06-21",
+      "filing_date": "2014-06-20",
+      "title": "All-solid-state lithium-sulphur electrochemical cells and production methods thereof"
+    }
+  ],
+  "family_id": "52103752",
+  "patent_citations": {
+    "original": [
+      {
+        "publication_number": "US20070011110A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2005-05-12",
+        "publication_date": "2007-01-11",
+        "assignee_original": "Selvaraj Sathiya K",
+        "title": "Building support vector machines with reduced classifier complexity",
+        "patent_id": "patent/US20070011110A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20070011110A1%2Fen"
+      },
+      {
+        "publication_number": "US20100017319A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1999-09-10",
+        "publication_date": "2010-01-21",
+        "assignee_original": "Jpmorgan Chase Bank, N.A.",
+        "title": "Financing Information Processing System and Method",
+        "patent_id": "patent/US20100017319A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20100017319A1%2Fen"
+      },
+      {
+        "publication_number": "US20120094189A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-04-08",
+        "publication_date": "2012-04-19",
+        "assignee_original": "IUCF-HYU (Industry-University Cooperation Foundation Hanyang Univeristy)",
+        "title": "Lithium-sulfur battery",
+        "patent_id": "patent/US20120094189A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20120094189A1%2Fen"
+      },
+      {
+        "publication_number": "US20130059193A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-09-07",
+        "publication_date": "2013-03-07",
+        "assignee_original": "Sion Power Corporation",
+        "title": "Electrochemical cell including nitrogen-containing compound, battery including the cell, and methods of making and using same",
+        "patent_id": "patent/US20130059193A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20130059193A1%2Fen"
+      },
+      {
+        "publication_number": "US20130141050A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-11-15",
+        "publication_date": "2013-06-06",
+        "assignee_original": "Steven J. Visco",
+        "title": "Aqueous electrolyte lithium sulfur batteries",
+        "patent_id": "patent/US20130141050A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20130141050A1%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "US4739018A",
+        "primary_language": "en",
+        "priority_date": "1983-09-20",
+        "publication_date": "1988-04-19",
+        "assignee_original": "Societe Nationale Elf Aquitaine",
+        "title": "Polycarbon sulphide polymers",
+        "patent_id": "patent/US4739018A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS4739018A%2Fen"
+      },
+      {
+        "publication_number": "US5528920A",
+        "primary_language": "en",
+        "priority_date": "1993-07-02",
+        "publication_date": "1996-06-25",
+        "assignee_original": "Hydro-Quebec",
+        "title": "Process for laminating a thin film of lihium by controlled detachment",
+        "patent_id": "patent/US5528920A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS5528920A%2Fen"
+      },
+      {
+        "publication_number": "US6019801A",
+        "primary_language": "en",
+        "priority_date": "1994-07-12",
+        "publication_date": "2000-02-01",
+        "assignee_original": "Hydro-Quebec",
+        "title": "Additives for lubricating agents used in the lamination of lithium sheets into thin films",
+        "patent_id": "patent/US6019801A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS6019801A%2Fen"
+      },
+      {
+        "publication_number": "US5910382A",
+        "primary_language": "en",
+        "priority_date": "1996-04-23",
+        "publication_date": "1999-06-08",
+        "assignee_original": "Board Of Regents, University Of Texas Systems",
+        "title": "Cathode materials for secondary (rechargeable) lithium batteries",
+        "patent_id": "patent/US5910382A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS5910382A%2Fen"
+      },
+      {
+        "publication_number": "US5919587A",
+        "primary_language": "en",
+        "priority_date": "1996-05-22",
+        "publication_date": "1999-07-06",
+        "assignee_original": "Moltech Corporation",
+        "title": "Composite cathodes, electrochemical cells comprising novel composite cathodes, and processes for fabricating same",
+        "patent_id": "patent/US5919587A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS5919587A%2Fen"
+      },
+      {
+        "publication_number": "US7241535B2",
+        "primary_language": "en",
+        "priority_date": "2001-10-15",
+        "publication_date": "2007-07-10",
+        "assignee_original": "Samsung Sdi Co., Ltd.",
+        "title": "Electrolyte for lithium-sulfur batteries and lithium-sulfur batteries comprising the same",
+        "patent_id": "patent/US7241535B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS7241535B2%2Fen"
+      },
+      {
+        "publication_number": "KR20030092662A",
+        "primary_language": "en",
+        "priority_date": "2002-05-30",
+        "publication_date": "2003-12-06",
+        "assignee_original": "\ub300\ud55c\ubbfc\uad6d (\uacbd\uc0c1\ub300\ud559\uad50 \ucd1d\uc7a5)",
+        "title": "Lithium/sulfur battery with four discharge plateau",
+        "patent_id": "patent/KR20030092662A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20030092662A%2Fen"
+      },
+      {
+        "publication_number": "KR100484642B1",
+        "primary_language": "en",
+        "priority_date": "2002-09-23",
+        "publication_date": "2005-04-20",
+        "assignee_original": "\uc0bc\uc131\uc5d0\uc2a4\ub514\uc544\uc774 \uc8fc\uc2dd\ud68c\uc0ac",
+        "title": "Positive active material for lithium-sulfur battery and method for preparing the same",
+        "patent_id": "patent/KR100484642B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR100484642B1%2Fen"
+      },
+      {
+        "publication_number": "BR0315274B1",
+        "primary_language": "en",
+        "priority_date": "2002-10-15",
+        "publication_date": "2012-04-03",
+        "title": "electrochemical device component, protective composite battery separator, method for fabricating an electrochemical device component, battery cell, and method for producing the same.",
+        "patent_id": "patent/BR0315274B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FBR0315274B1%2Fen"
+      },
+      {
+        "publication_number": "US7390591B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2002-10-15",
+        "publication_date": "2008-06-24",
+        "assignee_original": "Polyplus Battery Company",
+        "title": "Ionically conductive membranes for protection of active metal anodes and battery cells",
+        "patent_id": "patent/US7390591B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS7390591B2%2Fen"
+      },
+      {
+        "publication_number": "CA2418257A1",
+        "primary_language": "en",
+        "priority_date": "2003-01-30",
+        "publication_date": "2004-07-30",
+        "assignee_original": "Hydro-Quebec",
+        "title": "Electrolyte composition and electrolyte, and generators containing them and operating without dendrite formation during their life cycle",
+        "patent_id": "patent/CA2418257A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCA2418257A1%2Fen"
+      },
+      {
+        "publication_number": "CA2514783C",
+        "primary_language": "en",
+        "priority_date": "2003-01-30",
+        "publication_date": "2012-03-27",
+        "assignee_original": "Hydro-Quebec",
+        "title": "Rechargeable electrochemical accumulator",
+        "patent_id": "patent/CA2514783C/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCA2514783C%2Fen"
+      },
+      {
+        "publication_number": "KR100542198B1",
+        "primary_language": "en",
+        "priority_date": "2003-10-23",
+        "publication_date": "2006-01-11",
+        "assignee_original": "\uc0bc\uc131\uc5d0\uc2a4\ub514\uc544\uc774 \uc8fc\uc2dd\ud68c\uc0ac",
+        "title": "Lithium polymer secondary battery",
+        "patent_id": "patent/KR100542198B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR100542198B1%2Fen"
+      },
+      {
+        "publication_number": "KR101760820B1",
+        "primary_language": "en",
+        "priority_date": "2005-09-26",
+        "publication_date": "2017-07-24",
+        "assignee_original": "\uc625\uc2dc\uc2a4 \uc5d0\ub108\uc9c0 \ub9ac\ubbf8\ud2f0\ub4dc",
+        "title": "Lithium-sulphur battery with high specific energy",
+        "patent_id": "patent/KR101760820B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101760820B1%2Fen"
+      },
+      {
+        "publication_number": "CA2552282A1",
+        "primary_language": "en",
+        "priority_date": "2006-07-18",
+        "publication_date": "2008-01-18",
+        "assignee_original": "Hydro Quebec",
+        "title": "Multi-layered live lithium-based material, preparation processes and applications in electrochemical generators",
+        "patent_id": "patent/CA2552282A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCA2552282A1%2Fen"
+      },
+      {
+        "publication_number": "JP2009081106A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2007-09-27",
+        "publication_date": "2009-04-16",
+        "assignee_original": "Central Res Inst Of Electric Power Ind",
+        "title": "Nonaqueous electrolyte secondary battery",
+        "patent_id": "patent/JP2009081106A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2009081106A%2Fen"
+      },
+      {
+        "publication_number": "KR101278752B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2008-06-26",
+        "publication_date": "2013-06-25",
+        "assignee_original": "\uc5d0\uc774\uc9c0\uc528 \uc138\uc774\ubbf8 \ucf00\ubbf8\uce7c \uac00\ubd80\uc2dc\ud0a4\uac00\uc774\uc0e4",
+        "title": "Surface modified lithium containing composite oxide for positive electrode active material of lithium ion secondary batteries and method of producing thereof",
+        "patent_id": "patent/KR101278752B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101278752B1%2Fen"
+      },
+      {
+        "publication_number": "WO2012109648A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-02-11",
+        "publication_date": "2012-08-16",
+        "assignee_original": "The Penn State Research Foundation",
+        "title": "Carbon-metal oxide-sulfur cathodes for high-performance lithium-sulfur batteries",
+        "patent_id": "patent/WO2012109648A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2012109648A1%2Fen"
+      },
+      {
+        "publication_number": "CN102199846A",
+        "primary_language": "en",
+        "priority_date": "2011-04-29",
+        "publication_date": "2011-09-28",
+        "assignee_original": "\u534e\u5357\u5e08\u8303\u5927\u5b66",
+        "title": "Porous polymer electrolyte supporting membrane material, preparation method thereof and application thereof",
+        "patent_id": "patent/CN102199846A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN102199846A%2Fen"
+      },
+      {
+        "publication_number": "CN102496736A",
+        "primary_language": "en",
+        "priority_date": "2011-12-27",
+        "publication_date": "2012-06-13",
+        "assignee_original": "\u745e\u58f0\u65b0\u80fd\u6e90\u53d1\u5c55\uff08\u5e38\u5dde\uff09\u6709\u9650\u516c\u53f8",
+        "title": "All-solid-state polymer electrolyte used for lithium-sulfur secondary battery and its preparation method",
+        "patent_id": "patent/CN102496736A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN102496736A%2Fen"
+      }
+    ]
+  },
+  "non_patent_citations": [
+    {
+      "title": "Kim et al., Facile dry synthesis of sulfur-LiFePO4 core-shell composite for the scalable fabrication of lithium/sulfur batteries, 4/2013, Electrochem. Comm, 35-38",
+      "examiner_cited": "*"
+    },
+    {
+      "title": "Lion Specialty Chemicals Co., KETJENBLACK Highly Electro-Conductive Carbon Black, 1996-2017, pages 1-3 https://www.lion-specialty-chem.co.jp/en/product/carbon/carbon01.htm",
+      "examiner_cited": "*"
+    },
+    {
+      "title": "Lion Specialty Chemicals Co., KETJENBLACK Highly Electro-Conductive Carbon Black, 1996-2017, pages 1-3https://www.lion-specialty-chem.co.jp/en/product/carbon/carbon01.htm",
+      "examiner_cited": "*"
+    }
+  ],
+  "cited_by": {
+    "original": [
+      {
+        "publication_number": "EP3322008A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-11-11",
+        "publication_date": "2018-05-16",
+        "assignee_original": "Oxis Energy Limited",
+        "title": "Electrode for lithium sulphur cell",
+        "patent_id": "patent/EP3322008A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3322008A1%2Fen"
+      },
+      {
+        "publication_number": "DE102017201233A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-01-26",
+        "publication_date": "2018-07-26",
+        "assignee_original": "Robert Bosch Gmbh",
+        "title": "Process for producing an electrode laminate for a solid-state battery",
+        "patent_id": "patent/DE102017201233A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FDE102017201233A1%2Fen"
+      },
+      {
+        "publication_number": "US10084168B2",
+        "primary_language": "en",
+        "priority_date": "2012-10-09",
+        "publication_date": "2018-09-25",
+        "assignee_original": "Johnson Battery Technologies, Inc.",
+        "title": "Solid-state battery separators and methods of fabrication",
+        "patent_id": "patent/US10084168B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10084168B2%2Fen"
+      },
+      {
+        "publication_number": "WO2018224334A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-06-09",
+        "publication_date": "2018-12-13",
+        "assignee_original": "Robert Bosch Gmbh",
+        "title": "Battery cell with anode protective layer",
+        "patent_id": "patent/WO2018224334A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2018224334A1%2Fen"
+      },
+      {
+        "publication_number": "US20180366777A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-06-14",
+        "publication_date": "2018-12-20",
+        "assignee_original": "Panasonic Intellectual Property Management Co., Ltd.",
+        "title": "Sulfide solid electrolyte material and battery containing the same",
+        "patent_id": "patent/US20180366777A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20180366777A1%2Fen"
+      },
+      {
+        "publication_number": "US20190036157A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-07-25",
+        "publication_date": "2019-01-31",
+        "assignee_original": "Institute of Nuclear Energy Research, Atomic Energy Council, Executive Yuan, R.O.C.",
+        "title": "All-solid-state battery, hybrid-structured solid electrolyte membrane and manufacturing methods thereof",
+        "patent_id": "patent/US20190036157A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20190036157A1%2Fen"
+      },
+      {
+        "publication_number": "WO2019052764A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-09-12",
+        "publication_date": "2019-03-21",
+        "assignee_original": "Robert Bosch Gmbh",
+        "title": "Anode with intermediate polymer-ceramic particle layer",
+        "patent_id": "patent/WO2019052764A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2019052764A1%2Fen"
+      },
+      {
+        "publication_number": "CN109830670A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-03-04",
+        "publication_date": "2019-05-31",
+        "assignee_original": "\u90d1\u5dde\u5927\u5b66",
+        "title": "A kind of hollow sandwich type SiO of lithium ion battery negative material2/C/MoS2Hybrid microspheres",
+        "patent_id": "patent/CN109830670A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109830670A%2Fen"
+      },
+      {
+        "publication_number": "US10333123B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-03-01",
+        "publication_date": "2019-06-25",
+        "assignee_original": "Johnson Ip Holding, Llc",
+        "title": "High capacity solid state composite cathode, solid state composite separator, solid-state rechargeable lithium battery and methods of making same",
+        "patent_id": "patent/US10333123B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10333123B2%2Fen"
+      },
+      {
+        "publication_number": "EP3506403A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-12-05",
+        "publication_date": "2019-07-03",
+        "assignee_original": "Contemporary Amperex Technology Co., Limited",
+        "title": "Current collector, electrode plate of the same and battery",
+        "patent_id": "patent/EP3506403A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3506403A1%2Fen"
+      },
+      {
+        "publication_number": "CN110492169A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-08-15",
+        "publication_date": "2019-11-22",
+        "assignee_original": "\u4e2d\u5c71\u5927\u5b66",
+        "title": "All solid state lithium-sulfur cell of a kind of welded type integration and preparation method thereof",
+        "patent_id": "patent/CN110492169A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110492169A%2Fen"
+      },
+      {
+        "publication_number": "CN110679008A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-06-02",
+        "publication_date": "2020-01-10",
+        "assignee_original": "\u7eb3\u7c73\u6280\u672f\u4eea\u5668\u516c\u53f8",
+        "title": "Shape conforming alkali metal-sulfur battery",
+        "patent_id": "patent/CN110679008A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110679008A%2Fen"
+      },
+      {
+        "publication_number": "US10566611B2",
+        "primary_language": "en",
+        "priority_date": "2015-12-21",
+        "publication_date": "2020-02-18",
+        "assignee_original": "Johnson Ip Holding, Llc",
+        "title": "Solid-state batteries, separators, electrodes, and methods of fabrication",
+        "patent_id": "patent/US10566611B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10566611B2%2Fen"
+      },
+      {
+        "publication_number": "DE102018216315A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-09-25",
+        "publication_date": "2020-03-26",
+        "assignee_original": "Robert Bosch Gmbh",
+        "title": "Method of manufacturing an electrode unit for a battery cell and battery cell",
+        "patent_id": "patent/DE102018216315A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FDE102018216315A1%2Fen"
+      },
+      {
+        "publication_number": "US20200203758A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-11-08",
+        "publication_date": "2020-06-25",
+        "assignee_original": "Lg Chem, Ltd.",
+        "title": "Electrolyte complex for lithium-sulfur battery, electrochemical device including the same and method for preparing the electrochemical device",
+        "patent_id": "patent/US20200203758A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20200203758A1%2Fen"
+      },
+      {
+        "publication_number": "US11205823B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-10-22",
+        "publication_date": "2021-12-21",
+        "assignee_original": "Prologium Technology Co., Ltd.",
+        "title": "Ceramic separator",
+        "patent_id": "patent/US11205823B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11205823B2%2Fen"
+      },
+      {
+        "publication_number": "US11239504B2",
+        "primary_language": "en",
+        "priority_date": "2015-05-20",
+        "publication_date": "2022-02-01",
+        "assignee_original": "Sion Power Corporation",
+        "title": "Protective layers for electrochemical cells",
+        "patent_id": "patent/US11239504B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11239504B2%2Fen"
+      },
+      {
+        "publication_number": "US11362335B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-02-13",
+        "publication_date": "2022-06-14",
+        "assignee_original": "The Regents Of The University Of California",
+        "title": "Coated sulfur particle electrode and method",
+        "patent_id": "patent/US11362335B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11362335B2%2Fen"
+      },
+      {
+        "publication_number": "US20220223900A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-05-03",
+        "publication_date": "2022-07-14",
+        "assignee_original": "HYDRO-QU\u00e9BEC",
+        "title": "Multilayer electrode-electrolyte components and their production methods",
+        "patent_id": "patent/US20220223900A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20220223900A1%2Fen"
+      },
+      {
+        "publication_number": "US20220263130A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-02-18",
+        "publication_date": "2022-08-18",
+        "assignee_original": "Ut-Battelle, Llc",
+        "title": "Gel composite electrolyte membrane for lithium metal batteries",
+        "patent_id": "patent/US20220263130A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20220263130A1%2Fen"
+      },
+      {
+        "publication_number": "USRE49205E1",
+        "primary_language": "en",
+        "priority_date": "2016-01-22",
+        "publication_date": "2022-09-06",
+        "assignee_original": "Johnson Ip Holding, Llc",
+        "title": "Johnson lithium oxygen electrochemical engine",
+        "patent_id": "patent/USRE49205E1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUSRE49205E1%2Fen"
+      },
+      {
+        "publication_number": "US11469444B2",
+        "primary_language": "en",
+        "priority_date": "2019-10-16",
+        "publication_date": "2022-10-11",
+        "assignee_original": "Samsung Electro-Mechanics Co., Ltd.",
+        "title": "All solid battery",
+        "patent_id": "patent/US11469444B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11469444B2%2Fen"
+      },
+      {
+        "publication_number": "KR20230005750A",
+        "primary_language": "en",
+        "priority_date": "2021-07-01",
+        "publication_date": "2023-01-10",
+        "assignee_original": "\ub3c4\uc694\ud0c0 \uc9c0\ub3c4\uc0e4\uff08\uc8fc\uff09",
+        "title": "All solid state battery",
+        "patent_id": "patent/KR20230005750A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20230005750A%2Fen"
+      },
+      {
+        "publication_number": "KR20230005749A",
+        "primary_language": "en",
+        "priority_date": "2021-07-01",
+        "publication_date": "2023-01-10",
+        "assignee_original": "\ub3c4\uc694\ud0c0 \uc9c0\ub3c4\uc0e4\uff08\uc8fc\uff09",
+        "title": "All solid state battery",
+        "patent_id": "patent/KR20230005749A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20230005749A%2Fen"
+      },
+      {
+        "publication_number": "US11581530B2",
+        "primary_language": "en",
+        "priority_date": "2016-05-20",
+        "publication_date": "2023-02-14",
+        "assignee_original": "Sion Power Corporation",
+        "title": "Protective layers for electrodes and electrochemical cells",
+        "patent_id": "patent/US11581530B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11581530B2%2Fen"
+      },
+      {
+        "publication_number": "US11588174B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-01-23",
+        "publication_date": "2023-02-21",
+        "assignee_original": "Ningde Amperex Technology Limited",
+        "title": "Solid electrolyte and preparation method thereof, and electrochemical device and electronic device comprising solid electrolyte",
+        "patent_id": "patent/US11588174B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11588174B2%2Fen"
+      },
+      {
+        "publication_number": "US20230076834A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-03-02",
+        "publication_date": "2023-03-09",
+        "assignee_original": "Navitas Systems, Llc",
+        "title": "Compositions and methods for electro-chemical cell component fabrication",
+        "patent_id": "patent/US20230076834A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20230076834A1%2Fen"
+      },
+      {
+        "publication_number": "US11631839B2",
+        "primary_language": "en",
+        "priority_date": "2017-03-22",
+        "publication_date": "2023-04-18",
+        "assignee_original": "Lg Energy Solution, Ltd.",
+        "title": "Electrode for solid state battery and method for manufacturing the same",
+        "patent_id": "patent/US11631839B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11631839B2%2Fen"
+      },
+      {
+        "publication_number": "WO2024025344A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2022-07-28",
+        "publication_date": "2024-02-01",
+        "assignee_original": "Sk On Co., Ltd.",
+        "title": "Negative electrode-glass electrolyte layer laminate, all-solid-state secondary battery including the same, and method of manufacturing the same",
+        "patent_id": "patent/WO2024025344A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2024025344A1%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "CN104600266B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-01-09",
+        "publication_date": "2017-01-18",
+        "assignee_original": "\u4e0a\u6d77\u5927\u5b66",
+        "title": "Method for preparing carbon fibre cloth loaded sulphur composite material",
+        "patent_id": "patent/CN104600266B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN104600266B%2Fen"
+      },
+      {
+        "publication_number": "CN111224158A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-09-16",
+        "publication_date": "2020-06-02",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u4e1c\u829d",
+        "title": "Secondary battery, composite electrolyte, battery pack, and vehicle",
+        "patent_id": "patent/CN111224158A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111224158A%2Fen"
+      },
+      {
+        "publication_number": "US10497968B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-01-04",
+        "publication_date": "2019-12-03",
+        "assignee_original": "Global Graphene Group, Inc.",
+        "title": "Solid state electrolyte for lithium secondary battery",
+        "patent_id": "patent/US10497968B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10497968B2%2Fen"
+      },
+      {
+        "publication_number": "CN106159320A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-08-23",
+        "publication_date": "2016-11-23",
+        "assignee_original": "\u6d01\u80fd\u7535\u6295\uff08\u5317\u4eac\uff09\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "A kind of modified LAGP solid electrolyte material and preparation method thereof",
+        "patent_id": "patent/CN106159320A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN106159320A%2Fen"
+      },
+      {
+        "publication_number": "KR101905992B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-10-28",
+        "publication_date": "2018-10-08",
+        "assignee_original": "\ud604\ub300\uc790\ub3d9\ucc28\uc8fc\uc2dd\ud68c\uc0ac",
+        "title": "An all-solid-state battery with stable interface of lithium electrode",
+        "patent_id": "patent/KR101905992B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101905992B1%2Fen"
+      },
+      {
+        "publication_number": "CN106374095B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-11-08",
+        "publication_date": "2019-02-22",
+        "assignee_original": "\u592a\u539f\u7406\u5de5\u5927\u5b66",
+        "title": "A kind of preparation method of composite material as positive electrode material of lithium-sulfur battery",
+        "patent_id": "patent/CN106374095B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN106374095B%2Fen"
+      },
+      {
+        "publication_number": "CN106784966B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-12-07",
+        "publication_date": "2019-10-01",
+        "assignee_original": "\u4e2d\u56fd\u79d1\u5b66\u9662\u5316\u5b66\u7814\u7a76\u6240",
+        "title": "The preparation method and application of a kind of low interfacial resistance, high mechanical strength all-solid-state battery",
+        "patent_id": "patent/CN106784966B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN106784966B%2Fen"
+      },
+      {
+        "publication_number": "US10084220B2",
+        "primary_language": "en",
+        "priority_date": "2016-12-12",
+        "publication_date": "2018-09-25",
+        "assignee_original": "Nanotek Instruments, Inc.",
+        "title": "Hybrid solid state electrolyte for lithium secondary battery",
+        "patent_id": "patent/US10084220B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10084220B2%2Fen"
+      },
+      {
+        "publication_number": "CN106785010A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-12-13",
+        "publication_date": "2017-05-31",
+        "assignee_original": "\u71d5\u5c71\u5927\u5b66",
+        "title": "A kind of and Na3SbS4Polymer Fast ion conductor of crosslinking and preparation method thereof",
+        "patent_id": "patent/CN106785010A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN106785010A%2Fen"
+      },
+      {
+        "publication_number": "CN110679029A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-04-03",
+        "publication_date": "2020-01-10",
+        "assignee_original": "\u5fb7\u514b\u8428\u65af\u5927\u5b66\u7cfb\u7edf\u8463\u4e8b\u4f1a",
+        "title": "Electrochemical cells with high voltage cathodes",
+        "patent_id": "patent/CN110679029A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110679029A%2Fen"
+      },
+      {
+        "publication_number": "CN107492681A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-08-09",
+        "publication_date": "2017-12-19",
+        "assignee_original": "\u4e0a\u6d77\u7eb3\u6653\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Solid electrolyte film and preparation method thereof",
+        "patent_id": "patent/CN107492681A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN107492681A%2Fen"
+      },
+      {
+        "publication_number": "CN108598560B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-02-27",
+        "publication_date": "2020-02-21",
+        "assignee_original": "\u5317\u4eac\u5320\u82af\u7535\u6c60\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Composite solid electrolyte and preparation method and application thereof",
+        "patent_id": "patent/CN108598560B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN108598560B%2Fen"
+      },
+      {
+        "publication_number": "JP6943219B2",
+        "primary_language": "en",
+        "priority_date": "2018-04-27",
+        "publication_date": "2021-09-29",
+        "assignee_original": "\u30c8\u30e8\u30bf\u81ea\u52d5\u8eca\u682a\u5f0f\u4f1a\u793e",
+        "title": "Fluoride ion battery",
+        "patent_id": "patent/JP6943219B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6943219B2%2Fen"
+      },
+      {
+        "publication_number": "CN108767311B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-04-28",
+        "publication_date": "2021-06-11",
+        "assignee_original": "\u6d59\u6c5f\u950b\u9502\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Preparation method of composite electrolyte membrane of solid-state battery",
+        "patent_id": "patent/CN108767311B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN108767311B%2Fen"
+      },
+      {
+        "publication_number": "CN108695547B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-04-28",
+        "publication_date": "2021-03-30",
+        "assignee_original": "\u6d59\u6c5f\u950b\u9502\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Organic-inorganic composite electrolyte membrane and battery with same",
+        "patent_id": "patent/CN108695547B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN108695547B%2Fen"
+      },
+      {
+        "publication_number": "CN110828883B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-08-08",
+        "publication_date": "2021-09-03",
+        "assignee_original": "\u6bd4\u4e9a\u8fea\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Lithium ion battery, preparation method thereof and electric vehicle",
+        "patent_id": "patent/CN110828883B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110828883B%2Fen"
+      },
+      {
+        "publication_number": "JP2020030924A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-08-22",
+        "publication_date": "2020-02-27",
+        "assignee_original": "\u30e6\u30fc\u30b9\u30a8\u30f3\u30b8\u30cb\u30a2\u30ea\u30f3\u30b0\u682a\u5f0f\u4f1a\u793e",
+        "title": "Lithium-ion battery and manufacturing method for lithium-ion battery",
+        "patent_id": "patent/JP2020030924A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2020030924A%2Fen"
+      },
+      {
+        "publication_number": "WO2020038960A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-08-23",
+        "publication_date": "2020-02-27",
+        "assignee_original": "Basf Se",
+        "title": "Solid lithium ion conducting material and process for preparation thereof",
+        "patent_id": "patent/WO2020038960A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2020038960A1%2Fen"
+      },
+      {
+        "publication_number": "CN110858660B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-08-24",
+        "publication_date": "2021-06-18",
+        "assignee_original": "\u6bd4\u4e9a\u8fea\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Lithium ion battery, preparation method thereof and electric vehicle",
+        "patent_id": "patent/CN110858660B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110858660B%2Fen"
+      },
+      {
+        "publication_number": "WO2020102907A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-11-21",
+        "publication_date": "2020-05-28",
+        "assignee_original": "HYDRO-QU\u00e9BEC",
+        "title": "Polymeric compositions comprising at least two lithium salts and the use of same in electrochemical cells",
+        "patent_id": "patent/WO2020102907A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2020102907A1%2Fen"
+      },
+      {
+        "publication_number": "WO2020102906A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-11-21",
+        "publication_date": "2020-05-28",
+        "assignee_original": "HYDRO-QU\u00e9BEC",
+        "title": "Additives comprising alkali metal ions or alkaline earth metal ions, and use of same in electrochemical cells",
+        "patent_id": "patent/WO2020102906A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2020102906A1%2Fen"
+      },
+      {
+        "publication_number": "EP3671930A1",
+        "primary_language": "en",
+        "priority_date": "2018-12-19",
+        "publication_date": "2020-06-24",
+        "assignee_original": "Nederlandse Organisatie voor toegepast- natuurwetenschappelijk onderzoek TNO",
+        "title": "Hybrid solid state electrolyte",
+        "patent_id": "patent/EP3671930A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3671930A1%2Fen"
+      },
+      {
+        "publication_number": "KR102150999B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-12-20",
+        "publication_date": "2020-09-02",
+        "assignee_original": "\uad11\uc8fc\uacfc\ud559\uae30\uc220\uc6d0",
+        "title": "Manufacturing method for lithium-chalcogen secondary battery comprising in-situ polymerized conductive polymer layer and lithium-chalcogen secondary battery manufactured thereby",
+        "patent_id": "patent/KR102150999B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102150999B1%2Fen"
+      },
+      {
+        "publication_number": "CN109768318A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-03-12",
+        "publication_date": "2019-05-17",
+        "assignee_original": "\u6d59\u6c5f\u950b\u9502\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "A kind of mixing solid-liquid electrolyte lithium battery",
+        "patent_id": "patent/CN109768318A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109768318A%2Fen"
+      },
+      {
+        "publication_number": "CN110556574A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-08-12",
+        "publication_date": "2019-12-10",
+        "assignee_original": "\u5317\u4eac\u534f\u540c\u521b\u65b0\u7814\u7a76\u9662",
+        "title": "Multilayer solid electrolyte, preparation method thereof, solid battery and electronic equipment",
+        "patent_id": "patent/CN110556574A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110556574A%2Fen"
+      },
+      {
+        "publication_number": "CN111193029A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-01-10",
+        "publication_date": "2020-05-22",
+        "assignee_original": "\u897f\u5b89\u5efa\u7b51\u79d1\u6280\u5927\u5b66",
+        "title": "S @ V with double-shell structure2O5@ GO lithium sulfur battery cathode material and preparation thereof",
+        "patent_id": "patent/CN111193029A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111193029A%2Fen"
+      },
+      {
+        "publication_number": "WO2021237335A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-04-27",
+        "publication_date": "2021-12-02",
+        "assignee_original": "HYDRO-QU\u00e9BEC",
+        "title": "Electrochemical cells in the solid state, methods for preparing same and uses thereof",
+        "patent_id": "patent/WO2021237335A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2021237335A1%2Fen"
+      },
+      {
+        "publication_number": "CN115885392A",
+        "primary_language": "en",
+        "priority_date": "2020-06-16",
+        "publication_date": "2023-03-31",
+        "assignee_original": "\u8428\u5f17\u7279\u516c\u53f8",
+        "title": "Surface-treated electrodes, protection of solid electrolytes, and components, modules and batteries comprising said electrodes",
+        "patent_id": "patent/CN115885392A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN115885392A%2Fen"
+      },
+      {
+        "publication_number": "FR3111475B1",
+        "primary_language": "en",
+        "priority_date": "2020-06-16",
+        "publication_date": "2022-08-26",
+        "assignee_original": "Accumulateurs Fixes",
+        "title": "PROTECTION OF SOLID ELECTROLYTES",
+        "patent_id": "patent/FR3111475B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FFR3111475B1%2Fen"
+      },
+      {
+        "publication_number": "CN112151857B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-09-03",
+        "publication_date": "2021-11-19",
+        "assignee_original": "\u6d59\u6c5f\u950b\u9502\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "High-stability multilayer solid electrolyte, preparation method thereof and solid battery",
+        "patent_id": "patent/CN112151857B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN112151857B%2Fen"
+      },
+      {
+        "publication_number": "CN112563575B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-12-08",
+        "publication_date": "2022-08-05",
+        "assignee_original": "\u4e0a\u6d77\u7535\u529b\u5927\u5b66",
+        "title": "A composite solid electrolyte with transition state molybdenum trioxide as filler, preparation method and application",
+        "patent_id": "patent/CN112563575B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN112563575B%2Fen"
+      },
+      {
+        "publication_number": "CN112563563A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-12-17",
+        "publication_date": "2021-03-26",
+        "assignee_original": "\u5e7f\u4e1c\u5fae\u7535\u65b0\u80fd\u6e90\u6709\u9650\u516c\u53f8",
+        "title": "Composite solid electrolyte, solid battery and preparation method thereof",
+        "patent_id": "patent/CN112563563A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN112563563A%2Fen"
+      },
+      {
+        "publication_number": "US11830977B2",
+        "primary_language": "en",
+        "priority_date": "2021-02-25",
+        "publication_date": "2023-11-28",
+        "assignee_original": "International Business Machines Corporation",
+        "title": "Method to reduce interfacial resistance of hybrid solid-state electrolytes for secondary energy storage devices",
+        "patent_id": "patent/US11830977B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11830977B2%2Fen"
+      },
+      {
+        "publication_number": "CN114256440B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-12-17",
+        "publication_date": "2025-07-18",
+        "assignee_original": "\u534e\u5357\u519c\u4e1a\u5927\u5b66",
+        "title": "Alkali metal negative electrode-electrolyte integrated material, preparation method thereof and application of alkali metal negative electrode-electrolyte integrated material in air assembly of solid-state battery",
+        "patent_id": "patent/CN114256440B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN114256440B%2Fen"
+      },
+      {
+        "publication_number": "WO2023234717A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2022-05-31",
+        "publication_date": "2023-12-07",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc5d8\uc9c0\uc5d0\ub108\uc9c0\uc194\ub8e8\uc158",
+        "title": "Method for producing composite solid electrolyte",
+        "patent_id": "patent/WO2023234717A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2023234717A1%2Fen"
+      },
+      {
+        "publication_number": "US20250183356A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2022-05-31",
+        "publication_date": "2025-06-05",
+        "assignee_original": "Lg Energy Solution, Ltd.",
+        "title": "Method for manufacturing composite solid electrolyte",
+        "patent_id": "patent/US20250183356A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20250183356A1%2Fen"
+      },
+      {
+        "publication_number": "CN117059886A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2023-10-12",
+        "publication_date": "2023-11-14",
+        "assignee_original": "\u6709\u7814(\u5e7f\u4e1c)\u65b0\u6750\u6599\u6280\u672f\u7814\u7a76\u9662",
+        "title": "Reinforced solid electrolyte membrane and dry preparation method and application thereof",
+        "patent_id": "patent/CN117059886A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN117059886A%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "US10320029B2",
+      "primary_language": "en",
+      "publication_date": "2019-06-11",
+      "title": "All-solid-state lithium-sulfur polymer electrochemical cells and production methods thereof",
+      "patent_id": "patent/US10320029B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10320029B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10199643B2",
+      "primary_language": "en",
+      "publication_date": "2019-02-05",
+      "title": "Negative electrode for lithium-based batteries",
+      "patent_id": "patent/US10199643B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10199643B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102466670B1",
+      "primary_language": "en",
+      "publication_date": "2022-11-14",
+      "title": "Electrolyte for lithium battery, and negative electrode and lithium battery including the same",
+      "patent_id": "patent/KR102466670B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102466670B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN104916817B",
+      "primary_language": "en",
+      "publication_date": "2018-04-06",
+      "title": "Metal oxide particle, its preparation method and its purposes in electrochemical system of coating with low dissolution rate",
+      "patent_id": "patent/CN104916817B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN104916817B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20230060872A1",
+      "primary_language": "en",
+      "publication_date": "2023-03-02",
+      "title": "Surface-modified electrodes, preparation methods and uses in electrochemical cells",
+      "patent_id": "patent/US20230060872A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20230060872A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20140065489A1",
+      "primary_language": "en",
+      "publication_date": "2014-03-06",
+      "title": "Electrolyte-negative electrode structure, and lithium ion secondary battery comprising the same",
+      "patent_id": "patent/US20140065489A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20140065489A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2019059912A",
+      "primary_language": "en",
+      "publication_date": "2019-04-18",
+      "title": "Solid polymer electrolyte based on modified cellulose, and application thereof in lithium or sodium secondary battery",
+      "patent_id": "patent/JP2019059912A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2019059912A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20150104093A",
+      "primary_language": "en",
+      "publication_date": "2015-09-14",
+      "title": "Solid/gel electrolyte battery having a binder composed of an inorganic-organic hybrid polymer and method for the production of said battery",
+      "patent_id": "patent/KR20150104093A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20150104093A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20170050561A",
+      "primary_language": "en",
+      "publication_date": "2017-05-11",
+      "title": "Semi-Interpenetrating Polymer Networks Polymer Electrolyte and All-Solid-State Battery comprising The Same",
+      "patent_id": "patent/KR20170050561A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20170050561A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102364811B1",
+      "primary_language": "en",
+      "publication_date": "2022-02-21",
+      "title": "Solid polymer electrolyte and Li ion battery comprising the same",
+      "patent_id": "patent/KR102364811B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102364811B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US11145890B2",
+      "primary_language": "en",
+      "publication_date": "2021-10-12",
+      "title": "Encapsulated lithium titanate for lithium ion batteries",
+      "patent_id": "patent/US11145890B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11145890B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR101501267B1",
+      "primary_language": "en",
+      "publication_date": "2015-03-12",
+      "title": "Positive electrode material for lithium-sulfur battery, method of manufacturing the same and lithium-sulfur battery",
+      "patent_id": "patent/KR101501267B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101501267B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102157913B1",
+      "primary_language": "en",
+      "publication_date": "2020-09-18",
+      "title": "Active material particles, positive electrode for capacitor device, and manufacturing method for capacitor device and active material particles",
+      "patent_id": "patent/KR102157913B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102157913B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102006717B1",
+      "primary_language": "en",
+      "publication_date": "2019-08-02",
+      "title": "Polymer Electrolyte comprising Lithium Nitrate and All-Solid-State Battery comprising The Same",
+      "patent_id": "patent/KR102006717B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102006717B1%2Fen"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "3843160596872446264",
+      "scholar_authors": "Liao et al.",
+      "publication_date": "2020",
+      "title": "A novel SiO2 nanofiber-supported organic\u2013inorganic gel polymer electrolyte for dendrite-free lithium metal batteries",
+      "patent_id": "scholar/3843160596872446264",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F3843160596872446264"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP7121738B2",
+      "primary_language": "en",
+      "publication_date": "2022-08-18",
+      "title": "Electrode materials, electrodes and solid-state batteries containing composite oxides having an olivine structure",
+      "patent_id": "patent/JP7121738B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP7121738B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20210175504A1",
+      "primary_language": "en",
+      "publication_date": "2021-06-10",
+      "title": "Method and system for sulfur and sulfur-containing chemicals as cathode additives for silicon anode-based lithium ion batteries",
+      "patent_id": "patent/US20210175504A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20210175504A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2018133284A",
+      "primary_language": "en",
+      "publication_date": "2018-08-23",
+      "title": "Nonaqueous electrolyte and nonaqueous electrolyte battery using the same",
+      "patent_id": "patent/JP2018133284A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2018133284A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2020243066A1",
+      "primary_language": "en",
+      "publication_date": "2020-12-03",
+      "title": "Long-life lithium-sulfur battery using a novel flexible bi-layer solid state electrolyte",
+      "patent_id": "patent/WO2020243066A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2020243066A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN115513459A",
+      "primary_language": "en",
+      "publication_date": "2022-12-23",
+      "title": "Organic mixed conductor and preparation method and application thereof",
+      "patent_id": "patent/CN115513459A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN115513459A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10297879B2",
+      "primary_language": "en",
+      "publication_date": "2019-05-21",
+      "title": "Titanium diboride nanotubes for trapping gases in lithium ion batteries",
+      "patent_id": "patent/US10297879B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10297879B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102537231B1",
+      "primary_language": "en",
+      "publication_date": "2023-05-30",
+      "title": "an anode active material, anode comprising the same, and lithium secondary battery comprising the anode",
+      "patent_id": "patent/KR102537231B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102537231B1%2Fen"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "265737309174451197",
+      "scholar_authors": "Thayumanasundaram",
+      "publication_date": "2021",
+      "title": "9 POLYMER ELECTROLYTES FOR LITHIUM RECHARGEABLE BATTERIES",
+      "patent_id": "scholar/265737309174451197",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F265737309174451197"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2024195471A1",
+      "primary_language": "en",
+      "publication_date": "2024-09-26",
+      "title": "Positive electrode and lithium-ion secondary battery",
+      "patent_id": "patent/WO2024195471A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2024195471A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20230174555A",
+      "primary_language": "en",
+      "publication_date": "2023-12-28",
+      "title": "Electrolyte for lithium secondary battery and lithium secondary battery including the same",
+      "patent_id": "patent/KR20230174555A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20230174555A%2Fen"
+    }
+  ],
+  "legal_events": [
+    {
+      "date": "2015-12-18",
+      "code": "AS",
+      "title": "Assignment",
+      "attributes": [
+        {
+          "label": "Owner name",
+          "value": "HYDRO-QUEBEC, CANADA"
+        },
+        {
+          "label": "Free format text",
+          "value": "ASSIGNMENT OF ASSIGNORS INTEREST;ASSIGNORS:ZAGHIB, KARIM;KIM, CHISU;GUERFI, ABDELBAST;AND OTHERS;SIGNING DATES FROM 20150415 TO 20150505;REEL/FRAME:037330/0072"
+        }
+      ]
+    },
+    {
+      "date": "2019-01-31",
+      "code": "STPP",
+      "title": "Information on status: patent application and granting procedure in general",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "NOTICE OF ALLOWANCE MAILED -- APPLICATION RECEIVED IN OFFICE OF PUBLICATIONS"
+        }
+      ]
+    },
+    {
+      "date": "2019-04-26",
+      "code": "STPP",
+      "title": "Information on status: patent application and granting procedure in general",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PUBLICATIONS -- ISSUE FEE PAYMENT VERIFIED"
+        }
+      ]
+    },
+    {
+      "date": "2019-05-22",
+      "code": "STCF",
+      "title": "Information on status: patent grant",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PATENTED CASE"
+        }
+      ]
+    },
+    {
+      "date": "2022-11-17",
+      "code": "MAFP",
+      "title": "Maintenance fee payment",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PAYMENT OF MAINTENANCE FEE, 4TH YEAR, LARGE ENTITY (ORIGINAL EVENT CODE: M1551); ENTITY STATUS OF PATENT OWNER: LARGE ENTITY"
+        },
+        {
+          "label": "Year of fee payment",
+          "value": "4"
+        }
+      ]
+    }
+  ]
+}

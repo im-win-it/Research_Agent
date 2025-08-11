@@ -1,0 +1,769 @@
+{
+  "search_metadata": {
+    "id": "6894654ca8dce645c2db3140",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/6689c4fefaf026fc/6894654ca8dce645c2db3140.json",
+    "created_at": "2025-08-07 08:35:24 UTC",
+    "processed_at": "2025-08-07 08:35:24 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/US20170155143A1/en",
+    "raw_html_file": "https://serpapi.com/searches/6689c4fefaf026fc/6894654ca8dce645c2db3140.html",
+    "total_time_taken": 0.66
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/US20170155143A1/en"
+  },
+  "title": "Rechargeable lithium battery",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/f2/65/a4/5371cce35edda2/US20170155143A1.pdf",
+  "publication_number": "US20170155143A1",
+  "country": "United States",
+  "prior_art_keywords": [
+    "positive",
+    "active material",
+    "specific surface",
+    "lithium battery",
+    "surface area"
+  ],
+  "prior_art_date": "2015-11-30",
+  "application_number": "US15/240,950",
+  "inventors": [
+    {
+      "name": "Jung-Woo An",
+      "link": "https://patents.google.com/?inventor=Jung-Woo+An",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Jung-Woo+An"
+    },
+    {
+      "name": "Jeong-Woo Han",
+      "link": "https://patents.google.com/?inventor=Jeong-Woo+Han",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Jeong-Woo+Han"
+    }
+  ],
+  "assignees": [
+    "Samsung SDI Co Ltd"
+  ],
+  "priority_date": "2015-11-30",
+  "filing_date": "2016-08-18",
+  "publication_date": "2017-06-01",
+  "worldwide_applications": {
+    "2015": [
+      {
+        "filing_date": "2015-11-30",
+        "country_code": "KR",
+        "application_number": "KR1020150169368A",
+        "document_id": "patent/KR20170063233A/en",
+        "legal_status_cat": "not_active",
+        "legal_status": "Ceased"
+      }
+    ],
+    "2016": [
+      {
+        "filing_date": "2016-08-18",
+        "country_code": "US",
+        "application_number": "US15/240,950",
+        "document_id": "patent/US10217999B2/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active",
+        "this_app": true
+      },
+      {
+        "filing_date": "2016-11-22",
+        "country_code": "EP",
+        "application_number": "EP16200036.8A",
+        "document_id": "patent/EP3174137B1/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      },
+      {
+        "filing_date": "2016-11-29",
+        "country_code": "CN",
+        "application_number": "CN201611076670.7A",
+        "document_id": "patent/CN107039679B/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      }
+    ],
+    "2023": [
+      {
+        "filing_date": "2023-10-04",
+        "country_code": "KR",
+        "application_number": "KR1020230132005A",
+        "document_id": "patent/KR20230145010A/en",
+        "legal_status_cat": "active",
+        "legal_status": "Pending"
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2016-08-18",
+      "title": "Application filed by Samsung SDI Co Ltd",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "Samsung SDI Co Ltd"
+    },
+    {
+      "date": "2016-08-22",
+      "title": "Assigned to SAMSUNG SDI CO., LTD.",
+      "type": "reassignment",
+      "assignee_search": "SAMSUNG SDI CO., LTD.",
+      "description": [
+        "ASSIGNMENT OF ASSIGNORS INTEREST (SEE DOCUMENT FOR DETAILS).",
+        "Assignors: AN, JUNG-WOO, HAN, JEONG-WOO"
+      ]
+    },
+    {
+      "date": "2017-06-01",
+      "title": "Publication of US20170155143A1",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US20170155143A1/en"
+    },
+    {
+      "date": "2019-02-26",
+      "title": "Application granted",
+      "type": "granted",
+      "critical": true
+    },
+    {
+      "date": "2019-02-26",
+      "title": "Publication of US10217999B2",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US10217999B2/en"
+    },
+    {
+      "date": "Status",
+      "title": "Active",
+      "type": "legal-status",
+      "critical": true,
+      "current": true
+    },
+    {
+      "date": "2036-11-28",
+      "title": "Adjusted expiration",
+      "type": "legal-status",
+      "critical": true
+    }
+  ],
+  "external_links": [
+    {
+      "text": "USPTO",
+      "link": "https://appft.uspto.gov/netacgi/nph-Parser?Sect1=PTO1&Sect2=HITOFF&p=1&u=/netahtml/PTO/srchnum.html&r=1&f=G&l=50&d=PG01&s1=20170155143.PGNR."
+    },
+    {
+      "text": "USPTO PatentCenter",
+      "link": "https://patentcenter.uspto.gov/applications/15240950"
+    },
+    {
+      "text": "USPTO Assignment",
+      "link": "https://assignment.uspto.gov/patent/index.html#/patent/search/resultFilter?searchInput=20170155143"
+    },
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=US&NR=2017155143A1&KC=A1&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/US/15240950/1"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/US20170155143"
+    }
+  ],
+  "images": [
+    "https://patentimages.storage.googleapis.com/be/89/7f/4d114fa697c6f3/US20170155143A1-20170601-D00000.png",
+    "https://patentimages.storage.googleapis.com/b2/05/c9/4bdfd2cde4da7b/US20170155143A1-20170601-D00001.png"
+  ],
+  "classifications": [
+    {
+      "code": "H01M10/052",
+      "description": "Li-accumulators",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/505",
+      "description": "Selection of substances as active materials, active masses, active liquids of inorganic oxides or hydroxides of manganese of mixed oxides or hydroxides containing manganese for inserting or intercalating light metals, e.g. LiMn2O4 or LiMn2OxFy",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0525",
+      "description": "Rocking-chair batteries, i.e. batteries with lithium insertion or intercalation in both electrodes; Lithium-ion batteries",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/13",
+      "description": "Electrodes for accumulators with non-aqueous electrolyte, e.g. for lithium-accumulators; Processes of manufacture thereof",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/131",
+      "description": "Electrodes based on mixed oxides or hydroxides, or on mixtures of oxides or hydroxides, e.g. LiCoOx",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/133",
+      "description": "Electrodes based on carbonaceous material, e.g. graphite-intercalation compounds or CFx",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/136",
+      "description": "Electrodes based on inorganic compounds other than oxides or hydroxides, e.g. sulfides, selenides, tellurides, halogenides or LiCoFy",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/48",
+      "description": "Selection of substances as active materials, active masses, active liquids of inorganic oxides or hydroxides",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/525",
+      "description": "Selection of substances as active materials, active masses, active liquids of inorganic oxides or hydroxides of nickel, cobalt or iron of mixed oxides or hydroxides containing iron, cobalt or nickel for inserting or intercalating light metals, e.g. LiNiO2, LiCoO2 or LiCoOxFy",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/5825",
+      "description": "Oxygenated metallic salts or polyanionic structures, e.g. borates, phosphates, silicates, olivines",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/62",
+      "description": "Selection of inactive substances as ingredients for active masses, e.g. binders, fillers",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/624",
+      "description": "Electric conductive fillers",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/625",
+      "description": "Carbon or graphite",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2004/021",
+      "description": "Physical characteristics, e.g. porosity, surface area",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2004/028",
+      "description": "Positive electrodes",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02E60/10",
+      "description": "Energy storage using batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    }
+  ],
+  "abstract": "A rechargeable lithium battery includes a negative electrode and a positive electrode, where a specific surface area per a unit area of the positive electrode is twice to seven times larger than a specific surface area per a unit area of the negative electrode. The rechargeable lithium battery has high rate capability and improved cycle-life characteristics.",
+  "description_link": "https://serpapi.com/searches/6894654ca8dce645c2db3140/google_patents_details/description.html",
+  "claims": [
+    "1. A rechargeable lithium battery, comprising:\na negative electrode and a positive electrode, wherein a specific surface area per a unit area of the positive electrode is about twice to about seven times as large as a specific surface area per a unit area of the negative electrode.",
+    "2. The rechargeable lithium battery of claim 1, wherein the specific surface area per a unit area of the positive electrode is about three times to about six times as large as the specific surface area per a unit area of the negative electrode.",
+    "3. The rechargeable lithium battery of claim 1, wherein the positive electrode is prepared using a positive electrode slurry including a positive active material, activated carbon, and a positive conductive material.",
+    "4. The rechargeable lithium battery of claim 3, wherein:\nthe positive electrode slurry comprises: about 60 wt % to about 98 wt % of the positive active material, about 0.5 wt % to about 30 wt % of the activated carbon, and about 0.5 wt % to about 40 wt % of the positive conductive material, based on the total amount of the positive electrode slurry.",
+    "5. The rechargeable lithium battery of claim 3, wherein an average specific surface area of the positive active material is about 0.1 m2/g to about 20 m2/g.",
+    "6. The rechargeable lithium battery of claim 3, wherein an average specific surface area of the activated carbon is about 800 m2/g to about 3000 m2/g.",
+    "7. The rechargeable lithium battery of claim 3, wherein an average specific surface area of the conductive material is about 100 m2/g to about 2000 m2/g.",
+    "8. The rechargeable lithium battery of claim 3, wherein the positive active material comprises at least one selected from a lithium nickel-based oxide, a lithium cobalt-based oxide, a lithium iron phosphate-based oxide, a lithium manganese-based oxide, a lithium titanium-based oxide, a lithium nickel manganese-based oxide, a lithium nickel cobalt manganese-based oxide, a lithium nickel cobalt aluminum-based oxide, or a combination thereof.",
+    "9. The rechargeable lithium battery of claim 1, wherein a weight per a unit area of the positive electrode is about 0.001 g/cm2 to about 0.100 g/cm2.",
+    "10. The rechargeable lithium battery of claim 1, wherein the negative electrode is prepared using a negative electrode slurry including a negative active material and a negative conductive material.",
+    "11. The rechargeable lithium battery of claim 10, wherein the negative electrode slurry comprises:\nabout 70 wt % to about 98 wt % of the negative active material, and about 1.5 wt % to about 30 wt % of the negative conductive material, based on the total amount of the negative electrode slurry.",
+    "12. The rechargeable lithium battery of claim 10, wherein an average specific surface area of the negative active material is about 0.1 m2/g to about 20 m2/g.",
+    "13. The rechargeable lithium battery of claim 10, wherein an average specific surface area of the negative conductive material is about 100 m2/g to about 2000 m2/g.",
+    "14. The rechargeable lithium battery of claim 1, wherein a weight per a unit area of the negative electrode is about 0.001 g/cm2 to about 0.100 g/cm2."
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "KR1020150169368A",
+      "representative_publication": "KR20170063233A",
+      "primary_language": "en",
+      "priority_date": "2015-11-30",
+      "filing_date": "2015-11-30",
+      "title": "Lithium secondary battery"
+    },
+    {
+      "application_number": "KR10-2015-0169368",
+      "filing_date": "2015-11-30"
+    }
+  ],
+  "family_id": "57389330",
+  "patent_citations": {
+    "family_to_family": [
+      {
+        "publication_number": "JP2001357872A",
+        "primary_language": "en",
+        "priority_date": "2000-06-16",
+        "publication_date": "2001-12-26",
+        "assignee_original": "Hitachi Maxell Ltd",
+        "title": "Nickel hydride rechargeable battery",
+        "patent_id": "patent/JP2001357872A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2001357872A%2Fen"
+      },
+      {
+        "publication_number": "JP4048763B2",
+        "primary_language": "en",
+        "priority_date": "2001-06-14",
+        "publication_date": "2008-02-20",
+        "assignee_original": "\u65b0\u795e\u6238\u96fb\u6a5f\u682a\u5f0f\u4f1a\u793e",
+        "title": "Non-aqueous electrolyte secondary battery",
+        "patent_id": "patent/JP4048763B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4048763B2%2Fen"
+      },
+      {
+        "publication_number": "JP4454948B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2002-04-12",
+        "publication_date": "2010-04-21",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6771\u829d",
+        "title": "Non-aqueous electrolyte secondary battery",
+        "patent_id": "patent/JP4454948B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4454948B2%2Fen"
+      },
+      {
+        "publication_number": "JP4964404B2",
+        "primary_language": "en",
+        "priority_date": "2003-03-07",
+        "publication_date": "2012-06-27",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u30c7\u30f3\u30bd\u30fc",
+        "title": "Positive electrode for lithium ion secondary battery and lithium ion secondary battery",
+        "patent_id": "patent/JP4964404B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4964404B2%2Fen"
+      },
+      {
+        "publication_number": "WO2005076936A2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2004-02-06",
+        "publication_date": "2005-08-25",
+        "assignee_original": "A123 Systems, Inc.",
+        "title": "Lithium secondary cell with high charge and discharge rate capability",
+        "patent_id": "patent/WO2005076936A2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2005076936A2%2Fen"
+      },
+      {
+        "publication_number": "JP2007335319A",
+        "primary_language": "en",
+        "priority_date": "2006-06-16",
+        "publication_date": "2007-12-27",
+        "assignee_original": "Sony Corp",
+        "title": "Nonaqueous electrolyte secondary battery",
+        "patent_id": "patent/JP2007335319A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2007335319A%2Fen"
+      },
+      {
+        "publication_number": "EP2276698A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2008-04-14",
+        "publication_date": "2011-01-26",
+        "assignee_original": "Dow Global Technologies Inc.",
+        "title": "Lithium metal phosphate/carbon nanocomposites as cathode active materials for secondary lithium batteries",
+        "patent_id": "patent/EP2276698A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP2276698A1%2Fen"
+      },
+      {
+        "publication_number": "JP5480911B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-11-18",
+        "publication_date": "2014-04-23",
+        "assignee_original": "\u4e09\u4e95\u5316\u5b66\u682a\u5f0f\u4f1a\u793e",
+        "title": "Aqueous paste for electrochemical cell, electrode plate for electrochemical cell formed by applying the aqueous paste, and battery including the electrode plate",
+        "patent_id": "patent/JP5480911B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5480911B2%2Fen"
+      },
+      {
+        "publication_number": "EP2597706B1",
+        "primary_language": "en",
+        "priority_date": "2010-07-23",
+        "publication_date": "2020-11-18",
+        "assignee_original": "Toyota Jidosha Kabushiki Kaisha",
+        "title": "Lithium ion secondary battery",
+        "patent_id": "patent/EP2597706B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP2597706B1%2Fen"
+      },
+      {
+        "publication_number": "KR20130107927A",
+        "primary_language": "en",
+        "priority_date": "2012-03-23",
+        "publication_date": "2013-10-02",
+        "assignee_original": "\uc0bc\uc131\uc815\ubc00\ud654\ud559 \uc8fc\uc2dd\ud68c\uc0ac",
+        "title": "Composite cathode active material, electrode for lithium secondary battery comprising the same and lithium secondary battery",
+        "patent_id": "patent/KR20130107927A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20130107927A%2Fen"
+      },
+      {
+        "publication_number": "JP6068819B2",
+        "primary_language": "en",
+        "priority_date": "2012-04-16",
+        "publication_date": "2017-01-25",
+        "assignee_original": "\u30b7\u30e3\u30fc\u30d7\u682a\u5f0f\u4f1a\u793e",
+        "title": "Method for producing positive electrode for non-aqueous electrolyte secondary battery",
+        "patent_id": "patent/JP6068819B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6068819B2%2Fen"
+      },
+      {
+        "publication_number": "WO2013188594A2",
+        "primary_language": "en",
+        "priority_date": "2012-06-12",
+        "publication_date": "2013-12-19",
+        "assignee_original": "A123 Systems, LLC",
+        "title": "Non-aqueous electrolytic rechargeable batteries for extended temperature range operation",
+        "patent_id": "patent/WO2013188594A2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2013188594A2%2Fen"
+      }
+    ]
+  },
+  "cited_by": {
+    "original": [
+      {
+        "publication_number": "US20180358659A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-06-09",
+        "publication_date": "2018-12-13",
+        "assignee_original": "Robert Bosch Gmbh",
+        "title": "Battery Cell with Anode Protective Layer",
+        "patent_id": "patent/US20180358659A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20180358659A1%2Fen"
+      },
+      {
+        "publication_number": "CN112567548A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-09-19",
+        "publication_date": "2021-03-26",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6751\u7530\u5236\u4f5c\u6240",
+        "title": "Secondary battery",
+        "patent_id": "patent/CN112567548A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN112567548A%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "CN107655795B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-09-19",
+        "publication_date": "2020-03-20",
+        "assignee_original": "\u5408\u80a5\u56fd\u8f69\u9ad8\u79d1\u52a8\u529b\u80fd\u6e90\u6709\u9650\u516c\u53f8",
+        "title": "Method for judging qualification of specific surface area of slurry of lithium ion battery",
+        "patent_id": "patent/CN107655795B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN107655795B%2Fen"
+      },
+      {
+        "publication_number": "WO2020119431A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-12-14",
+        "publication_date": "2020-06-18",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Lithium ion battery",
+        "patent_id": "patent/WO2020119431A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2020119431A1%2Fen"
+      },
+      {
+        "publication_number": "CN110797528A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-10-29",
+        "publication_date": "2020-02-14",
+        "assignee_original": "\u6d77\u5357\u5927\u5b66",
+        "title": "Preparation method of high-rate composite ternary cathode material",
+        "patent_id": "patent/CN110797528A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110797528A%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "KR102557446B1",
+      "primary_language": "en",
+      "publication_date": "2023-07-18",
+      "title": "Negative electrode for rechargeable lithium battery, and rechargeable lithium battery including same",
+      "patent_id": "patent/KR102557446B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102557446B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US9905842B2",
+      "primary_language": "en",
+      "publication_date": "2018-02-27",
+      "title": "Negative active material for rechargeable lithium battery, and negative electrode and rechargeable lithium battery including same",
+      "patent_id": "patent/US9905842B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9905842B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US11581540B2",
+      "primary_language": "en",
+      "publication_date": "2023-02-14",
+      "title": "Negative electrode active material for rechargeable lithium battery, method for preparing the same, and negative electrode and rechargeable lithium battery including same",
+      "patent_id": "patent/US11581540B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11581540B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US8785049B2",
+      "primary_language": "en",
+      "publication_date": "2014-07-22",
+      "title": "Negative active material for rechargeable lithium battery and rechargeable lithium battery including same",
+      "patent_id": "patent/US8785049B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8785049B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "EP3451433B1",
+      "primary_language": "en",
+      "publication_date": "2020-04-22",
+      "title": "Rechargeable lithium battery",
+      "patent_id": "patent/EP3451433B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3451433B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20150010818A1",
+      "primary_language": "en",
+      "publication_date": "2015-01-08",
+      "title": "Rechargeable lithium battery with controlled particle size ratio of activated carbon to positive active material",
+      "patent_id": "patent/US20150010818A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20150010818A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20130122471A",
+      "primary_language": "en",
+      "publication_date": "2013-11-07",
+      "title": "Composition for negative electrode of lithium rechargable battery, negative electrode containing the same and lithium rechargable battery containing the same",
+      "patent_id": "patent/KR20130122471A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20130122471A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20140024587A",
+      "primary_language": "en",
+      "publication_date": "2014-03-03",
+      "title": "Rechargeable lithium battery",
+      "patent_id": "patent/KR20140024587A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20140024587A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10217999B2",
+      "primary_language": "en",
+      "publication_date": "2019-02-26",
+      "title": "Rechargeable lithium battery",
+      "patent_id": "patent/US10217999B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10217999B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US11316161B2",
+      "primary_language": "en",
+      "publication_date": "2022-04-26",
+      "title": "Lithium secondary battery",
+      "patent_id": "patent/US11316161B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11316161B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20140100290A",
+      "primary_language": "en",
+      "publication_date": "2014-08-14",
+      "title": "Rechargeable lithium battery",
+      "patent_id": "patent/KR20140100290A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20140100290A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102338842B1",
+      "primary_language": "en",
+      "publication_date": "2021-12-10",
+      "title": "Negative active material for rechargeable lithium battery and rechargeable lithium battery including same",
+      "patent_id": "patent/KR102338842B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102338842B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20180026257A1",
+      "primary_language": "en",
+      "publication_date": "2018-01-25",
+      "title": "Negative active material for rechargeable lithium battery, method of preparing same, and rechargeable lithium battery including same",
+      "patent_id": "patent/US20180026257A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20180026257A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "EP2660905B1",
+      "primary_language": "en",
+      "publication_date": "2018-11-14",
+      "title": "Positive active material for rechargeable lithium battery and rechargeable lithium battery",
+      "patent_id": "patent/EP2660905B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP2660905B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20160233501A1",
+      "primary_language": "en",
+      "publication_date": "2016-08-11",
+      "title": "Negative active material for rechargeable lithium battery and rechargeable lithium battery comprising same",
+      "patent_id": "patent/US20160233501A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20160233501A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20120244440A1",
+      "primary_language": "en",
+      "publication_date": "2012-09-27",
+      "title": "Rechargeable lithium battery",
+      "patent_id": "patent/US20120244440A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20120244440A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10074848B2",
+      "primary_language": "en",
+      "publication_date": "2018-09-11",
+      "title": "Rechargeable lithium battery with controlled particle size ratio of activated carbon to positive active material",
+      "patent_id": "patent/US10074848B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10074848B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "EP3163654B1",
+      "primary_language": "en",
+      "publication_date": "2020-02-12",
+      "title": "Rechargeable lithium battery",
+      "patent_id": "patent/EP3163654B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3163654B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US9496548B2",
+      "primary_language": "en",
+      "publication_date": "2016-11-15",
+      "title": "Negative active material for rechargeable lithium battery, method for preparing same, and rechargeable lithium battery including same",
+      "patent_id": "patent/US9496548B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9496548B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20100092702A",
+      "primary_language": "en",
+      "publication_date": "2010-08-23",
+      "title": "Positive electrode for rechargeable lithium and rechargeable lithium battery comprising same",
+      "patent_id": "patent/KR20100092702A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20100092702A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20190027739A1",
+      "primary_language": "en",
+      "publication_date": "2019-01-24",
+      "title": "Positive active material for rechargeable lithium battery and rechargeable lithium battery including same",
+      "patent_id": "patent/US20190027739A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20190027739A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR101557486B1",
+      "primary_language": "en",
+      "publication_date": "2015-10-07",
+      "title": "Lithium secondary battery",
+      "patent_id": "patent/KR101557486B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101557486B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102531687B1",
+      "primary_language": "en",
+      "publication_date": "2023-05-10",
+      "title": "Electrolyte of rechargeable lithium battery and rechargeable lithium battery including same",
+      "patent_id": "patent/KR102531687B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102531687B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20150034151A",
+      "primary_language": "en",
+      "publication_date": "2015-04-02",
+      "title": "Rechargeable lithium battery controlled particle size ratio of positive electrode active material and active carbon",
+      "patent_id": "patent/KR20150034151A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20150034151A%2Fen"
+    }
+  ],
+  "legal_events": [
+    {
+      "date": "2016-08-22",
+      "code": "AS",
+      "title": "Assignment",
+      "attributes": [
+        {
+          "label": "Owner name",
+          "value": "SAMSUNG SDI CO., LTD., KOREA, REPUBLIC OF"
+        },
+        {
+          "label": "Free format text",
+          "value": "ASSIGNMENT OF ASSIGNORS INTEREST;ASSIGNORS:AN, JUNG-WOO;HAN, JEONG-WOO;REEL/FRAME:039501/0370"
+        },
+        {
+          "label": "Effective date",
+          "value": "20160718"
+        }
+      ]
+    },
+    {
+      "date": "2019-02-06",
+      "code": "STCF",
+      "title": "Information on status: patent grant",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PATENTED CASE"
+        }
+      ]
+    },
+    {
+      "date": "2022-08-10",
+      "code": "MAFP",
+      "title": "Maintenance fee payment",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PAYMENT OF MAINTENANCE FEE, 4TH YEAR, LARGE ENTITY (ORIGINAL EVENT CODE: M1551); ENTITY STATUS OF PATENT OWNER: LARGE ENTITY"
+        },
+        {
+          "label": "Year of fee payment",
+          "value": "4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1434 @@
+{
+  "search_metadata": {
+    "id": "689465543a9206ef97b64f8a",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/8e6ea813f3739282/689465543a9206ef97b64f8a.json",
+    "created_at": "2025-08-07 08:35:32 UTC",
+    "processed_at": "2025-08-07 08:35:32 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/US20140363736A1/en",
+    "raw_html_file": "https://serpapi.com/searches/8e6ea813f3739282/689465543a9206ef97b64f8a.html",
+    "total_time_taken": 1.01
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/US20140363736A1/en"
+  },
+  "title": "Lithium secondary battery including multi-layered active material layers",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/b4/42/bf/1f653d4258f614/US20140363736A1.pdf",
+  "publication_number": "US20140363736A1",
+  "country": "United States",
+  "prior_art_keywords": [
+    "active material",
+    "material layer",
+    "secondary battery",
+    "anode",
+    "cathode"
+  ],
+  "prior_art_date": "2013-05-23",
+  "application_number": "US14/468,645",
+  "inventors": [
+    {
+      "name": "Ji Sun Kim",
+      "link": "https://patents.google.com/?inventor=Ji+Sun+Kim",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Ji+Sun+Kim"
+    },
+    {
+      "name": "Min Ho Youn",
+      "link": "https://patents.google.com/?inventor=Min+Ho+Youn",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Min+Ho+Youn"
+    },
+    {
+      "name": "Dong Seok Shin",
+      "link": "https://patents.google.com/?inventor=Dong+Seok+Shin",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Dong+Seok+Shin"
+    },
+    {
+      "name": "Hyo Seok Park",
+      "link": "https://patents.google.com/?inventor=Hyo+Seok+Park",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Hyo+Seok+Park"
+    }
+  ],
+  "assignees": [
+    "LG Energy Solution Ltd"
+  ],
+  "priority_date": "2013-05-23",
+  "filing_date": "2014-08-26",
+  "publication_date": "2014-12-11",
+  "worldwide_applications": {
+    "2014": [
+      {
+        "filing_date": "2014-05-23",
+        "country_code": "WO",
+        "application_number": "PCT/KR2014/004633",
+        "document_id": "patent/WO2014189329A1/en",
+        "legal_status_cat": "active",
+        "legal_status": "Application Filing"
+      },
+      {
+        "filing_date": "2014-05-23",
+        "country_code": "KR",
+        "application_number": "KR1020140062448A",
+        "document_id": "patent/KR101558774B1/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      },
+      {
+        "filing_date": "2014-05-23",
+        "country_code": "EP",
+        "application_number": "EP14801318.8A",
+        "document_id": "patent/EP2863457B1/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      },
+      {
+        "filing_date": "2014-05-23",
+        "country_code": "JP",
+        "application_number": "JP2015527409A",
+        "document_id": "patent/JP5997383B2/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      },
+      {
+        "filing_date": "2014-05-23",
+        "country_code": "CN",
+        "application_number": "CN201480001199.8A",
+        "document_id": "patent/CN104321912B/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      },
+      {
+        "filing_date": "2014-08-26",
+        "country_code": "US",
+        "application_number": "US14/468,645",
+        "document_id": "patent/US9318738B2/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active",
+        "this_app": true
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2014-08-26",
+      "title": "Application filed by LG Chem Ltd",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "LG Chem Ltd"
+    },
+    {
+      "date": "2014-08-28",
+      "title": "Assigned to LG CHEM, LTD.",
+      "type": "reassignment",
+      "assignee_search": "LG CHEM, LTD.",
+      "description": [
+        "ASSIGNMENT OF ASSIGNORS INTEREST (SEE DOCUMENT FOR DETAILS).",
+        "Assignors: KIM, JI SUN, PARK, HYO SEOK, SHIN, DONG SEOK, YOUN, MIN HO"
+      ]
+    },
+    {
+      "date": "2014-12-11",
+      "title": "Publication of US20140363736A1",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US20140363736A1/en"
+    },
+    {
+      "date": "2016-04-19",
+      "title": "Application granted",
+      "type": "granted",
+      "critical": true
+    },
+    {
+      "date": "2016-04-19",
+      "title": "Publication of US9318738B2",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US9318738B2/en"
+    },
+    {
+      "date": "2021-11-04",
+      "title": "Assigned to LG ENERGY SOLUTION, LTD.",
+      "type": "reassignment",
+      "assignee_search": "LG ENERGY SOLUTION, LTD.",
+      "description": [
+        "ASSIGNMENT OF ASSIGNORS INTEREST (SEE DOCUMENT FOR DETAILS).",
+        "Assignors: LG CHEM, LTD."
+      ]
+    },
+    {
+      "date": "Status",
+      "title": "Active",
+      "type": "legal-status",
+      "critical": true,
+      "current": true
+    },
+    {
+      "date": "2034-05-23",
+      "title": "Anticipated expiration",
+      "type": "legal-status",
+      "critical": true
+    }
+  ],
+  "external_links": [
+    {
+      "text": "USPTO",
+      "link": "https://appft.uspto.gov/netacgi/nph-Parser?Sect1=PTO1&Sect2=HITOFF&p=1&u=/netahtml/PTO/srchnum.html&r=1&f=G&l=50&d=PG01&s1=20140363736.PGNR."
+    },
+    {
+      "text": "USPTO PatentCenter",
+      "link": "https://patentcenter.uspto.gov/applications/14468645"
+    },
+    {
+      "text": "USPTO Assignment",
+      "link": "https://assignment.uspto.gov/patent/index.html#/patent/search/resultFilter?searchInput=20140363736"
+    },
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=US&NR=2014363736A1&KC=A1&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/US/14468645/1"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/US20140363736"
+    }
+  ],
+  "images": [
+    "https://patentimages.storage.googleapis.com/ed/89/97/e759a1396201b5/US20140363736A1-20141211-D00000.png",
+    "https://patentimages.storage.googleapis.com/5e/8d/67/1125967fa05881/US20140363736A1-20141211-D00001.png"
+  ],
+  "classifications": [
+    {
+      "code": "H01M4/366",
+      "description": "Composites as layered products",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/052",
+      "description": "Li-accumulators",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0525",
+      "description": "Rocking-chair batteries, i.e. batteries with lithium insertion or intercalation in both electrodes; Lithium-ion batteries",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/131",
+      "description": "Electrodes based on mixed oxides or hydroxides, or on mixtures of oxides or hydroxides, e.g. LiCoOx",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/133",
+      "description": "Electrodes based on carbonaceous material, e.g. graphite-intercalation compounds or CFx",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/505",
+      "description": "Selection of substances as active materials, active masses, active liquids of inorganic oxides or hydroxides of manganese of mixed oxides or hydroxides containing manganese for inserting or intercalating light metals, e.g. LiMn2O4 or LiMn2OxFy",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/525",
+      "description": "Selection of substances as active materials, active masses, active liquids of inorganic oxides or hydroxides of nickel, cobalt or iron of mixed oxides or hydroxides containing iron, cobalt or nickel for inserting or intercalating light metals, e.g. LiNiO2, LiCoO2 or LiCoOxFy",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/5825",
+      "description": "Oxygenated metallic salts or polyanionic structures, e.g. borates, phosphates, silicates, olivines",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/583",
+      "description": "Carbonaceous material, e.g. graphite-intercalation compounds or CFx",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/587",
+      "description": "Carbonaceous material, e.g. graphite-intercalation compounds or CFx for inserting or intercalating light metals",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2004/021",
+      "description": "Physical characteristics, e.g. porosity, surface area",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2220/30",
+      "description": "Batteries in portable systems, e.g. mobile phone, laptop",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/134",
+      "description": "Electrodes based on metals, Si or alloys",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/386",
+      "description": "Silicon or alloys based on silicon",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/387",
+      "description": "Tin or alloys based on tin",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02E60/10",
+      "description": "Energy storage using batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02T10/70",
+      "description": "Energy storage systems for electromobility, e.g. batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    }
+  ],
+  "abstract": "A lithium secondary battery of the present invention may simultaneously improve high output and high capacity characteristics by including a first active material layer having high output characteristics and a second active material layer having high capacity characteristics respectively on a cathode collector and an anode collector.",
+  "description_link": "https://serpapi.com/searches/689465543a9206ef97b64f8a/google_patents_details/description.html",
+  "claims": [
+    "1. A lithium secondary battery comprising:\n(1) a cathode in which a cathode collector; a first cathode active material layer including a spinel-structured lithium manganese oxide active material on at least one surface of the cathode collector; and a second cathode active material layer including a layer-structured lithium composite oxide active material on the first cathode active material layer are sequentially formed; and (2) an anode in which an anode collector; a first anode active material layer including an amorphous carbon-based active material on at least one surface of the anode collector; and a second anode active material layer including any one selected from the group consisting of a crystalline carbon-based material, transition metal oxide, a silicon (Si)-based material, and a tin (Sn)-based material, or two or more active materials thereof on the first anode active material layer are sequentially formed.",
+    "2. The lithium secondary battery of claim 1, wherein the spinel-structured lithium manganese oxide active material comprises LiMn2O4 or LiCoMn2O4.",
+    "3. The lithium secondary battery of claim 1, wherein the layer-structured lithium composite oxide active material is expressed by Chemical Formula 1 or Chemical Formula 2:\n <Chemical Formula 1>  Li[NixCoyMnzMv]O2   (where M is any one selected from the group consisting of aluminum (Al), gallium (Ga), and indium (In), or two or more elements thereof; and 0.3\u2266x<1.0, 0\u2266y, z0.5, 0\u2266v\u22660.1, and x+y+z+v=1)\n <Chemical Formula 2>\n Li (LiaMb-a-b\u2032M\u2032b\u2032)O2-cAc \n\n (where 0\u2266a\u22660.2, 0.6\u2266b\u22661, 0\u2266b\u2032\u22660.2, and 0\u2266c\u22660.2; M includes manganese (Mn), and a least one selected from the group consisting of nickel (Ni), cobalt (Co), iron (Fe), chromium (Cr), vanadium (V), copper (Cu), zinc (Zn), and titanium (Ti); M\u2032 is at least one selected from the group consisting of Al, magnesium (Mg), and boron (B); and A is at least one selected from the group consisting of phosphorous (P), fluorine (F), sulfur (S), and nitrogen (N)).",
+    "4. The lithium secondary battery of claim 1, wherein the amorphous carbon-based active material is obtained from at least one amorphous carbon precursor selected from the group consisting of hard carbon raw materials including sucrose, a phenol resin, a naphthalene resin, a polyvinyl alcohol resin, a furfuryl alcohol resin, a polyacrylonitrile resin, a polyamide resin, a furan resin, a cellulose resin, a styrene resin, a polyimide resin, an epoxy resin, or a vinyl chloride resin; and soft carbon raw materials including a coal-based pitch, a petroleum-based pitch, polyvinyl chloride, a mesophase pitch, tar, or heavy oil.",
+    "5. The lithium secondary battery of claim 1, wherein the crystalline carbon-based material comprises any one selected from natural graphite or artificial graphite, or a mixture thereof.",
+    "6. The lithium secondary battery of claim 1, wherein the transition metal oxide comprises any one selected from the group consisting of SnO2, Fe2O3, Fe3O4, NiO, CoO, Co2O3, Co3O4, Sn1-xTixO2 (x=0.1 to 0.9), Zn2SnO4, CoSnO3, CaSnO3, ZnCo2O4, Co2SnO4, Mg2SnO4, and Mn2SnO4, or a mixture of two or more thereof.",
+    "7. The lithium secondary battery of claim 1, wherein the Si-based material comprises any one selected from the group consisting of single Si; a Si\u2014C composite formed by mechanical alloying of Si and a carbonaceous material; a composite formed by mechanical alloying of Si and metal; a carbon-Si nanocomposite; Si coated with Si oxide and carbon, or Si oxide, or a mixture of two or more thereof.",
+    "8. The lithium secondary battery of claim 1, wherein a thickness ratio of the first cathode active material layer:the second cathode active material layer is in a range of 50:50 to 10:90.",
+    "9. The lithium secondary battery of claim 8, wherein the thickness ratio of the first cathode active material layer:the second cathode active material layer is in a range of 50:50 to 30:70.",
+    "10. The lithium secondary battery of claim 1, wherein a thickness ratio of the first anode active material layer:the second anode active material layer is in a range of 50:50 to 10:90.",
+    "11. The lithium secondary battery of claim 10, wherein the thickness ratio of the first anode active material layer:the second anode active material layer is in a range of 50:50 to 30:70.",
+    "12. The lithium secondary battery of claim 1, wherein a net density of the first cathode active material layer is in a range of 4.0 g/cc to 4.3 g/cc, and a net density of the second cathode active material layer is in a range of 4.5 g/cc to 4.9 g/cc.",
+    "13. The lithium secondary battery of claim 1, wherein a net density of the first anode active material layer is in a range of 1.9 g/cc to 2.15 g/cc, and a net density of the second anode active material layer is in a range of 2.15 g/cc to 2.3 g/cc.",
+    "14. The lithium secondary battery of claim 1, wherein a specific surface area of the first cathode active material layer is in a range of 0.4 m2/g to 0.5 m2/g, and a specific surface area of the second cathode active material layer is in a range of 0.5 m2/g to 0.6 m2/g.",
+    "15. The lithium secondary battery of claim 1, wherein a specific surface area of the first anode active material layer is in a range of 2 m2/g to 2.7 m2/g, and a specific surface area of the second anode active material layer is in a range of 2.8 m2/g to 3.5 m2/g.",
+    "16. The lithium secondary battery of claim 1, wherein a charge and discharge capacity of the first cathode active material layer is in a range of 100 mAh/g to 119 mAh/g, and a charge and discharge capacity of the second cathode active material layer is in a range of 120 mAh/g to 200 mAh/g.",
+    "17. The lithium secondary battery of claim 1, wherein a charge and discharge capacity of the first anode active material layer is in a range of 200 mAh/g to 310 mAh/g, and a charge and discharge capacity of the second anode active material layer is in a range of 300 mAh/g to 400 mAh/g.",
+    "18. The lithium secondary battery of claim 1, wherein the first cathode active material layer and the first anode active material layer are coated by die coating, and the second cathode active material layer and the second anode active material layer are coated by nozzle coating."
+  ],
+  "parent_applications": [
+    {
+      "application_number": "PCT/KR2014/004633",
+      "relation_type": "Continuation",
+      "representative_publication": "WO2014189329A1",
+      "primary_language": "en",
+      "priority_date": "2013-05-23",
+      "filing_date": "2014-05-23",
+      "title": "Lithium secondary battery comprising multilayered active material layer"
+    }
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "KR20130058316",
+      "filing_date": "2013-05-23"
+    },
+    {
+      "application_number": "KR10-2013-0058316",
+      "filing_date": "2013-05-23"
+    },
+    {
+      "application_number": "PCT/KR2014/004633",
+      "representative_publication": "WO2014189329A1",
+      "primary_language": "en",
+      "priority_date": "2013-05-23",
+      "filing_date": "2014-05-23",
+      "title": "Lithium secondary battery comprising multilayered active material layer"
+    }
+  ],
+  "family_id": "51933816",
+  "patent_citations": {
+    "original": [
+      {
+        "publication_number": "US20080241666A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2007-02-05",
+        "publication_date": "2008-10-02",
+        "assignee_original": "Yasunori Baba",
+        "title": "Battery unit",
+        "patent_id": "patent/US20080241666A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20080241666A1%2Fen"
+      },
+      {
+        "publication_number": "US20100261063A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2007-12-10",
+        "publication_date": "2010-10-14",
+        "assignee_original": "Sumitomo Osaka Cement Co., Ltd.",
+        "title": "Electrode material, method for producing the same, electrode and battery",
+        "patent_id": "patent/US20100261063A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20100261063A1%2Fen"
+      },
+      {
+        "publication_number": "US20120009475A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2010-03-15",
+        "publication_date": "2012-01-12",
+        "assignee_original": "Kensuke Nakura",
+        "title": "Electrode for non-aqueous electrolyte secondary battery and non-aqueous electrolyte secondary battery including the same",
+        "patent_id": "patent/US20120009475A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20120009475A1%2Fen"
+      },
+      {
+        "publication_number": "US20120251886A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-04-01",
+        "publication_date": "2012-10-04",
+        "assignee_original": "Georgia Tech Research Corporation",
+        "title": "Curved two-dimensional nanocomposites for battery electrodes",
+        "patent_id": "patent/US20120251886A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20120251886A1%2Fen"
+      },
+      {
+        "publication_number": "US20120276457A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2010-01-22",
+        "publication_date": "2012-11-01",
+        "assignee_original": "Toyota Jidosha Kabushiki Kaisha",
+        "title": "Negative electrode structure for aqueous electrolyte batteries and aqueous electrolyte battery comprising the negative electrode structure",
+        "patent_id": "patent/US20120276457A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20120276457A1%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "JPH08153514A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1994-11-28",
+        "publication_date": "1996-06-11",
+        "assignee_original": "Ricoh Co Ltd",
+        "title": "Film-shaped negative electrode for nonaqueous electrolyte secondary battery, and nonaqueous electrolyte secondary battery using same",
+        "patent_id": "patent/JPH08153514A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPH08153514A%2Fen"
+      },
+      {
+        "publication_number": "US5744258A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1996-12-23",
+        "publication_date": "1998-04-28",
+        "assignee_original": "Motorola,Inc.",
+        "title": "High power, high energy, hybrid electrode and electrical energy storage device made therefrom",
+        "patent_id": "patent/US5744258A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS5744258A%2Fen"
+      },
+      {
+        "publication_number": "JPH11126602A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1997-08-19",
+        "publication_date": "1999-05-11",
+        "assignee_original": "Nippei Toyama Corp",
+        "title": "Forming method for electrode element of secondary battery and its device",
+        "patent_id": "patent/JPH11126602A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPH11126602A%2Fen"
+      },
+      {
+        "publication_number": "JP4997674B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2001-09-03",
+        "publication_date": "2012-08-08",
+        "assignee_original": "\u65e5\u672c\u96fb\u6c17\u682a\u5f0f\u4f1a\u793e",
+        "title": "Negative electrode for secondary battery and secondary battery",
+        "patent_id": "patent/JP4997674B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4997674B2%2Fen"
+      },
+      {
+        "publication_number": "KR100440487B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2001-12-17",
+        "publication_date": "2004-07-14",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc5d8\uc9c0\ud654\ud559",
+        "title": "Positive active plate for rechargeable lithium battery and rechargeable lithium battery comprising thereof",
+        "patent_id": "patent/KR100440487B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR100440487B1%2Fen"
+      },
+      {
+        "publication_number": "JP4458232B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2003-09-11",
+        "publication_date": "2010-04-28",
+        "assignee_original": "\u65e5\u672c\u96fb\u6c17\u682a\u5f0f\u4f1a\u793e",
+        "title": "Positive electrode for lithium ion secondary battery and lithium ion secondary battery",
+        "patent_id": "patent/JP4458232B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4458232B2%2Fen"
+      },
+      {
+        "publication_number": "JP4988169B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2005-05-16",
+        "publication_date": "2012-08-01",
+        "assignee_original": "\u65e5\u7acb\u30de\u30af\u30bb\u30eb\u30a8\u30ca\u30b8\u30fc\u682a\u5f0f\u4f1a\u793e",
+        "title": "Lithium secondary battery",
+        "patent_id": "patent/JP4988169B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4988169B2%2Fen"
+      },
+      {
+        "publication_number": "JP5156406B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2007-01-18",
+        "publication_date": "2013-03-06",
+        "assignee_original": "\u65e5\u7acb\u30de\u30af\u30bb\u30eb\u30a8\u30ca\u30b8\u30fc\u682a\u5f0f\u4f1a\u793e",
+        "title": "Positive electrode for lithium secondary battery, method for producing the same, and lithium secondary battery",
+        "patent_id": "patent/JP5156406B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5156406B2%2Fen"
+      },
+      {
+        "publication_number": "JP5246747B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2008-02-18",
+        "publication_date": "2013-07-24",
+        "assignee_original": "\uff2e\uff45\uff43\u30a8\u30ca\u30b8\u30fc\u30c7\u30d0\u30a4\u30b9\u682a\u5f0f\u4f1a\u793e",
+        "title": "Negative electrode for lithium ion secondary battery and lithium ion secondary battery using the same",
+        "patent_id": "patent/JP5246747B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5246747B2%2Fen"
+      },
+      {
+        "publication_number": "JP2010015942A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2008-07-07",
+        "publication_date": "2010-01-21",
+        "assignee_original": "Sumitomo Electric Ind Ltd",
+        "title": "Positive electrode member and lithium battery",
+        "patent_id": "patent/JP2010015942A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2010015942A%2Fen"
+      },
+      {
+        "publication_number": "JP5232631B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2008-12-25",
+        "publication_date": "2013-07-10",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u6771\u829d",
+        "title": "Non-aqueous electrolyte battery",
+        "patent_id": "patent/JP5232631B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5232631B2%2Fen"
+      },
+      {
+        "publication_number": "JP5670105B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-09-29",
+        "publication_date": "2015-02-18",
+        "assignee_original": "\u65e5\u672c\u788d\u5b50\u682a\u5f0f\u4f1a\u793e",
+        "title": "Positive electrode active material and lithium secondary battery",
+        "patent_id": "patent/JP5670105B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5670105B2%2Fen"
+      },
+      {
+        "publication_number": "KR101202334B1",
+        "primary_language": "en",
+        "priority_date": "2010-07-20",
+        "publication_date": "2012-11-16",
+        "assignee_original": "\uc0bc\uc131\uc5d0\uc2a4\ub514\uc544\uc774 \uc8fc\uc2dd\ud68c\uc0ac",
+        "title": "Positive electrode and Lithium battery comprising the same",
+        "patent_id": "patent/KR101202334B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101202334B1%2Fen"
+      },
+      {
+        "publication_number": "KR101228115B1",
+        "primary_language": "en",
+        "priority_date": "2010-10-01",
+        "publication_date": "2013-02-01",
+        "assignee_original": "\ud55c\uc591\ub300\ud559\uad50 \uc0b0\ud559\ud611\ub825\ub2e8",
+        "title": "Cathode, preparation method thereof, and lithium battery containing the same",
+        "patent_id": "patent/KR101228115B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101228115B1%2Fen"
+      },
+      {
+        "publication_number": "KR101300107B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2010-10-19",
+        "publication_date": "2013-08-30",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc5d8\uc9c0\ud654\ud559",
+        "title": "Negative electrode for secondary battery, method for preparing thereof and secondary battery comprising the same",
+        "patent_id": "patent/KR101300107B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101300107B1%2Fen"
+      },
+      {
+        "publication_number": "KR101850764B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-03-30",
+        "publication_date": "2018-05-30",
+        "assignee_original": "\uc0bc\uc131\uc804\uc790\uc8fc\uc2dd\ud68c\uc0ac",
+        "title": "Electrolyte solution for seconndary lithium battery and secondary lithium battery using the same",
+        "patent_id": "patent/KR101850764B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101850764B1%2Fen"
+      },
+      {
+        "publication_number": "JP2014517459A",
+        "primary_language": "en",
+        "priority_date": "2011-05-23",
+        "publication_date": "2014-07-17",
+        "assignee_original": "\u30a8\u30eb\u30b8\u30fc  \u30b1\u30e0\uff0e  \u30a8\u30eb\u30c6\u30a3\u30fc\u30c7\u30a3\uff0e",
+        "title": "High energy density lithium secondary battery with improved energy density characteristics",
+        "patent_id": "patent/JP2014517459A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2014517459A%2Fen"
+      },
+      {
+        "publication_number": "EP2693537B1",
+        "primary_language": "en",
+        "priority_date": "2011-05-23",
+        "publication_date": "2017-12-06",
+        "assignee_original": "LG Chem, Ltd.",
+        "title": "High energy density lithium secondary battery having enhanced energy density characteristic",
+        "patent_id": "patent/EP2693537B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP2693537B1%2Fen"
+      },
+      {
+        "publication_number": "EP2720302B1",
+        "primary_language": "en",
+        "priority_date": "2011-07-13",
+        "publication_date": "2016-04-06",
+        "assignee_original": "LG Chem, Ltd.",
+        "title": "High-energy lithium secondary battery having improved energy density characteristics",
+        "patent_id": "patent/EP2720302B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP2720302B1%2Fen"
+      },
+      {
+        "publication_number": "US9385397B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-08-19",
+        "publication_date": "2016-07-05",
+        "assignee_original": "Nanotek Instruments, Inc.",
+        "title": "Prelithiated current collector and secondary lithium cells containing same",
+        "patent_id": "patent/US9385397B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9385397B2%2Fen"
+      }
+    ]
+  },
+  "non_patent_citations": [
+    {
+      "title": "machine translation of KR 1020120040430, retrieved from on 9/26/2015.",
+      "examiner_cited": "*"
+    }
+  ],
+  "cited_by": {
+    "original": [
+      {
+        "publication_number": "US20170256788A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2014-09-11",
+        "publication_date": "2017-09-07",
+        "assignee_original": "Toyota Jidosha Kabushiki Kaisha",
+        "title": "Nonaqueous electrolyte secondary battery",
+        "patent_id": "patent/US20170256788A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20170256788A1%2Fen"
+      },
+      {
+        "publication_number": "US20170288231A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-03-29",
+        "publication_date": "2017-10-05",
+        "assignee_original": "Lg Chem, Ltd.",
+        "title": "Method for manufacturing of slurry for negative electrode",
+        "patent_id": "patent/US20170288231A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20170288231A1%2Fen"
+      },
+      {
+        "publication_number": "EP3309871A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-10-14",
+        "publication_date": "2018-04-18",
+        "assignee_original": "Samsung Electronics Co., Ltd.",
+        "title": "Electrode assembly, lithium ion battery and electronic device including the same",
+        "patent_id": "patent/EP3309871A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3309871A1%2Fen"
+      },
+      {
+        "publication_number": "CN108701810A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-10-12",
+        "publication_date": "2018-10-23",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793eLg\u5316\u5b66",
+        "title": "Multilayer negative electrode having different binder contents and different active material particle diameters in each layer and lithium secondary battery comprising the multilayer negative electrode",
+        "patent_id": "patent/CN108701810A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN108701810A%2Fen"
+      },
+      {
+        "publication_number": "US10170753B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-01-20",
+        "publication_date": "2019-01-01",
+        "assignee_original": "Shenzhen Btr New Energy Materials Inc.",
+        "title": "Nano-silicon composite negative electrode material used for lithium ion battery, process for preparing the same and lithium ion battery",
+        "patent_id": "patent/US10170753B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10170753B2%2Fen"
+      },
+      {
+        "publication_number": "US10454096B2",
+        "primary_language": "en",
+        "priority_date": "2016-08-26",
+        "publication_date": "2019-10-22",
+        "assignee_original": "Lg Chem, Ltd.",
+        "title": "Negative electrode for lithium secondary battery and lithium secondary battery comprising the same",
+        "patent_id": "patent/US10454096B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10454096B2%2Fen"
+      },
+      {
+        "publication_number": "US10686215B2",
+        "primary_language": "en",
+        "priority_date": "2016-11-23",
+        "publication_date": "2020-06-16",
+        "assignee_original": "Lg Chem, Ltd.",
+        "title": "Positive electrode for secondary battery, and lithium secondary battery including same",
+        "patent_id": "patent/US10686215B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10686215B2%2Fen"
+      },
+      {
+        "publication_number": "US11245106B2",
+        "primary_language": "en",
+        "priority_date": "2018-04-12",
+        "publication_date": "2022-02-08",
+        "assignee_original": "Samsung Sdi Co., Ltd.",
+        "title": "Electrode assembly and rechargeable battery including same",
+        "patent_id": "patent/US11245106B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11245106B2%2Fen"
+      },
+      {
+        "publication_number": "US11258060B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-10-31",
+        "publication_date": "2022-02-22",
+        "assignee_original": "Contemporary Amperex Technology Co., Limited",
+        "title": "Negative electrode plate, secondary battery, battery module, battery pack, and apparatus",
+        "patent_id": "patent/US11258060B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11258060B2%2Fen"
+      },
+      {
+        "publication_number": "US11258056B2",
+        "primary_language": "en",
+        "priority_date": "2017-11-06",
+        "publication_date": "2022-02-22",
+        "assignee_original": "Lg Energy Solution, Ltd.",
+        "title": "Positive electrode material, positive electrode, and lithium secondary battery which include spinel-structured lithium manganese-based positive electrode active material",
+        "patent_id": "patent/US11258056B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11258056B2%2Fen"
+      },
+      {
+        "publication_number": "US20220059832A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-12-10",
+        "publication_date": "2022-02-24",
+        "assignee_original": "Lg Chem, Ltd.",
+        "title": "Positive Electrode Material for Lithium Secondary Battery, and Positive Electrode and Lithium Secondary Battery Including Same",
+        "patent_id": "patent/US20220059832A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20220059832A1%2Fen"
+      },
+      {
+        "publication_number": "US11283062B2",
+        "primary_language": "en",
+        "priority_date": "2017-08-18",
+        "publication_date": "2022-03-22",
+        "assignee_original": "Lg Energy Solution, Ltd.",
+        "title": "Negative electrode for lithium secondary battery and lithium secondary battery comprising same",
+        "patent_id": "patent/US11283062B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11283062B2%2Fen"
+      },
+      {
+        "publication_number": "EP3993105A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-10-29",
+        "publication_date": "2022-05-04",
+        "assignee_original": "SK Innovation Co., Ltd.",
+        "title": "Negative electrode for secondary battery, and secondary battery including same",
+        "patent_id": "patent/EP3993105A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3993105A1%2Fen"
+      },
+      {
+        "publication_number": "CN114497434A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2022-01-13",
+        "publication_date": "2022-05-13",
+        "assignee_original": "\u91cd\u5e86\u5e02\u7d2b\u5efa\u65b0\u80fd\u6e90\u6709\u9650\u516c\u53f8",
+        "title": "Battery pole piece, lithium battery and production process",
+        "patent_id": "patent/CN114497434A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN114497434A%2Fen"
+      },
+      {
+        "publication_number": "US11374212B2",
+        "primary_language": "en",
+        "priority_date": "2017-06-27",
+        "publication_date": "2022-06-28",
+        "assignee_original": "Lg Energy Solution, Ltd.",
+        "title": "Multilayer positive electrode for lithium secondary battery and method for manufacturing the same",
+        "patent_id": "patent/US11374212B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11374212B2%2Fen"
+      },
+      {
+        "publication_number": "US11495780B2",
+        "primary_language": "en",
+        "priority_date": "2016-07-18",
+        "publication_date": "2022-11-08",
+        "assignee_original": "Lg Energy Solution, Ltd.",
+        "title": "Method of preparing electrode for lithium secondary battery and electrode for lithium secondary battery prepared thereby",
+        "patent_id": "patent/US11495780B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11495780B2%2Fen"
+      },
+      {
+        "publication_number": "US11563205B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-11-30",
+        "publication_date": "2023-01-24",
+        "assignee_original": "Lg Energy Solution, Ltd.",
+        "title": "Multilayer electrode and method of manufacturing same",
+        "patent_id": "patent/US11563205B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11563205B2%2Fen"
+      },
+      {
+        "publication_number": "US11569501B2",
+        "primary_language": "en",
+        "priority_date": "2017-09-19",
+        "publication_date": "2023-01-31",
+        "assignee_original": "Lg Energy Solution, Ltd.",
+        "title": "Positive electrode for secondary battery and secondary battery including the same",
+        "patent_id": "patent/US11569501B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11569501B2%2Fen"
+      },
+      {
+        "publication_number": "US20230118096A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-06-08",
+        "publication_date": "2023-04-20",
+        "assignee_original": "Ningde Amperex Technology Limited",
+        "title": "Positive active material and electrochemical device containing same",
+        "patent_id": "patent/US20230118096A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20230118096A1%2Fen"
+      },
+      {
+        "publication_number": "CN116636050A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-09-08",
+        "publication_date": "2023-08-22",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Negative electrode sheet and secondary battery, battery pack, battery module and electrical device",
+        "patent_id": "patent/CN116636050A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN116636050A%2Fen"
+      },
+      {
+        "publication_number": "US11837718B2",
+        "primary_language": "en",
+        "priority_date": "2017-10-16",
+        "publication_date": "2023-12-05",
+        "assignee_original": "Lg Energy Solution, Ltd.",
+        "title": "Negative electrode for lithium secondary battery and lithium secondary battery comprising the same",
+        "patent_id": "patent/US11837718B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11837718B2%2Fen"
+      },
+      {
+        "publication_number": "US11990278B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-11-02",
+        "publication_date": "2024-05-21",
+        "assignee_original": "Tesla, Inc.",
+        "title": "Compositions and methods for multilayer electrode films",
+        "patent_id": "patent/US11990278B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11990278B2%2Fen"
+      },
+      {
+        "publication_number": "US12002949B2",
+        "primary_language": "en",
+        "priority_date": "2017-12-01",
+        "publication_date": "2024-06-04",
+        "assignee_original": "Lg Energy Solution, Ltd.",
+        "title": "Negative electrode and secondary battery including the same",
+        "patent_id": "patent/US12002949B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS12002949B2%2Fen"
+      },
+      {
+        "publication_number": "EP4485571A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2023-06-27",
+        "publication_date": "2025-01-01",
+        "assignee_original": "SK On Co., Ltd.",
+        "title": "Lithium secondary battery",
+        "patent_id": "patent/EP4485571A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP4485571A1%2Fen"
+      },
+      {
+        "publication_number": "US12237496B2",
+        "primary_language": "en",
+        "priority_date": "2019-04-24",
+        "publication_date": "2025-02-25",
+        "assignee_original": "Samsung Sdi Co., Ltd.",
+        "title": "Negative electrode for lithium secondary battery and lithium secondary battery comprising same",
+        "patent_id": "patent/US12237496B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS12237496B2%2Fen"
+      },
+      {
+        "publication_number": "US12266788B2",
+        "primary_language": "en",
+        "priority_date": "2019-05-24",
+        "publication_date": "2025-04-01",
+        "assignee_original": "Samsung Sdi Co., Ltd.",
+        "title": "Cathode for lithium secondary battery, manufacturing method therefor, and lithium secondary battery comprising same",
+        "patent_id": "patent/US12266788B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS12266788B2%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "WO2016152860A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-03-24",
+        "publication_date": "2016-09-29",
+        "assignee_original": "\u65e5\u672c\u96fb\u6c17\u682a\u5f0f\u4f1a\u793e",
+        "title": "Lithium ion secondary battery and method for manufacturing same",
+        "patent_id": "patent/WO2016152860A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2016152860A1%2Fen"
+      },
+      {
+        "publication_number": "JP6815902B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-03-07",
+        "publication_date": "2021-01-20",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u30a8\u30f3\u30d3\u30b8\u30e7\u30f3\uff21\uff45\uff53\uff43\u30b8\u30e3\u30d1\u30f3",
+        "title": "Positive electrode for lithium ion secondary battery and battery using it",
+        "patent_id": "patent/JP6815902B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6815902B2%2Fen"
+      },
+      {
+        "publication_number": "JP6859864B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-03-08",
+        "publication_date": "2021-04-14",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u30ea\u30b3\u30fc",
+        "title": "Positive electrode, electrode element, non-aqueous electrolyte storage element",
+        "patent_id": "patent/JP6859864B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6859864B2%2Fen"
+      },
+      {
+        "publication_number": "KR102742867B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-11-24",
+        "publication_date": "2024-12-16",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc5d8\uc9c0\uc5d0\ub108\uc9c0\uc194\ub8e8\uc158",
+        "title": "Negative electrode for lithium secondary battery and preparing method therof",
+        "patent_id": "patent/KR102742867B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102742867B1%2Fen"
+      },
+      {
+        "publication_number": "EP3796453B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-05-17",
+        "publication_date": "2022-11-09",
+        "assignee_original": "Honda Motor Co., Ltd.",
+        "title": "Lithium ion secondary battery",
+        "patent_id": "patent/EP3796453B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3796453B1%2Fen"
+      },
+      {
+        "publication_number": "CN110828826A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-08-08",
+        "publication_date": "2020-02-21",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Electrode plate and secondary battery",
+        "patent_id": "patent/CN110828826A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110828826A%2Fen"
+      },
+      {
+        "publication_number": "CN109119619B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-09-06",
+        "publication_date": "2019-11-19",
+        "assignee_original": "\u6c5f\u897f\u8fea\u6bd4\u79d1\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "A kind of preparation method of the lithium ion cell positive of high rate capability",
+        "patent_id": "patent/CN109119619B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109119619B%2Fen"
+      },
+      {
+        "publication_number": "CN113328099B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-10-31",
+        "publication_date": "2022-07-19",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "A kind of negative pole piece and secondary battery",
+        "patent_id": "patent/CN113328099B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN113328099B%2Fen"
+      },
+      {
+        "publication_number": "CN109830381B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-04-04",
+        "publication_date": "2021-01-19",
+        "assignee_original": "\u5170\u5dde\u7406\u5de5\u5927\u5b66",
+        "title": "Preparation method of MXene/MoS2 composites for supercapacitor electrodes",
+        "patent_id": "patent/CN109830381B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109830381B%2Fen"
+      },
+      {
+        "publication_number": "US11404698B2",
+        "primary_language": "en",
+        "priority_date": "2019-10-30",
+        "publication_date": "2022-08-02",
+        "assignee_original": "GM Global Technology Operations LLC",
+        "title": "Liquid metal interfacial layers for solid electrolytes and methods thereof",
+        "patent_id": "patent/US11404698B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11404698B2%2Fen"
+      },
+      {
+        "publication_number": "HUE063076T2",
+        "primary_language": "en",
+        "priority_date": "2019-11-11",
+        "publication_date": "2023-12-28",
+        "assignee_original": "Lg Energy Solution Ltd",
+        "title": "An anode containing parallel current collectors and a secondary element containing such an anode",
+        "patent_id": "patent/HUE063076T2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FHUE063076T2%2Fen"
+      },
+      {
+        "publication_number": "US11735725B2",
+        "primary_language": "en",
+        "priority_date": "2019-11-27",
+        "publication_date": "2023-08-22",
+        "assignee_original": "GM Global Technology Operations LLC",
+        "title": "Ceramic coating for lithium or sodium metal electrodes",
+        "patent_id": "patent/US11735725B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11735725B2%2Fen"
+      },
+      {
+        "publication_number": "US20230104184A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-12-20",
+        "publication_date": "2023-04-06",
+        "assignee_original": "Lg Energy Solution, Ltd.",
+        "title": "Positive Electrode for Lithium Secondary Battery and Lithium Secondary Battery Including the Positive Electrode",
+        "patent_id": "patent/US20230104184A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20230104184A1%2Fen"
+      },
+      {
+        "publication_number": "CN111081975B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-12-30",
+        "publication_date": "2021-11-05",
+        "assignee_original": "\u56fd\u8054\u6c7d\u8f66\u52a8\u529b\u7535\u6c60\u7814\u7a76\u9662\u6709\u9650\u8d23\u4efb\u516c\u53f8",
+        "title": "A kind of battery pole piece and its preparation method and battery containing the pole piece",
+        "patent_id": "patent/CN111081975B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111081975B%2Fen"
+      },
+      {
+        "publication_number": "KR102738165B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-04-03",
+        "publication_date": "2024-12-05",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc5d8\uc9c0\uc5d0\ub108\uc9c0\uc194\ub8e8\uc158",
+        "title": "Anode for lithium secondary battery and secondary battery including the same",
+        "patent_id": "patent/KR102738165B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102738165B1%2Fen"
+      },
+      {
+        "publication_number": "CN112018327B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-09-21",
+        "publication_date": "2021-10-15",
+        "assignee_original": "\u73e0\u6d77\u51a0\u5b87\u7535\u6c60\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Negative plate, preparation method and battery",
+        "patent_id": "patent/CN112018327B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN112018327B%2Fen"
+      },
+      {
+        "publication_number": "KR102570427B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-03-25",
+        "publication_date": "2023-08-24",
+        "assignee_original": "\uc5d0\uc2a4\ucf00\uc774\uc628 \uc8fc\uc2dd\ud68c\uc0ac",
+        "title": "Anode for secondary battery and lithium secondary battery including the same",
+        "patent_id": "patent/KR102570427B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102570427B1%2Fen"
+      },
+      {
+        "publication_number": "CN114551980B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2022-02-28",
+        "publication_date": "2024-08-20",
+        "assignee_original": "\u5b81\u5fb7\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Electrochemical device and electronic device",
+        "patent_id": "patent/CN114551980B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN114551980B%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "US9318738B2",
+      "primary_language": "en",
+      "publication_date": "2016-04-19",
+      "title": "Lithium secondary battery including multi-layered active material layers",
+      "patent_id": "patent/US9318738B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9318738B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US11799081B2",
+      "primary_language": "en",
+      "publication_date": "2023-10-24",
+      "title": "Positive electrode material for lithium secondary battery, positive electrode including same, and lithium secondary battery",
+      "patent_id": "patent/US11799081B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11799081B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US11837718B2",
+      "primary_language": "en",
+      "publication_date": "2023-12-05",
+      "title": "Negative electrode for lithium secondary battery and lithium secondary battery comprising the same",
+      "patent_id": "patent/US11837718B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11837718B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10608247B2",
+      "primary_language": "en",
+      "publication_date": "2020-03-31",
+      "title": "Negative electrode for secondary battery, method of fabricating the same and secondary battery including the same",
+      "patent_id": "patent/US10608247B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10608247B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102335314B1",
+      "primary_language": "en",
+      "publication_date": "2021-12-06",
+      "title": "Negative electrode for lithium secondary battery, and lithium secondary battery comprising the same",
+      "patent_id": "patent/KR102335314B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102335314B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "TWI458154B",
+      "primary_language": "en",
+      "publication_date": "2014-10-21",
+      "title": "Lithium secondary battery",
+      "patent_id": "patent/TWI458154B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FTWI458154B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP7282925B2",
+      "primary_language": "en",
+      "publication_date": "2023-05-29",
+      "title": "Positive electrode for lithium secondary battery, manufacturing method thereof, and lithium secondary battery including the same",
+      "patent_id": "patent/JP7282925B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP7282925B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20220093912A1",
+      "primary_language": "en",
+      "publication_date": "2022-03-24",
+      "title": "Method Of Preparing Positive Electrode For Secondary Battery, Positive Electrode For Secondary Battery Prepared Thereby, And Lithium Secondary Battery Including The Positive Electrode",
+      "patent_id": "patent/US20220093912A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20220093912A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10263248B2",
+      "primary_language": "en",
+      "publication_date": "2019-04-16",
+      "title": "Lithium secondary battery",
+      "patent_id": "patent/US10263248B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10263248B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20220255150A1",
+      "primary_language": "en",
+      "publication_date": "2022-08-11",
+      "title": "Method of manufacturing secondary battery",
+      "patent_id": "patent/US20220255150A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20220255150A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20160005555A",
+      "primary_language": "en",
+      "publication_date": "2016-01-15",
+      "title": "Lithium battery",
+      "patent_id": "patent/KR20160005555A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20160005555A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10604410B2",
+      "primary_language": "en",
+      "publication_date": "2020-03-31",
+      "title": "Negative electrode active material for lithium secondary battery and method of preparing the same",
+      "patent_id": "patent/US10604410B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10604410B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US12107263B2",
+      "primary_language": "en",
+      "publication_date": "2024-10-01",
+      "title": "Negative electrode including first negative electrode active material layer and second negative electrode active material layer having polymer coating layer on a surface of the second negative electrode active material and lithium, method of producing the same and lithium secondary battery including the same",
+      "patent_id": "patent/US12107263B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS12107263B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20200047273A",
+      "primary_language": "en",
+      "publication_date": "2020-05-07",
+      "title": "Binder for lithium secondary, negative electrode of lithium secondary battery and lithium secondary battery comprising the same",
+      "patent_id": "patent/KR20200047273A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20200047273A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20200018148A",
+      "primary_language": "en",
+      "publication_date": "2020-02-19",
+      "title": "Anode For Lithium Secondary Battery, Method Of Making The Same and Lithium Secondary Battery comprising the Same",
+      "patent_id": "patent/KR20200018148A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20200018148A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2020080245A1",
+      "primary_language": "en",
+      "publication_date": "2020-04-23",
+      "title": "Negative electrode for lithium ion secondary battery, and lithium ion secondary battery",
+      "patent_id": "patent/WO2020080245A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2020080245A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US11476465B2",
+      "primary_language": "en",
+      "publication_date": "2022-10-18",
+      "title": "Anode active material and preparation method therefor",
+      "patent_id": "patent/US11476465B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11476465B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20170135425A",
+      "primary_language": "en",
+      "publication_date": "2017-12-08",
+      "title": "Electrode for lithium secondary battery and lithium secondary battery comprising the same",
+      "patent_id": "patent/KR20170135425A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20170135425A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10431813B2",
+      "primary_language": "en",
+      "publication_date": "2019-10-01",
+      "title": "Carbon-silicon composite structure and method of preparing the same",
+      "patent_id": "patent/US10431813B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10431813B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20210057610A",
+      "primary_language": "en",
+      "publication_date": "2021-05-21",
+      "title": "secondary battery",
+      "patent_id": "patent/KR20210057610A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20210057610A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20230187642A1",
+      "primary_language": "en",
+      "publication_date": "2023-06-15",
+      "title": "Cathode for lithium secondary battery, and lithium secondary battery",
+      "patent_id": "patent/US20230187642A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20230187642A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20190057979A",
+      "primary_language": "en",
+      "publication_date": "2019-05-29",
+      "title": "positive electrode active material composition, positive electrode prepared using the same, and a secondary battery employing the same",
+      "patent_id": "patent/KR20190057979A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20190057979A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20170111744A",
+      "primary_language": "en",
+      "publication_date": "2017-10-12",
+      "title": "Negative electrode active material for lithium secondary battery and lithium secondary battery comprising the same",
+      "patent_id": "patent/KR20170111744A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20170111744A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20250087689A1",
+      "primary_language": "en",
+      "publication_date": "2025-03-13",
+      "title": "Method for preparing negative electrode active material, and negative electrode and secondary battery",
+      "patent_id": "patent/US20250087689A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20250087689A1%2Fen"
+    }
+  ],
+  "legal_events": [
+    {
+      "date": "2014-08-28",
+      "code": "AS",
+      "title": "Assignment",
+      "attributes": [
+        {
+          "label": "Owner name",
+          "value": "LG CHEM, LTD., KOREA, REPUBLIC OF"
+        },
+        {
+          "label": "Free format text",
+          "value": "ASSIGNMENT OF ASSIGNORS INTEREST;ASSIGNORS:KIM, JI SUN;YOUN, MIN HO;SHIN, DONG SEOK;AND OTHERS;REEL/FRAME:033630/0267"
+        },
+        {
+          "label": "Effective date",
+          "value": "20140825"
+        }
+      ]
+    },
+    {
+      "date": "2015-12-07",
+      "code": "FEPP",
+      "title": "Fee payment procedure",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PAYOR NUMBER ASSIGNED (ORIGINAL EVENT CODE: ASPN); ENTITY STATUS OF PATENT OWNER: LARGE ENTITY"
+        }
+      ]
+    },
+    {
+      "date": "2016-03-30",
+      "code": "STCF",
+      "title": "Information on status: patent grant",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PATENTED CASE"
+        }
+      ]
+    },
+    {
+      "date": "2019-09-23",
+      "code": "MAFP",
+      "title": "Maintenance fee payment",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PAYMENT OF MAINTENANCE FEE, 4TH YEAR, LARGE ENTITY (ORIGINAL EVENT CODE: M1551); ENTITY STATUS OF PATENT OWNER: LARGE ENTITY"
+        },
+        {
+          "label": "Year of fee payment",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "date": "2021-11-04",
+      "code": "AS",
+      "title": "Assignment",
+      "attributes": [
+        {
+          "label": "Owner name",
+          "value": "LG ENERGY SOLUTION, LTD., KOREA, REPUBLIC OF"
+        },
+        {
+          "label": "Free format text",
+          "value": "ASSIGNMENT OF ASSIGNORS INTEREST;ASSIGNOR:LG CHEM, LTD.;REEL/FRAME:058295/0068"
+        },
+        {
+          "label": "Effective date",
+          "value": "20211027"
+        }
+      ]
+    },
+    {
+      "date": "2023-09-25",
+      "code": "MAFP",
+      "title": "Maintenance fee payment",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PAYMENT OF MAINTENANCE FEE, 8TH YEAR, LARGE ENTITY (ORIGINAL EVENT CODE: M1552); ENTITY STATUS OF PATENT OWNER: LARGE ENTITY"
+        },
+        {
+          "label": "Year of fee payment",
+          "value": "8"
+        }
+      ]
+    }
+  ]
+}

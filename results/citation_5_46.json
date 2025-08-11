@@ -1,0 +1,832 @@
+{
+  "search_metadata": {
+    "id": "6894652712481565832d44ba",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/dc8ec86338cdc5df/6894652712481565832d44ba.json",
+    "created_at": "2025-08-07 08:34:47 UTC",
+    "processed_at": "2025-08-07 08:34:47 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/US20170077549A1/en",
+    "raw_html_file": "https://serpapi.com/searches/dc8ec86338cdc5df/6894652712481565832d44ba.html",
+    "total_time_taken": 0.99
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/US20170077549A1/en"
+  },
+  "title": "Electrolyte for secondary battery and secondary battery including the same",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/f6/ab/66/a4fc1e548616ce/US20170077549A1.pdf",
+  "publication_number": "US20170077549A1",
+  "country": "United States",
+  "prior_art_keywords": [
+    "group",
+    "substituted",
+    "unsubstituted",
+    "electrolyte",
+    "combination"
+  ],
+  "prior_art_date": "2015-09-15",
+  "application_number": "US15/168,465",
+  "inventors": [
+    {
+      "name": "Insun Park",
+      "link": "https://patents.google.com/?inventor=Insun+Park",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Insun+Park"
+    },
+    {
+      "name": "Hosang PARK",
+      "link": "https://patents.google.com/?inventor=Hosang+PARK",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Hosang+PARK"
+    },
+    {
+      "name": "Jinah Seo",
+      "link": "https://patents.google.com/?inventor=Jinah+Seo",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Jinah+Seo"
+    },
+    {
+      "name": "Yoonsok KANG",
+      "link": "https://patents.google.com/?inventor=Yoonsok+KANG",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Yoonsok+KANG"
+    },
+    {
+      "name": "Dongyoung Kim",
+      "link": "https://patents.google.com/?inventor=Dongyoung+Kim",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Dongyoung+Kim"
+    },
+    {
+      "name": "Minsik Park",
+      "link": "https://patents.google.com/?inventor=Minsik+Park",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Minsik+Park"
+    }
+  ],
+  "assignees": [
+    "Samsung Electronics Co Ltd",
+    "Samsung SDI Co Ltd"
+  ],
+  "priority_date": "2015-09-15",
+  "filing_date": "2016-05-31",
+  "publication_date": "2017-03-16",
+  "worldwide_applications": {
+    "2015": [
+      {
+        "filing_date": "2015-09-15",
+        "country_code": "KR",
+        "application_number": "KR1020150130601A",
+        "document_id": "patent/KR102587533B1/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      }
+    ],
+    "2016": [
+      {
+        "filing_date": "2016-05-31",
+        "country_code": "US",
+        "application_number": "US15/168,465",
+        "document_id": "patent/US9905884B2/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active",
+        "this_app": true
+      },
+      {
+        "filing_date": "2016-07-26",
+        "country_code": "EP",
+        "application_number": "EP16181298.7A",
+        "document_id": "patent/EP3145020B1/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      },
+      {
+        "filing_date": "2016-09-13",
+        "country_code": "JP",
+        "application_number": "JP2016178334A",
+        "document_id": "patent/JP6966188B2/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2016-05-31",
+      "title": "Application filed by Samsung Electronics Co Ltd, Samsung SDI Co Ltd",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "Samsung Electronics Co Ltd"
+    },
+    {
+      "date": "2016-05-31",
+      "title": "Assigned to SAMSUNG SDI CO., LTD., SAMSUNG ELECTRONICS CO., LTD.",
+      "type": "reassignment",
+      "assignee_search": "SAMSUNG SDI CO., LTD.",
+      "description": [
+        "ASSIGNMENT OF ASSIGNORS INTEREST (SEE DOCUMENT FOR DETAILS).",
+        "Assignors: KANG, YOONSOK, KIM, DONGYOUNG, PARK, HOSANG, PARK, INSUN, PARK, Minsik, SEO, JINAH"
+      ]
+    },
+    {
+      "date": "2017-03-16",
+      "title": "Publication of US20170077549A1",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US20170077549A1/en"
+    },
+    {
+      "date": "2018-02-27",
+      "title": "Application granted",
+      "type": "granted",
+      "critical": true
+    },
+    {
+      "date": "2018-02-27",
+      "title": "Publication of US9905884B2",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US9905884B2/en"
+    },
+    {
+      "date": "2019-12-18",
+      "title": "Assigned to SAMSUNG ELECTRONICS CO., LTD., SAMSUNG SDI CO., LTD.",
+      "type": "reassignment",
+      "assignee_search": "SAMSUNG ELECTRONICS CO., LTD.",
+      "description": [
+        "ASSIGNMENT OF ASSIGNORS INTEREST (SEE DOCUMENT FOR DETAILS).",
+        "Assignors: SAMSUNG ELECTRONICS CO., LTD., SAMSUNG SDI CO., LTD."
+      ]
+    },
+    {
+      "date": "Status",
+      "title": "Active",
+      "type": "legal-status",
+      "critical": true,
+      "current": true
+    },
+    {
+      "date": "2036-07-01",
+      "title": "Adjusted expiration",
+      "type": "legal-status",
+      "critical": true
+    }
+  ],
+  "external_links": [
+    {
+      "text": "USPTO",
+      "link": "https://appft.uspto.gov/netacgi/nph-Parser?Sect1=PTO1&Sect2=HITOFF&p=1&u=/netahtml/PTO/srchnum.html&r=1&f=G&l=50&d=PG01&s1=20170077549.PGNR."
+    },
+    {
+      "text": "USPTO PatentCenter",
+      "link": "https://patentcenter.uspto.gov/applications/15168465"
+    },
+    {
+      "text": "USPTO Assignment",
+      "link": "https://assignment.uspto.gov/patent/index.html#/patent/search/resultFilter?searchInput=20170077549"
+    },
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=US&NR=2017077549A1&KC=A1&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/US/15168465/1"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/US20170077549"
+    }
+  ],
+  "images": [
+    "https://patentimages.storage.googleapis.com/26/43/b8/da099890dd7132/US20170077549A1-20170316-D00000.png",
+    "https://patentimages.storage.googleapis.com/88/b0/fc/806848410e1137/US20170077549A1-20170316-D00001.png",
+    "https://patentimages.storage.googleapis.com/d1/af/e2/377cdc16077326/US20170077549A1-20170316-D00002.png",
+    "https://patentimages.storage.googleapis.com/17/4a/de/f7490a8c13b04e/US20170077549A1-20170316-D00003.png",
+    "https://patentimages.storage.googleapis.com/7b/18/f3/6704e4da3af66a/US20170077549A1-20170316-D00004.png",
+    "https://patentimages.storage.googleapis.com/fc/f2/3c/32af4189042990/US20170077549A1-20170316-D00005.png",
+    "https://patentimages.storage.googleapis.com/5a/82/34/b203a6dfe81122/US20170077549A1-20170316-D00006.png",
+    "https://patentimages.storage.googleapis.com/7a/3d/4b/3975c55882d6b6/US20170077549A1-20170316-D00007.png",
+    "https://patentimages.storage.googleapis.com/10/7f/b6/b79e1b38bb4bdf/US20170077549A1-20170316-D00008.png",
+    "https://patentimages.storage.googleapis.com/ea/de/5e/4dcd56967e001a/US20170077549A1-20170316-D00009.png",
+    "https://patentimages.storage.googleapis.com/fe/71/b1/0999d8d5f91733/US20170077549A1-20170316-D00010.png",
+    "https://patentimages.storage.googleapis.com/42/d9/ce/a445e0e2d5042f/US20170077549A1-20170316-D00011.png",
+    "https://patentimages.storage.googleapis.com/f1/77/d4/0044f0aafa063d/US20170077549A1-20170316-D00012.png",
+    "https://patentimages.storage.googleapis.com/c8/95/83/0f77981284745b/US20170077549A1-20170316-D00013.png",
+    "https://patentimages.storage.googleapis.com/75/4f/38/a4d8c63f1cc239/US20170077549A1-20170316-D00014.png"
+  ],
+  "classifications": [
+    {
+      "code": "H01M10/0565",
+      "description": "Polymeric materials, e.g. gel-type or solid-type",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0525",
+      "description": "Rocking-chair batteries, i.e. batteries with lithium insertion or intercalation in both electrodes; Lithium-ion batteries",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0567",
+      "description": "Liquid materials characterised by the additives",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/4235",
+      "description": "Safety or regulating additives or arrangements in electrodes, separators or electrolyte",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/04",
+      "description": "Processes of manufacture in general",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/13",
+      "description": "Electrodes for accumulators with non-aqueous electrolyte, e.g. for lithium-accumulators; Processes of manufacture thereof",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/366",
+      "description": "Composites as layered products",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0569",
+      "description": "Liquid materials characterised by the solvents",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02E60/10",
+      "description": "Energy storage using batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    }
+  ],
+  "abstract": "An electrolyte for a secondary battery includes a non-aqueous solvent; a lithium salt; and a heterocyclic compound represented by Formula 1:\nwherein, in Formula 1, R1 and R2 are each independently selected from hydrogen, a halogen group, a cyano group, a hydroxy group, a nitro group, \u2014C(\u2550O)Ra, \u2014C(\u2550O)ORa, \u2014OCO(ORa), \u2014C\u2550N(Ra), a substituted or unsubstituted C1-C20 alkyl group, and a combination thereof, wherein Ra is selected from hydrogen and a C1-C10 alkyl group, and, provided that at least one selected from R1 and R2 is selected from a halogen group, a cyano group, a hydroxy group, a nitro group, \u2014C(\u2550O)Ra, \u2014C(\u2550O)ORa, a substituted or unsubstituted C1-C20 alkyl group, and a combination thereof.",
+  "description_link": "https://serpapi.com/searches/6894652712481565832d44ba/google_patents_details/description.html",
+  "claims": [
+    "1. An electrolyte for a secondary battery comprising:\na non-aqueous solvent; a lithium salt; and a heterocyclic compound represented by Formula 1: \n      \n        \n          \n          \n             \n             \n          \n        \n        wherein, in Formula 1,\n        R1 and R2 are each independently selected from hydrogen, a halogen group, a cyano group, a hydroxy group, a nitro group, \u2014C(\u2550O)Ra, \u2014C(\u2550O)ORa, \u2014OCO(ORa), \u2014C\u2550N(Ra), a substituted or unsubstituted C1-C20 alkyl group, and a combination thereof, wherein Ra is selected from hydrogen and a C1-C10 alkyl group, and\n        R3, R4, R5, and R6 are each independently selected from hydrogen, a halogen group, a cyano group, a hydroxy group, \u2014C(\u2550O)Rb, \u2014C(\u2550O)ORb, \u2014OCO(ORb), \u2014C\u2550N(Rb), \u2014SRb, \u2014S(\u2550O)Rb, \u2014S(\u2550O)2Rb, \u2014P(Rb)2, a substituted or unsubstituted C1-C20 alkyl group, a substituted or unsubstituted C1-C20 alkoxy group, a substituted or unsubstituted C2-C20 alkenyl group, a substituted or unsubstituted C2-C20 alkynyl group, a C2-C20 alkylene oxide group, a substituted or unsubstituted C3-C30 cycloalkyl group, a substituted or unsubstituted C6-C30 aryl group, a substituted or unsubstituted C6-C30 aryloxy group, a substituted or unsubstituted C6-C30 heteroaryl group, and a combination thereof, wherein Rb is selected from hydrogen, a C1-C10 alkyl group, and a C6-C20 aryl group,\n        provided that at least one selected from R1 and R2 is selected from a halogen group, a cyano group, a hydroxy group, a nitro group, \u2014C(\u2550O)Ra, \u2014C(\u2550O)ORa, a substituted or unsubstituted C1-C20 alkyl group, and a combination thereof.",
+    "2. The electrolyte of claim 1, wherein the heterocyclic compound is represented by Formula 2:\n      \n        \n          \n          \n             \n             \n          \n        \n        wherein, in Formula 2,\n        R\u20321 and R\u20322 are each independently selected from hydrogen, a halogen group, a cyano group, a hydroxy group, a nitro group, \u2014C(\u2550O)Rc, \u2014C(\u2550O)ORc, \u2014OCO(ORc), \u2014C\u2550N(Rc), a substituted or unsubstituted C1-C20 alkyl group, and a combination thereof, wherein Rc is selected from hydrogen and a C1-C10 alkyl group,\n        provided that R\u20321 and R\u20322 are not both hydrogen.",
+    "3. The electrolyte of claim 2, wherein, in Formula 2,\nR\u20321 is selected from a halogen group, a cyano group, a hydroxy group, a nitro group, \u2014C(\u2550O)Rc, \u2014C(\u2550O)ORc, a substituted or unsubstituted C1-C20 alkyl group, and a combination thereof, and R\u20322 is selected from hydrogen, a halogen group, a cyano group, a hydroxy group, a nitro group, \u2014C(\u2550O)Rc, \u2014C(\u2550O)ORc, a substituted or unsubstituted C1-C20 alkyl group, and a combination thereof.",
+    "4. The electrolyte of claim 1, wherein the heterocyclic compound comprises a compound selected from Compounds 1 to 4:\n      \n        \n          \n          \n             \n             \n          \n        \n      \n      and\n      a combination thereof.",
+    "5. The electrolyte of claim 1, wherein an amount of the heterocyclic compound is in a range of about 0.005 weight percent to about 10 weight percent, based on a total weight of the electrolyte.",
+    "6. The electrolyte of claim 1, wherein an amount of the heterocyclic compound is in a range of about 0.05 weight percent to about 2 weight percent, based on a total weight of the electrolyte.",
+    "7. The electrolyte of claim 1, wherein the lithium salt comprises a salt selected from LiSCN, LiN(CN)2, LiClO4, LiAlO4, LiAlCl4, LiBF4, LiAsF6, LiPF6, LiCF3SO3, Li(CF3SO2)2N, LiC4F9SO3, Li(CF3SO2)3C, LiN(SO2F)2, LiN(SO2CF3)2, LiN(SO2CF2CF3)2, LiSbF6, LiPF3(CF2CF3)3, LiPF3(CF3)3, LiB(C2O4)2, and a combination thereof.",
+    "8. The electrolyte of claim 1, wherein the non-aqueous organic solvent comprises a solvent selected from ethylene carbonate, propylene carbonate, dimethyl carbonate, diethyl carbonate, ethyl methyl carbonate, fluoroethylene carbonate, fluoropropylene carbonate, difluoropropylene carbonate, trifluoropropylene glycol ester, \u03b3-butyrolactone, chloro-\u03b3-butyrolactone, dichloro-\u03b3-butyrolactone, bromopropylene carbonate, dibromopropylene carbonate, tribromopropylene glycol ester, bromo-\u03b3-butyrolactone, dibromo-\u03b3-butyrolactone, nitropropylene carbonate, nitro-\u03b3-butyrolactone, cyanopropylene carbonate, cyano-\u03b3-butyrolactone, 1,2-dimethoxy ethane, diepoxy ethane, dimethylene glycol dimethyl ether, trimethylene glycol dimethyl ether, tetraethylene glycol dimethyl ether, polyethylene glycol dimethyl ether, succinonitrile, sulfolane, dimethyl sulfone, ethyl methyl sulfone, diethyl sulfone, adiponitrile, 1,1,2,2-tetrafluoroethyl 2,2,3,3-tetrafluoropropyl ether, tetraphenylethene, 2,2,2-trifluoroethanol, and a combination thereof.",
+    "9. A secondary battery comprising:\na positive electrode including a positive active material; a negative electrode including a negative active material; and an electrolyte between the positive electrode and the negative electrode, wherein the electrolyte comprises a non-aqueous organic solvent, a lithium salt, and a heterocyclic compound represented by Formula 1, \n      \n        \n          \n          \n             \n             \n          \n        \n        wherein, in Formula 1,\n        R1 and R2 are each independently selected from hydrogen, a halogen group, a cyano group, a hydroxy group, a nitro group, \u2014C(\u2550O)Ra, \u2014C(\u2550O)ORa, \u2014OCO(ORa), \u2014C\u2550N(Ra), a substituted or unsubstituted C1-C20 alkyl group, and a combination thereof, wherein Ra is selected from hydrogen and a C1-C10 alkyl group, and\n        R3, R4, R5, and R6 are each independently selected from hydrogen, a halogen group, a cyano group, a hydroxy group, \u2014C(\u2550O)Rb, \u2014C(\u2550O)ORb, \u2014OCO(ORb), \u2014C\u2550N(Rb), \u2014SRb, \u2014S(\u2550O)Rb, \u2014S(\u2550O)2Rb, \u2014P(Rb)2, a substituted or unsubstituted C1-C20 alkyl group, a substituted or unsubstituted C1-C20 alkoxy group, a substituted or unsubstituted C2-C20 alkenyl group, a substituted or unsubstituted C2-C20 alkynyl group, a C2-C20 alkylene oxide group, a substituted or unsubstituted C3-C30 cycloalkyl group, a substituted or unsubstituted C6-C30 aryl group, a substituted or unsubstituted C6-C30 aryloxy group, a substituted or unsubstituted C6-C30 heteroaryl group, and a combination thereof, wherein Rb is selected from hydrogen, a C1-C10 alkyl group, and a C6-C20 aryl group,\n        provided that at least one selected from R1 and R2 is selected from a halogen group, a cyano group, a hydroxy group, a nitro group, \u2014C(\u2550O)Ra, \u2014C(\u2550O)ORa, a substituted or unsubstituted C1-C20 alkyl group, and a combination thereof.",
+    "10. The secondary battery of claim 9, wherein the heterocyclic compound is represented by Formula 2:\n      \n        \n          \n          \n             \n             \n          \n        \n        wherein, in Formula 2,\n        R\u20321 and R\u20322 are each independently selected from hydrogen, a halogen group, a cyano group, a hydroxy group, a nitro group, \u2014C(\u2550O)Rc, \u2014C(\u2550O)ORc, \u2014OCO(ORc), \u2014C\u2550N(Rc), a substituted or unsubstituted C1-C20 alkyl group, and a combination thereof, wherein Rc is selected from hydrogen and a C1-C10 alkyl group,\n        provided that R\u20321 and R\u20322 are not both hydrogen.",
+    "11. The secondary battery of claim 10, wherein, in Formula 2,\nR\u20321 is selected from a halogen group, a cyano group, a hydroxy group, a nitro group, \u2014C(\u2550O)Rc, \u2014C(\u2550O)ORc, a substituted or unsubstituted C1-C20 alkyl group, and a combination thereof, and R\u20322 is selected from hydrogen, a halogen group, a cyano group, a hydroxy group, a nitro group, \u2014C(\u2550O)Rc, \u2014C(\u2550O)ORc, a substituted or unsubstituted C1-C20 alkyl group, and a combination thereof.",
+    "12. The secondary battery of claim 9, wherein the heterocyclic compound comprises a compound selected from Compounds 1 to 4:\n      \n        \n          \n          \n             \n             \n          \n        \n      \n      and\n      a combination thereof.",
+    "13. The secondary battery of claim 9, wherein the non-aqueous organic solvent comprises a solvent selected from ethylene carbonate, propylene carbonate, dimethyl carbonate, diethyl carbonate, ethyl methyl carbonate, fluoroethylene carbonate, fluoropropylene carbonate, difluoropropylene carbonate, trifluoropropylene glycol ester, \u03b3-butyrolactone, chloro-\u03b3-butyrolactone, dichloro-\u03b3-butyrolactone, bromopropylene carbonate, dibromopropylene carbonate, tribromopropylene glycol ester, bromo-\u03b3-butyrolactone, dibromo-\u03b3-butyrolactone, nitropropylene carbonate, nitro-\u03b3-butyrolactone, cyanopropylene carbonate, cyano-\u03b3-butyrolactone, 1,2-dimethoxy ethane, diepoxy ethane, dimethylene glycol dimethyl ether, trimethylene glycol dimethyl ether, tetraethylene glycol dimethyl ether, polyethylene glycol dimethyl ether, succinonitrile, sulfolane, dimethyl sulfone, ethyl methyl sulfone, diethyl sulfone, adiponitrile, 1,1,2,2-tetrafluoroethyl 2,2,3,3-tetrafluoropropyl ether, tetraphenylethene 2,2,2-trifluoro ethanol, and a combination thereof.",
+    "14. The secondary battery of claim 9, wherein the electrolyte further comprises a lithium salt.",
+    "15. The secondary battery of claim 14, wherein the lithium salt comprises a salt selected from LiSCN, LiN(CN)2, LiClO4, LiAlO4, LiAlCl4, LiBF4, LiAsF6, LiPF6, LiCF3SO3, Li(CF3SO2)2N, LiC4F9SO3, Li(CF3SO2)3C, LiN(SO2F)2, LiN(SO2CF3)2, LiN(SO2CF2CF3)2, LiSbF6, LiPF3(CF2CF3)3, LiPF3(CF3)3, LiB(C2O4)2, and a combination thereof.",
+    "16. The secondary battery of claim 9, wherein the negative electrode further comprises a solid electrolyte interface layer on a surface of the negative electrode, and\nwherein an organic coating film comprising a reaction product of the heterocyclic compound in the electrolyte is disposed on a surface of the solid electrolyte interface layer.",
+    "17. The secondary battery of claim 9, wherein the positive electrode further comprises a coating film on a surface of the positive electrode, wherein the coating film comprises a compound selected from the heterocyclic compound, a reaction product of the heterocyclic compound in the electrolyte, and a combination thereof.",
+    "18. The secondary battery of claim 9, wherein an amount of the heterocyclic compound is in a range of about 0.005 weight percent to about 10 weight percent, based on a total weight of the electrolyte.",
+    "19. The secondary battery of claim 9, wherein the positive active material comprises a compound selected from LiCoO2, LiNi1\u2212xCoxO2 wherein 0\u2266x<1, LiNixCoyAlzOv wherein 0<x<1, 0<y<1, 0<z<1, and 2\u2266v\u22664, Li1\u2212xMxO2 wherein M comprises a transition metal selected from Mn, Fe, and a combination thereof and 0.03<x<0.1, Li[NixCo1-2xMnx]O2 wherein 0<x<0.5, Li[NixMny]Oz wherein 0<x<1, 0<y<2, and 2\u2266z\u22664, Li1+x(NiaCobMnc)1-yOz wherein 0<x\u22661, 0\u2266y<1, 2\u2266z\u22664, 0<a<1, 0<b<1, 0<c<1, LiM2O4 wherein M comprises a transition metal selected from Ti, V, Mn, and a combination thereof, LiMxMn2-xO4 wherein M is a transition metal and 0\u2266x<2, LiFePO4, LiMPO4 wherein M comprises a transition metal selected from Mn, Co, Ni, and a combination thereof, V2O5, V2O3, VO2(B), V6O13, V4O9, V3O7, Ag2V4O11, AgVO3, LiV3O5, \u03b4-MnyV2O5, \u03b4-NH4V4O10, Mn0.8V7O16, LiV3O8, CuxV2O5, CrxV6O13, M2(XO4)3 wherein M is a transition metal and X comprises an element selected from sulfur, phosphorus, arsenic, molybdenum, tungsten, and a combination thereof, and Li3M2(PO4)3 wherein M comprises a transition metal selected from iron, vanadium, and titanium.",
+    "20. The secondary battery of claim 9, wherein the negative active material comprises a compound selected from vanadium oxide, lithium vanadium oxide, silicon, SiOx wherein 0<x<2, an Si\u2014Y\u2032 alloy wherein Y\u2032 is selected from magnesium, calcium, strontium, barium, radium, scandium, yttrium, titanium, zirconium, hafnium, rutherfordium, vanadium, niobium, tantalum, dubnium, chromium, molybdenum, tungsten, seaborgium, technetium, rhenium, bohrium, iron, lead, ruthenium, osmium, hassium, rhodium, iridium, palladium, platinum, copper, silver, gold, zinc, cadmium, boron, aluminum, gallium, tin, indium, germanium, phosphorus, arsenic, antimony, bismuth, sulfur, selenium, tellurium, polonium, and a combination thereof, graphite, a soft carbon, a hard carbon, a mesophase pitch carbide, a sintered cork, and a combination thereof.",
+    "21. The secondary battery of claim 9, wherein the secondary battery is a lithium ion secondary battery.",
+    "22. A method of preparing an electrolyte for a secondary battery, the method comprising:\nproviding a non-aqueous organic solvent; providing a lithium salt; and combining the non-aqueous organic solvent and the lithium salt with a heterocyclic compound represented by Formula 1: \n      \n        \n          \n          \n             \n             \n          \n        \n        wherein, in Formula 1,\n        R1 and R2 are each independently selected from hydrogen, a halogen group, a cyano group, a hydroxy group, a nitro group, \u2014C(\u2550O)Ra, \u2014C(\u2550O)ORa, \u2014OCO(ORa), \u2014C\u2550N(Ra), a substituted or unsubstituted C1-C20 alkyl group, and a combination thereof, wherein Ra is selected from hydrogen and a C1-C10 alkyl group, and\n        R3, R4, R5, and R6 are each independently selected from hydrogen, a halogen group, a cyano group, a hydroxy group, \u2014C(\u2550O)Rb, \u2014C(\u2550O)ORb, \u2014OCO(ORb), \u2014C\u2550N(Rb), \u2014SRb, \u2014S(\u2550O)Rb, \u2014S(\u2550O)2Rb, \u2014P(Rb)2, a substituted or unsubstituted C1-C20 alkyl group, a substituted or unsubstituted C1-C20 alkoxy group, a substituted or unsubstituted C2-C20 alkenyl group, a substituted or unsubstituted C2-C20 alkynyl group, a C2-C20 alkylene oxide group, a substituted or unsubstituted C3-C30 cycloalkyl group, a substituted or unsubstituted C6-C30 aryl group, a substituted or unsubstituted C6-C30 aryloxy group, a substituted or unsubstituted C6-C30 heteroaryl group, and a combination thereof, wherein Rb is selected from hydrogen, a C1-C10 alkyl group, and a C6-C20 aryl group,\n        provided that at least one selected from R1 and R2 is selected from a halogen group, a cyano group, a hydroxy group, a nitro group, \u2014C(\u2550O)Ra, \u2014C(\u2550O)ORa, a substituted or unsubstituted C1-C20 alkyl group, and a combination thereof, to preparing the electrolyte.",
+    "23. A method of manufacturing a secondary battery, the method comprising:\nproviding a positive electrode including a positive active material and a negative electrode including a negative active material; and contacting the positive electrode and the negative electrode with the electrolyte of claim 1."
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "KR10-2015-0130601",
+      "filing_date": "2015-09-15"
+    },
+    {
+      "application_number": "KR1020150130601A",
+      "representative_publication": "KR102587533B1",
+      "primary_language": "en",
+      "priority_date": "2015-09-15",
+      "filing_date": "2015-09-15",
+      "title": "Electrolyte for secondary battery and secondary battery including the same"
+    }
+  ],
+  "family_id": "56550790",
+  "patent_citations": {
+    "original": [
+      {
+        "publication_number": "US20140370405A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-02-28",
+        "publication_date": "2014-12-18",
+        "assignee_original": "Uchicago Argonne, Llc",
+        "title": "Organic non-aqueous cation-based redox flow batteries",
+        "patent_id": "patent/US20140370405A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20140370405A1%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "JPH09106833A",
+        "primary_language": "en",
+        "priority_date": "1995-10-09",
+        "publication_date": "1997-04-22",
+        "assignee_original": "Fujitsu Ltd",
+        "title": "Electrolyte for lithium secondary battery and lithium secondary battery",
+        "patent_id": "patent/JPH09106833A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPH09106833A%2Fen"
+      },
+      {
+        "publication_number": "JPH09204932A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1996-01-25",
+        "publication_date": "1997-08-05",
+        "assignee_original": "Fujitsu Ltd",
+        "title": "Electrolyte for lithium secondary battery and lithium secondary battery",
+        "patent_id": "patent/JPH09204932A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPH09204932A%2Fen"
+      },
+      {
+        "publication_number": "JPH11111335A",
+        "primary_language": "en",
+        "priority_date": "1997-08-08",
+        "publication_date": "1999-04-23",
+        "assignee_original": "Japan Storage Battery Co Ltd",
+        "title": "Nonaqueous electrolyte secondary battery",
+        "patent_id": "patent/JPH11111335A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPH11111335A%2Fen"
+      },
+      {
+        "publication_number": "JP2000156224A",
+        "primary_language": "en",
+        "priority_date": "1998-11-17",
+        "publication_date": "2000-06-06",
+        "assignee_original": "Japan Storage Battery Co Ltd",
+        "title": "Nonaqueous electrolyte battery",
+        "patent_id": "patent/JP2000156224A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2000156224A%2Fen"
+      },
+      {
+        "publication_number": "JP4221550B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2001-12-12",
+        "publication_date": "2009-02-12",
+        "assignee_original": "\u65e5\u672c\u96fb\u6c17\u682a\u5f0f\u4f1a\u793e",
+        "title": "Electrolyte for lithium secondary battery and lithium secondary battery using the same",
+        "patent_id": "patent/JP4221550B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4221550B2%2Fen"
+      },
+      {
+        "publication_number": "JP4167450B2",
+        "primary_language": "en",
+        "priority_date": "2002-05-21",
+        "publication_date": "2008-10-15",
+        "assignee_original": "\u65e5\u672c\u96fb\u6c17\u682a\u5f0f\u4f1a\u793e",
+        "title": "Secondary battery",
+        "patent_id": "patent/JP4167450B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4167450B2%2Fen"
+      },
+      {
+        "publication_number": "US7968235B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2003-07-17",
+        "publication_date": "2011-06-28",
+        "assignee_original": "Uchicago Argonne Llc",
+        "title": "Long life lithium batteries with stabilized electrodes",
+        "patent_id": "patent/US7968235B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS7968235B2%2Fen"
+      },
+      {
+        "publication_number": "WO2006094069A2",
+        "primary_language": "en",
+        "priority_date": "2005-03-02",
+        "publication_date": "2006-09-08",
+        "assignee_original": "Uchicago Argonne, Llc",
+        "title": "Novel redox shuttles for overcharge protection of lithium batteries",
+        "patent_id": "patent/WO2006094069A2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2006094069A2%2Fen"
+      },
+      {
+        "publication_number": "US9184428B2",
+        "primary_language": "en",
+        "priority_date": "2005-03-15",
+        "publication_date": "2015-11-10",
+        "assignee_original": "Uchicago Argonne Llc",
+        "title": "Non-aqueous electrolytes for lithium ion batteries",
+        "patent_id": "patent/US9184428B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9184428B2%2Fen"
+      },
+      {
+        "publication_number": "US20080318136A1",
+        "primary_language": "en",
+        "priority_date": "2007-06-22",
+        "publication_date": "2008-12-25",
+        "assignee_original": "Uchicago Argonne, Llc",
+        "title": "Non-aqueous electrolytes",
+        "patent_id": "patent/US20080318136A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20080318136A1%2Fen"
+      },
+      {
+        "publication_number": "FR2935547B1",
+        "primary_language": "en",
+        "priority_date": "2008-08-29",
+        "publication_date": "2011-03-25",
+        "assignee_original": "Commissariat Energie Atomique",
+        "title": "IONIC LIQUID ELECTROLYTES AND ELECTROCHEMICAL DEVICES SUCH AS ACCUMULATORS COMPRISING SAME.",
+        "patent_id": "patent/FR2935547B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FFR2935547B1%2Fen"
+      },
+      {
+        "publication_number": "KR101502500B1",
+        "primary_language": "en",
+        "priority_date": "2011-07-01",
+        "publication_date": "2015-03-16",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc5d8\uc9c0\ud654\ud559",
+        "title": "Nonaqueous electrolyte and lithium secondary battery using the same",
+        "patent_id": "patent/KR101502500B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101502500B1%2Fen"
+      },
+      {
+        "publication_number": "CN106558732B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-09-28",
+        "publication_date": "2019-04-19",
+        "assignee_original": "\u6bd4\u4e9a\u8fea\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "A kind of lithium-ion battery electrolytes and lithium ion battery",
+        "patent_id": "patent/CN106558732B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN106558732B%2Fen"
+      }
+    ]
+  },
+  "non_patent_citations": [
+    {
+      "title": "Reversible chemical delithiation/lithiation of LiFePO4: towards a redox flow lithium-ion battery, Physical Chemistry Chemical Physics, 2013, 15, 1793-1797.",
+      "examiner_cited": "*"
+    }
+  ],
+  "cited_by": {
+    "original": [
+      {
+        "publication_number": "CN107181003A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-06-23",
+        "publication_date": "2017-09-19",
+        "assignee_original": "\u4e0a\u6d77\u4ea4\u901a\u5927\u5b66",
+        "title": "A kind of lithium ion battery of lithium ion battery with safe electrolyte and containing the electrolyte",
+        "patent_id": "patent/CN107181003A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN107181003A%2Fen"
+      },
+      {
+        "publication_number": "EP3598558A4",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-03-17",
+        "publication_date": "2021-09-01",
+        "assignee_original": "Asahi Kasei Kabushiki Kaisha",
+        "title": "Nonaqueous electrolyte, nonaqueous secondary battery, cell pack, and hybrid system",
+        "patent_id": "patent/EP3598558A4/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3598558A4%2Fen"
+      },
+      {
+        "publication_number": "US11515537B2",
+        "primary_language": "en",
+        "priority_date": "2017-11-22",
+        "publication_date": "2022-11-29",
+        "assignee_original": "Gs Yuasa International Ltd.",
+        "title": "Energy storage device and energy storage apparatus",
+        "patent_id": "patent/US11515537B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11515537B2%2Fen"
+      },
+      {
+        "publication_number": "US11532839B2",
+        "primary_language": "en",
+        "priority_date": "2017-03-17",
+        "publication_date": "2022-12-20",
+        "assignee_original": "Asahi Kasei Kabushiki Kaisha",
+        "title": "Non-aqueous secondary battery",
+        "patent_id": "patent/US11532839B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11532839B2%2Fen"
+      },
+      {
+        "publication_number": "WO2024144170A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2022-12-28",
+        "publication_date": "2024-07-04",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc5d8\uc9c0\uc5d0\ub108\uc9c0\uc194\ub8e8\uc158",
+        "title": "Lithium secondary battery comprising electrolyte",
+        "patent_id": "patent/WO2024144170A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2024144170A1%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "JP7361316B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-07-27",
+        "publication_date": "2023-10-16",
+        "assignee_original": "\u30d1\u30ca\u30bd\u30cb\u30c3\u30af\uff29\uff50\u30de\u30cd\u30b8\u30e1\u30f3\u30c8\u682a\u5f0f\u4f1a\u793e",
+        "title": "Secondary battery and its manufacturing method",
+        "patent_id": "patent/JP7361316B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP7361316B2%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "EP2424013B1",
+      "primary_language": "en",
+      "publication_date": "2015-09-30",
+      "title": "Cathode active material, method of preparing the same, and cathode and lithium battery including the cathode active material",
+      "patent_id": "patent/EP2424013B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP2424013B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10283770B2",
+      "primary_language": "en",
+      "publication_date": "2019-05-07",
+      "title": "Composite cathode active material, method of preparing the same, and cathode and lithium battery including the composite cathode active material",
+      "patent_id": "patent/US10283770B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10283770B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US9570739B2",
+      "primary_language": "en",
+      "publication_date": "2017-02-14",
+      "title": "Composite positive active material, method of preparing the same, and positive electrode and lithium battery containing the material",
+      "patent_id": "patent/US9570739B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9570739B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10756339B2",
+      "primary_language": "en",
+      "publication_date": "2020-08-25",
+      "title": "Positive active material, positive electrode, and lithium battery including the same and method of manufacture thereof",
+      "patent_id": "patent/US10756339B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10756339B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US8999579B2",
+      "primary_language": "en",
+      "publication_date": "2015-04-07",
+      "title": "Surface treated anode active material and method of making the same, anode including the same, and lithium battery including the same",
+      "patent_id": "patent/US8999579B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8999579B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US9905884B2",
+      "primary_language": "en",
+      "publication_date": "2018-02-27",
+      "title": "Electrolyte for secondary battery and secondary battery including the same",
+      "patent_id": "patent/US9905884B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9905884B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US9595711B2",
+      "primary_language": "en",
+      "publication_date": "2017-03-14",
+      "title": "Positive electrode active material, preparation method thereof, and lithium battery including the same",
+      "patent_id": "patent/US9595711B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9595711B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102473532B1",
+      "primary_language": "en",
+      "publication_date": "2022-12-05",
+      "title": "Positive active material, and positive electrode and lithium battery containing the material",
+      "patent_id": "patent/KR102473532B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102473532B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10593935B2",
+      "primary_language": "en",
+      "publication_date": "2020-03-17",
+      "title": "Positive active material including a shell including a metalcation, manufacturing method thereof, and positive electrode and lithium battery including the positive active material",
+      "patent_id": "patent/US10593935B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10593935B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10847841B2",
+      "primary_language": "en",
+      "publication_date": "2020-11-24",
+      "title": "Electrolyte additive for lithium battery, organic electrolyte solution including the same, and lithium battery including the same",
+      "patent_id": "patent/US10847841B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10847841B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20150349333A1",
+      "primary_language": "en",
+      "publication_date": "2015-12-03",
+      "title": "Composite cathode active materials, preparation methods thereof, and lithium batteries including the composite cathode active materials",
+      "patent_id": "patent/US20150349333A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20150349333A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US9570749B2",
+      "primary_language": "en",
+      "publication_date": "2017-02-14",
+      "title": "Negative electrode, lithium battery including the same and method of manufacturing lithium battery",
+      "patent_id": "patent/US9570749B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9570749B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20160156027A1",
+      "primary_language": "en",
+      "publication_date": "2016-06-02",
+      "title": "Positive electrode, lithium battery including the same, and method of manufacturing the positive electrode",
+      "patent_id": "patent/US20160156027A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20160156027A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10930921B2",
+      "primary_language": "en",
+      "publication_date": "2021-02-23",
+      "title": "Negative active material having a silicon alloy core and a shell including a metal oxide, negative electrode and lithium secondary battery including the same, and method of preparing the negative active material",
+      "patent_id": "patent/US10930921B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10930921B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "EP3447829B1",
+      "primary_language": "en",
+      "publication_date": "2021-06-16",
+      "title": "Negative electrode active substance, mixed negative electrode active substance material, and method for producing negative electrode active substance",
+      "patent_id": "patent/EP3447829B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3447829B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "EP3506411B1",
+      "primary_language": "en",
+      "publication_date": "2021-05-12",
+      "title": "Organic electrolyte solution and lithium battery including the same",
+      "patent_id": "patent/EP3506411B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3506411B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20200251780A1",
+      "primary_language": "en",
+      "publication_date": "2020-08-06",
+      "title": "Electrolyte, lithium battery including the same, and method of manufacturing the lithium battery",
+      "patent_id": "patent/US20200251780A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20200251780A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20180102570A1",
+      "primary_language": "en",
+      "publication_date": "2018-04-12",
+      "title": "Lithium secondary battery comprising disulfonate additive and method of preparing the same",
+      "patent_id": "patent/US20180102570A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20180102570A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10446834B2",
+      "primary_language": "en",
+      "publication_date": "2019-10-15",
+      "title": "Positive active material, manufacturing method thereof, and positive electrode and lithium battery including the material",
+      "patent_id": "patent/US10446834B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10446834B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10305101B2",
+      "primary_language": "en",
+      "publication_date": "2019-05-28",
+      "title": "Cathode active material, cathode and lithium secondary battery including the same, and method of preparing cathode active material",
+      "patent_id": "patent/US10305101B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10305101B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20200161705A1",
+      "primary_language": "en",
+      "publication_date": "2020-05-21",
+      "title": "Electrolyte including an additive, and lithium secondary battery including the electrolyte",
+      "patent_id": "patent/US20200161705A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20200161705A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "EP3886217A1",
+      "primary_language": "en",
+      "publication_date": "2021-09-29",
+      "title": "Positive electrode active material, positive electrode including the same, and lithium secondary battery employing the positive electrode",
+      "patent_id": "patent/EP3886217A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3886217A1%2Fen"
+    }
+  ],
+  "legal_events": [
+    {
+      "date": "2016-05-31",
+      "code": "AS",
+      "title": "Assignment",
+      "attributes": [
+        {
+          "label": "Owner name",
+          "value": "SAMSUNG ELECTRONICS CO., LTD., KOREA, REPUBLIC OF"
+        },
+        {
+          "label": "Free format text",
+          "value": "ASSIGNMENT OF ASSIGNORS INTEREST;ASSIGNORS:PARK, INSUN;PARK, HOSANG;SEO, JINAH;AND OTHERS;REEL/FRAME:038750/0019"
+        },
+        {
+          "label": "Effective date",
+          "value": "20160527"
+        },
+        {
+          "label": "Owner name",
+          "value": "SAMSUNG SDI CO., LTD., KOREA, REPUBLIC OF"
+        },
+        {
+          "label": "Free format text",
+          "value": "ASSIGNMENT OF ASSIGNORS INTEREST;ASSIGNORS:PARK, INSUN;PARK, HOSANG;SEO, JINAH;AND OTHERS;REEL/FRAME:038750/0019"
+        },
+        {
+          "label": "Effective date",
+          "value": "20160527"
+        }
+      ]
+    },
+    {
+      "date": "2018-02-07",
+      "code": "STCF",
+      "title": "Information on status: patent grant",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PATENTED CASE"
+        }
+      ]
+    },
+    {
+      "date": "2019-12-18",
+      "code": "AS",
+      "title": "Assignment",
+      "attributes": [
+        {
+          "label": "Owner name",
+          "value": "SAMSUNG ELECTRONICS CO., LTD., KOREA, REPUBLIC OF"
+        },
+        {
+          "label": "Free format text",
+          "value": "ASSIGNMENT OF ASSIGNORS INTEREST;ASSIGNORS:SAMSUNG ELECTRONICS CO., LTD.;SAMSUNG SDI CO., LTD.;REEL/FRAME:051366/0480"
+        },
+        {
+          "label": "Effective date",
+          "value": "20191205"
+        },
+        {
+          "label": "Owner name",
+          "value": "SAMSUNG SDI CO., LTD., KOREA, REPUBLIC OF"
+        },
+        {
+          "label": "Free format text",
+          "value": "ASSIGNMENT OF ASSIGNORS INTEREST;ASSIGNORS:SAMSUNG ELECTRONICS CO., LTD.;SAMSUNG SDI CO., LTD.;REEL/FRAME:051366/0480"
+        },
+        {
+          "label": "Effective date",
+          "value": "20191205"
+        }
+      ]
+    },
+    {
+      "date": "2021-08-11",
+      "code": "MAFP",
+      "title": "Maintenance fee payment",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PAYMENT OF MAINTENANCE FEE, 4TH YEAR, LARGE ENTITY (ORIGINAL EVENT CODE: M1551); ENTITY STATUS OF PATENT OWNER: LARGE ENTITY"
+        },
+        {
+          "label": "Year of fee payment",
+          "value": "4"
+        }
+      ]
+    }
+  ]
+}

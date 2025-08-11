@@ -1,0 +1,2828 @@
+{
+  "search_metadata": {
+    "id": "6894653e9a1f2ce9a63af9ad",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/8eb5d22afcd50e73/6894653e9a1f2ce9a63af9ad.json",
+    "created_at": "2025-08-07 08:35:10 UTC",
+    "processed_at": "2025-08-07 08:35:10 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/US20140212735A1/en",
+    "raw_html_file": "https://serpapi.com/searches/8eb5d22afcd50e73/6894653e9a1f2ce9a63af9ad.html",
+    "total_time_taken": 0.84
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/US20140212735A1/en"
+  },
+  "title": "System, Method and Apparatus for Forming a Thin Film Lithium Ion Battery",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/38/c2/db/ea192988aaefcb/US20140212735A1.pdf",
+  "publication_number": "US20140212735A1",
+  "country": "United States",
+  "prior_art_keywords": [
+    "thin film",
+    "layer",
+    "silicon",
+    "metal thin",
+    "alternating layers"
+  ],
+  "prior_art_date": "2013-01-25",
+  "application_number": "US13/750,825",
+  "inventors": [
+    {
+      "name": "Wenming Li",
+      "link": "https://patents.google.com/?inventor=Wenming+Li",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Wenming+Li"
+    },
+    {
+      "name": "Byunghoon Yoon",
+      "link": "https://patents.google.com/?inventor=Byunghoon+Yoon",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Byunghoon+Yoon"
+    },
+    {
+      "name": "Ann Koo",
+      "link": "https://patents.google.com/?inventor=Ann+Koo",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Ann+Koo"
+    }
+  ],
+  "assignees": [
+    "Applejack 199 LP"
+  ],
+  "priority_date": "2013-01-25",
+  "filing_date": "2013-01-25",
+  "publication_date": "2014-07-31",
+  "worldwide_applications": {
+    "2013": [
+      {
+        "filing_date": "2013-01-25",
+        "country_code": "US",
+        "application_number": "US13/750,825",
+        "document_id": "patent/US9478797B2/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active",
+        "this_app": true
+      }
+    ],
+    "2014": [
+      {
+        "filing_date": "2014-01-17",
+        "country_code": "JP",
+        "application_number": "JP2015555198A",
+        "document_id": "patent/JP6182618B2/en",
+        "legal_status_cat": "not_active",
+        "legal_status": "Expired - Fee Related"
+      },
+      {
+        "filing_date": "2014-01-17",
+        "country_code": "EP",
+        "application_number": "EP14743019.3A",
+        "document_id": "patent/EP2948995B1/en",
+        "legal_status_cat": "not_active",
+        "legal_status": "Not-in-force"
+      },
+      {
+        "filing_date": "2014-01-17",
+        "country_code": "CN",
+        "application_number": "CN201480006163.9A",
+        "document_id": "patent/CN105027332B/en",
+        "legal_status_cat": "not_active",
+        "legal_status": "Expired - Fee Related"
+      },
+      {
+        "filing_date": "2014-01-17",
+        "country_code": "KR",
+        "application_number": "KR1020157022766A",
+        "document_id": "patent/KR101820584B1/en",
+        "legal_status_cat": "not_active",
+        "legal_status": "Expired - Fee Related"
+      },
+      {
+        "filing_date": "2014-01-17",
+        "country_code": "WO",
+        "application_number": "PCT/US2014/012095",
+        "document_id": "patent/WO2014116522A1/en",
+        "legal_status_cat": "active",
+        "legal_status": "Application Filing"
+      }
+    ],
+    "2016": [
+      {
+        "filing_date": "2016-10-24",
+        "country_code": "US",
+        "application_number": "US15/333,027",
+        "document_id": "patent/US10535868B2/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2013-01-25",
+      "title": "Priority to US13/750,825",
+      "type": "priority",
+      "critical": true,
+      "document_id": "patent/US9478797B2/en"
+    },
+    {
+      "date": "2013-01-25",
+      "title": "Application filed by Applejack 199 LP",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "Applejack 199 LP"
+    },
+    {
+      "date": "2014-01-17",
+      "title": "Priority to KR1020157022766A",
+      "type": "priority",
+      "document_id": "patent/KR101820584B1/en"
+    },
+    {
+      "date": "2014-01-17",
+      "title": "Priority to CN201480006163.9A",
+      "type": "priority",
+      "document_id": "patent/CN105027332B/en"
+    },
+    {
+      "date": "2014-01-17",
+      "title": "Priority to JP2015555198A",
+      "type": "priority",
+      "document_id": "patent/JP6182618B2/en"
+    },
+    {
+      "date": "2014-01-17",
+      "title": "Priority to EP14743019.3A",
+      "type": "priority",
+      "document_id": "patent/EP2948995B1/en"
+    },
+    {
+      "date": "2014-01-17",
+      "title": "Priority to PCT/US2014/012095",
+      "type": "priority",
+      "document_id": "patent/WO2014116522A1/en"
+    },
+    {
+      "date": "2014-07-31",
+      "title": "Publication of US20140212735A1",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US20140212735A1/en"
+    },
+    {
+      "date": "2014-10-21",
+      "title": "Assigned to APPLEJACK 199 L,P.",
+      "type": "reassignment",
+      "assignee_search": "APPLEJACK 199 L,P.",
+      "description": [
+        "ASSIGNMENT OF ASSIGNORS INTEREST (SEE DOCUMENT FOR DETAILS).",
+        "Assignors: KOO, ANN, YOON, BYUNGHOON, LI, WENMING"
+      ]
+    },
+    {
+      "date": "2016-10-24",
+      "title": "Priority to US15/333,027",
+      "type": "priority",
+      "document_id": "patent/US10535868B2/en"
+    },
+    {
+      "date": "2016-10-25",
+      "title": "Application granted",
+      "type": "granted",
+      "critical": true
+    },
+    {
+      "date": "2016-10-25",
+      "title": "Publication of US9478797B2",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US9478797B2/en"
+    },
+    {
+      "date": "Status",
+      "title": "Active",
+      "type": "legal-status",
+      "critical": true,
+      "current": true
+    },
+    {
+      "date": "2033-12-26",
+      "title": "Adjusted expiration",
+      "type": "legal-status",
+      "critical": true
+    }
+  ],
+  "external_links": [
+    {
+      "text": "USPTO",
+      "link": "https://appft.uspto.gov/netacgi/nph-Parser?Sect1=PTO1&Sect2=HITOFF&p=1&u=/netahtml/PTO/srchnum.html&r=1&f=G&l=50&d=PG01&s1=20140212735.PGNR."
+    },
+    {
+      "text": "USPTO PatentCenter",
+      "link": "https://patentcenter.uspto.gov/applications/13750825"
+    },
+    {
+      "text": "USPTO Assignment",
+      "link": "https://assignment.uspto.gov/patent/index.html#/patent/search/resultFilter?searchInput=20140212735"
+    },
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=US&NR=2014212735A1&KC=A1&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/US/13750825/1"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/US20140212735"
+    }
+  ],
+  "images": [
+    "https://patentimages.storage.googleapis.com/08/a8/bc/d2bd8e3bea2a1c/US20140212735A1-20140731-D00000.png",
+    "https://patentimages.storage.googleapis.com/5a/77/84/b9dd0bd317efed/US20140212735A1-20140731-D00001.png",
+    "https://patentimages.storage.googleapis.com/f8/b3/fb/2483f45aa3187d/US20140212735A1-20140731-D00003.png",
+    "https://patentimages.storage.googleapis.com/a2/05/d8/73a206dc047415/US20140212735A1-20140731-D00004.png",
+    "https://patentimages.storage.googleapis.com/09/88/5e/caee4ad04d8f22/US20140212735A1-20140731-D00005.png",
+    "https://patentimages.storage.googleapis.com/68/b4/f8/614e2f94577edb/US20140212735A1-20140731-D00006.png",
+    "https://patentimages.storage.googleapis.com/18/0f/72/bb829885084192/US20140212735A1-20140731-D00007.png",
+    "https://patentimages.storage.googleapis.com/c1/d9/e2/e78985e244ecaa/US20140212735A1-20140731-D00008.png",
+    "https://patentimages.storage.googleapis.com/45/ec/7c/b11c1537aa3aef/US20140212735A1-20140731-D00009.png"
+  ],
+  "classifications": [
+    {
+      "code": "H01M4/133",
+      "description": "Electrodes based on carbonaceous material, e.g. graphite-intercalation compounds or CFx",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/1395",
+      "description": "Processes of manufacture of electrodes based on metals, Si or alloys",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C23C14/56",
+      "description": "Apparatus specially adapted for continuous coating; Arrangements for maintaining the vacuum, e.g. vacuum locks",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C23C14/564",
+      "description": "Means for minimising impurities in the coating chamber such as dust, moisture, residual gases",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C23C14/568",
+      "description": "Transferring the substrates through a series of coating stations",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C23C16/54",
+      "description": "Apparatus specially adapted for continuous coating",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0436",
+      "description": "Small-sized flat cells or batteries for portable equipment",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/052",
+      "description": "Li-accumulators",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0525",
+      "description": "Rocking-chair batteries, i.e. batteries with lithium insertion or intercalation in both electrodes; Lithium-ion batteries",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0562",
+      "description": "Solid materials",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/058",
+      "description": "Construction or manufacture",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0585",
+      "description": "Construction or manufacture of accumulators having only flat construction elements, i.e. flat positive electrodes, flat negative electrodes and flat separators",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/0423",
+      "description": "Physical vapour deposition",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/0426",
+      "description": "Sputtering",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/0428",
+      "description": "Chemical vapour deposition",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/134",
+      "description": "Electrodes based on metals, Si or alloys",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/386",
+      "description": "Silicon or alloys based on silicon",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C23C14/54",
+      "description": "Controlling or regulating the coating process",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C23C14/548",
+      "description": "Controlling the composition",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C23C14/562",
+      "description": "Apparatus specially adapted for continuous coating; Arrangements for maintaining the vacuum, e.g. vacuum locks for coating elongated substrates",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C23C16/45519",
+      "description": "Inert gas curtains",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C23C16/52",
+      "description": "Controlling or regulating the coating process",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C23C16/545",
+      "description": "Apparatus specially adapted for continuous coating for coating elongated substrates",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2004/027",
+      "description": "Negative electrodes",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2220/30",
+      "description": "Batteries in portable systems, e.g. mobile phone, laptop",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02E60/10",
+      "description": "Energy storage using batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02P70/50",
+      "description": "Manufacturing or production processes characterised by the final manufactured product",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02T10/70",
+      "description": "Energy storage systems for electromobility, e.g. batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y10T29/49115",
+      "description": "Electric battery cell making including coating or impregnating",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    }
+  ],
+  "abstract": "A system and method of forming a thin film battery includes a substrate, a first current collector formed on the substrate, a cathode layer formed on a portion of the first current collector, a solid layer of electrolyte material formed on the cathode layer, a silicon-metal thin film anode layer formed on the solid layer of electrolyte material and a second current collector electrically coupled to the silicon-metal thin film anode layer. A method and a system for forming the thin film battery are also disclosed.",
+  "description_link": "https://serpapi.com/searches/6894653e9a1f2ce9a63af9ad/google_patents_details/description.html",
+  "claims": [
+    "1. A battery comprising:\na substrate; a first current collector formed on the substrate; a cathode layer formed on a portion of the first current collector; a layer of solid electrolyte material formed on the cathode layer; a silicon-metal thin film anode layer formed on the layer of electrolyte material; and a second current collector electrically coupled to the silicon-metal thin film anode layer.",
+    "2. The battery of claim 1, wherein the silicon-metal thin film anode layer includes a plurality of pairs of alternating layers of material wherein a first layer of the pair of alternating layers contains silicon and a second layer of the pair of alternating layers contains at least one of carbon, tin, silver, aluminum, indium, titanium, thallium or copper or combinations thereof.",
+    "3. The battery of claim 1, wherein the silicon-metal thin film anode layer includes a plurality of pairs of alternating layers of material wherein each pair of the plurality of pairs of alternating layers has a thickness of between about 2 nanometers and about 500 nanometers.",
+    "4. The battery of claim 1, wherein the silicon-metal thin film anode layer includes a plurality of pairs of alternating layers of material wherein a first layer of the pair of alternating layers has a thickness of between about 1 nanometer and about 499 nanometers.",
+    "5. The battery of claim 1, wherein the silicon-metal thin film anode layer includes a plurality of pairs of alternating layers of material wherein a second layer of the pair of alternating layers has a thickness of between about 1 nanometer and about 499 nanometers.",
+    "6. The battery of claim 1, wherein the silicon-metal thin film anode layer includes a plurality of pairs of alternating layers of material wherein the silicon-metal thin film anode includes between about 1% to about 99% of a first one of the pair of alternating layers of material and wherein the silicon-metal thin film anode includes between about 99% to about 1% of a second one of the pair of alternating layers of material.",
+    "7. The battery of claim 1, wherein a sum of the thickness of the first current collector, the cathode layer of lithium ion containing material, the layer of electrolyte material and the silicon-metal thin film anode layer is between about 10 micrometers to about 50 micrometers",
+    "8. The battery of claim 1, wherein the anode layer has a thickness of between about 2 and about 10 um.",
+    "9. The battery of claim 1, wherein the solid electrolyte layer has a thickness of between about 0.50 to about 10 um.",
+    "10. The battery of claim 1, wherein the silicon-metal thin film anode layer has a thickness of between about 2 micrometers and about 10 micrometers.",
+    "11. The battery of claim 1, wherein the substrate is a flexible substrate.",
+    "12. A method of forming a thin film battery comprising:\nforming a first current collector on a substrate; forming a cathode layer of the first current collector; forming a solid electrolyte layer on the cathode layer; forming silicon-metal thin film anode layer on the electrolyte layer; and coupling the silicon-metal thin film anode layer to a second current collector.",
+    "13. The method of claim 12, wherein the silicon-metal thin film anode layer includes a plurality of pairs of alternating layers of material wherein each pair of the plurality of pairs of alternating layers has a thickness of between about 2 nanometers and about 500 nanometers.",
+    "14. The method of claim 13, wherein the plurality of pairs of alternating layers of material are formed in a single processing chamber having at least two sources and a transport system and wherein forming the alternating layers of material includes transporting the substrate across each one of the at least two sources in an alternating manner.",
+    "15. The method of claim 13, wherein the plurality of pairs of alternating layers of material are formed in a rotary processing chamber having at least two sources and a rotary transport system and wherein forming the alternating layers of material includes transporting the substrate across each one of the at least two sources in an alternating manner.",
+    "16. A system for making a thin film battery comprising:\na chamber including:\nat least two sources;\na transport system capable of transporting a substrate across each one of the at least two sources in an alternating manner;",
+    "17. The system of claim 16, wherein the chamber further includes a gas curtain between each of the at least two sources.",
+    "18. The system of claim 16, wherein the chamber further includes a partial wall between each of the at least two sources.",
+    "19. The system of claim 16, further comprising a controller including:\nlogic stored on a computer readable medium for forming a first current collector on a substrate; logic stored on a computer readable medium for forming a cathode layer on the first current collector; logic stored on a computer readable medium for forming an electrolyte layer on the cathode layer; logic stored on a computer readable medium for forming silicon-metal thin film anode layer on the electrolyte layer; and logic stored on a computer readable medium for coupling the silicon-metal thin film anode layer to a second current collector.",
+    "20. The system of claim 19, wherein the logic stored on a computer readable medium for forming silicon-metal thin film anode layer on the electrolyte layer includes logic stored on a computer readable medium for forming a plurality of pairs of alternating layers of material wherein each pair of the plurality of pairs of alternating layers has a thickness of between about 2 nanometers and about 500 nanometers."
+  ],
+  "child_applications": [
+    {
+      "application_number": "US15/333,027",
+      "relation_type": "Division",
+      "representative_publication": "US10535868B2",
+      "primary_language": "en",
+      "priority_date": "2013-01-25",
+      "filing_date": "2016-10-24",
+      "title": "System, method and apparatus for forming a thin film lithium ion battery"
+    }
+  ],
+  "priority_applications": [
+    {
+      "application_number": "US13/750,825",
+      "representative_publication": "US9478797B2",
+      "primary_language": "en",
+      "priority_date": "2013-01-25",
+      "filing_date": "2013-01-25",
+      "title": "System, method and apparatus for forming a thin film lithium ion battery"
+    },
+    {
+      "application_number": "CN201480006163.9A",
+      "representative_publication": "CN105027332B",
+      "primary_language": "en",
+      "priority_date": "2013-01-25",
+      "filing_date": "2014-01-17",
+      "title": "System, method and apparatus for forming thin film lithium ion batteries"
+    },
+    {
+      "application_number": "JP2015555198A",
+      "representative_publication": "JP6182618B2",
+      "primary_language": "en",
+      "priority_date": "2013-01-25",
+      "filing_date": "2014-01-17",
+      "title": "Thin film lithium ion battery and method for forming the same"
+    },
+    {
+      "application_number": "EP14743019.3A",
+      "representative_publication": "EP2948995B1",
+      "primary_language": "en",
+      "priority_date": "2013-01-25",
+      "filing_date": "2014-01-17",
+      "title": "System, method and apparatus for forming a thin film lithium ion battery"
+    },
+    {
+      "application_number": "KR1020157022766A",
+      "representative_publication": "KR101820584B1",
+      "primary_language": "en",
+      "priority_date": "2013-01-25",
+      "filing_date": "2014-01-17",
+      "title": "System, method and apparatus for forming a thin film lithium ion battery"
+    },
+    {
+      "application_number": "PCT/US2014/012095",
+      "representative_publication": "WO2014116522A1",
+      "primary_language": "en",
+      "priority_date": "2013-01-25",
+      "filing_date": "2014-01-17",
+      "title": "System, method and apparatus for forming a thin film lithium ion battery"
+    },
+    {
+      "application_number": "US15/333,027",
+      "representative_publication": "US10535868B2",
+      "primary_language": "en",
+      "priority_date": "2013-01-25",
+      "filing_date": "2016-10-24",
+      "title": "System, method and apparatus for forming a thin film lithium ion battery"
+    }
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "US13/750,825",
+      "representative_publication": "US9478797B2",
+      "primary_language": "en",
+      "priority_date": "2013-01-25",
+      "filing_date": "2013-01-25",
+      "title": "System, method and apparatus for forming a thin film lithium ion battery"
+    }
+  ],
+  "family_id": "51223264",
+  "patent_citations": {
+    "original": [
+      {
+        "publication_number": "US20020048705A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2000-11-18",
+        "publication_date": "2002-04-25",
+        "assignee_original": "Samsung Sdi Co. Ltd.",
+        "title": "Anode thin film for lithium secondary battery",
+        "patent_id": "patent/US20020048705A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20020048705A1%2Fen"
+      },
+      {
+        "publication_number": "US20050074673A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2001-08-25",
+        "publication_date": "2005-04-07",
+        "assignee_original": "Samsung Sdi Co., Ltd.",
+        "title": "Thin film for anode of lithium secondary battery and manufacturing method thereof",
+        "patent_id": "patent/US20050074673A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20050074673A1%2Fen"
+      },
+      {
+        "publication_number": "US20080032236A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2006-07-18",
+        "publication_date": "2008-02-07",
+        "assignee_original": "Wallace Mark A",
+        "title": "Method and apparatus for solid-state microbattery photolithographic manufacture, singulation and passivation",
+        "patent_id": "patent/US20080032236A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20080032236A1%2Fen"
+      },
+      {
+        "publication_number": "US20090317664A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2006-08-22",
+        "publication_date": "2009-12-24",
+        "assignee_original": "Koninklijke Philips Electronics N.V.",
+        "title": "Electrochemical energy source, and method for manufacturing of such an electrochemical energy source",
+        "patent_id": "patent/US20090317664A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20090317664A1%2Fen"
+      },
+      {
+        "publication_number": "US20120040233A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-10-27",
+        "publication_date": "2012-02-16",
+        "assignee_original": "Sakti3, Inc.",
+        "title": "Barrier for thin film lithium batteries made on flexible substrates and related methods",
+        "patent_id": "patent/US20120040233A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20120040233A1%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "US5411592A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1994-06-06",
+        "publication_date": "1995-05-02",
+        "assignee_original": "Ovonic Battery Company, Inc.",
+        "title": "Apparatus for deposition of thin-film, solid state batteries",
+        "patent_id": "patent/US5411592A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS5411592A%2Fen"
+      },
+      {
+        "publication_number": "US6318384B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1999-09-24",
+        "publication_date": "2001-11-20",
+        "assignee_original": "Applied Materials, Inc.",
+        "title": "Self cleaning method of forming deep trenches in silicon substrates",
+        "patent_id": "patent/US6318384B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS6318384B1%2Fen"
+      },
+      {
+        "publication_number": "KR100389908B1",
+        "primary_language": "en",
+        "priority_date": "2000-11-18",
+        "publication_date": "2003-07-04",
+        "assignee_original": "\uc0bc\uc131\uc5d0\uc2a4\ub514\uc544\uc774 \uc8fc\uc2dd\ud68c\uc0ac",
+        "title": "Anode thin film for Lithium secondary battery",
+        "patent_id": "patent/KR100389908B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR100389908B1%2Fen"
+      },
+      {
+        "publication_number": "JP5089276B2",
+        "primary_language": "en",
+        "priority_date": "2003-11-28",
+        "publication_date": "2012-12-05",
+        "assignee_original": "\u30d1\u30ca\u30bd\u30cb\u30c3\u30af\u682a\u5f0f\u4f1a\u793e",
+        "title": "Energy device and manufacturing method thereof",
+        "patent_id": "patent/JP5089276B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5089276B2%2Fen"
+      },
+      {
+        "publication_number": "US7816032B2",
+        "primary_language": "en",
+        "priority_date": "2003-11-28",
+        "publication_date": "2010-10-19",
+        "assignee_original": "Panasonic Corporation",
+        "title": "Energy device and method for producing the same",
+        "patent_id": "patent/US7816032B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS7816032B2%2Fen"
+      },
+      {
+        "publication_number": "JP2005197080A",
+        "primary_language": "en",
+        "priority_date": "2004-01-07",
+        "publication_date": "2005-07-21",
+        "assignee_original": "Nec Corp",
+        "title": "Anode for secondary battery and secondary battery using it",
+        "patent_id": "patent/JP2005197080A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2005197080A%2Fen"
+      },
+      {
+        "publication_number": "WO2006082846A1",
+        "primary_language": "en",
+        "priority_date": "2005-02-02",
+        "publication_date": "2006-08-10",
+        "assignee_original": "Geomatec Co., Ltd.",
+        "title": "Thin-film solid secondary cell",
+        "patent_id": "patent/WO2006082846A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2006082846A1%2Fen"
+      },
+      {
+        "publication_number": "JP4984553B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2006-01-30",
+        "publication_date": "2012-07-25",
+        "assignee_original": "\u30bd\u30cb\u30fc\u682a\u5f0f\u4f1a\u793e",
+        "title": "Secondary battery negative electrode and secondary battery using the same",
+        "patent_id": "patent/JP4984553B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4984553B2%2Fen"
+      },
+      {
+        "publication_number": "KR100878718B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2007-08-28",
+        "publication_date": "2009-01-14",
+        "assignee_original": "\ud55c\uad6d\uacfc\ud559\uae30\uc220\uc5f0\uad6c\uc6d0",
+        "title": "Silicon thin film anode for lithium secondary battery, manufacturing method thereof and lithium secondary battery comprising same",
+        "patent_id": "patent/KR100878718B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR100878718B1%2Fen"
+      },
+      {
+        "publication_number": "JP2010121195A",
+        "primary_language": "en",
+        "priority_date": "2008-11-21",
+        "publication_date": "2010-06-03",
+        "assignee_original": "Mitsubishi Heavy Ind Ltd",
+        "title": "Cvd film deposition apparatus and film deposition method",
+        "patent_id": "patent/JP2010121195A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2010121195A%2Fen"
+      },
+      {
+        "publication_number": "US8118982B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-03-06",
+        "publication_date": "2012-02-21",
+        "assignee_original": "Applied Materials, Inc.",
+        "title": "Gas flow set-up for multiple, interacting reactive sputter sources",
+        "patent_id": "patent/US8118982B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8118982B2%2Fen"
+      },
+      {
+        "publication_number": "FR2943181B1",
+        "primary_language": "en",
+        "priority_date": "2009-03-16",
+        "publication_date": "2011-05-13",
+        "assignee_original": "Commissariat Energie Atomique",
+        "title": "LITHIUM MICROBATTERIUM AND METHOD FOR MANUFACTURING THE SAME",
+        "patent_id": "patent/FR2943181B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FFR2943181B1%2Fen"
+      },
+      {
+        "publication_number": "US20110290175A1",
+        "primary_language": "en",
+        "priority_date": "2009-06-07",
+        "publication_date": "2011-12-01",
+        "assignee_original": "Veeco Instruments, Inc.",
+        "title": "Multi-Chamber CVD Processing System",
+        "patent_id": "patent/US20110290175A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20110290175A1%2Fen"
+      },
+      {
+        "publication_number": "US9478797B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2013-01-25",
+        "publication_date": "2016-10-25",
+        "assignee_original": "Applejack 199 L.P.",
+        "title": "System, method and apparatus for forming a thin film lithium ion battery",
+        "patent_id": "patent/US9478797B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9478797B2%2Fen"
+      }
+    ]
+  },
+  "cited_by": {
+    "original": [
+      {
+        "publication_number": "US20150140394A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2013-11-13",
+        "publication_date": "2015-05-21",
+        "assignee_original": "R.R. Donnelley & Sons Company",
+        "title": "Battery",
+        "patent_id": "patent/US20150140394A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20150140394A1%2Fen"
+      },
+      {
+        "publication_number": "US20150280289A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2014-03-31",
+        "publication_date": "2015-10-01",
+        "assignee_original": "Infineon Technologies Ag",
+        "title": "Lithium Ion Battery, Integrated Circuit and Method of Manufacturing a Lithium Ion Battery",
+        "patent_id": "patent/US20150280289A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20150280289A1%2Fen"
+      },
+      {
+        "publication_number": "US20150357649A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2014-06-05",
+        "publication_date": "2015-12-10",
+        "assignee_original": "The Aerospace Corporation",
+        "title": "Battery and method of assembling same",
+        "patent_id": "patent/US20150357649A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20150357649A1%2Fen"
+      },
+      {
+        "publication_number": "US20170067156A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-09-04",
+        "publication_date": "2017-03-09",
+        "assignee_original": "Lam Research Corporation",
+        "title": "Plasma Excitation for Spatial Atomic Layer Deposition (ALD) Reactors",
+        "patent_id": "patent/US20170067156A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20170067156A1%2Fen"
+      },
+      {
+        "publication_number": "US9917333B2",
+        "primary_language": "en",
+        "priority_date": "2014-03-31",
+        "publication_date": "2018-03-13",
+        "assignee_original": "Infineon Technologies Ag",
+        "title": "Lithium ion battery, integrated circuit and method of manufacturing a lithium ion battery",
+        "patent_id": "patent/US9917333B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9917333B2%2Fen"
+      },
+      {
+        "publication_number": "US20180287131A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-03-30",
+        "publication_date": "2018-10-04",
+        "assignee_original": "International Business Machines Corporation",
+        "title": "Anode structure for solid-state lithium-based thin-film battery",
+        "patent_id": "patent/US20180287131A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20180287131A1%2Fen"
+      },
+      {
+        "publication_number": "WO2018197750A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-04-24",
+        "publication_date": "2018-11-01",
+        "assignee_original": "Aalto University Foundation Sr",
+        "title": "Li-organic 3d thin-film microbattery",
+        "patent_id": "patent/WO2018197750A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2018197750A1%2Fen"
+      },
+      {
+        "publication_number": "US20180358659A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-06-09",
+        "publication_date": "2018-12-13",
+        "assignee_original": "Robert Bosch Gmbh",
+        "title": "Battery Cell with Anode Protective Layer",
+        "patent_id": "patent/US20180358659A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20180358659A1%2Fen"
+      },
+      {
+        "publication_number": "WO2020016601A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-07-20",
+        "publication_date": "2020-01-23",
+        "assignee_original": "Dyson Technology Limited",
+        "title": "Energy storage device",
+        "patent_id": "patent/WO2020016601A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2020016601A1%2Fen"
+      },
+      {
+        "publication_number": "GB2575787A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-07-20",
+        "publication_date": "2020-01-29",
+        "assignee_original": "Dyson Technology Ltd",
+        "title": "Stack for an energy storage device",
+        "patent_id": "patent/GB2575787A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FGB2575787A%2Fen"
+      },
+      {
+        "publication_number": "GB2575792A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-07-20",
+        "publication_date": "2020-01-29",
+        "assignee_original": "Dyson Technology Ltd",
+        "title": "Stack for an energy storage device",
+        "patent_id": "patent/GB2575792A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FGB2575792A%2Fen"
+      },
+      {
+        "publication_number": "US10573835B2",
+        "primary_language": "en",
+        "priority_date": "2014-12-22",
+        "publication_date": "2020-02-25",
+        "assignee_original": "Nokia Technologies Oy",
+        "title": "Modular electronics apparatuses and methods",
+        "patent_id": "patent/US10573835B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10573835B2%2Fen"
+      },
+      {
+        "publication_number": "US10622680B2",
+        "primary_language": "en",
+        "priority_date": "2017-04-06",
+        "publication_date": "2020-04-14",
+        "assignee_original": "International Business Machines Corporation",
+        "title": "High charge rate, large capacity, solid-state battery",
+        "patent_id": "patent/US10622680B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10622680B2%2Fen"
+      },
+      {
+        "publication_number": "JP2020512677A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-03-26",
+        "publication_date": "2020-04-23",
+        "assignee_original": "\u30a4\u30f3\u30c6\u30bb\u30eb\u30ba\u30fb\u30a4\u30f3\u30b3\u30fc\u30dd\u30ec\u30a4\u30c6\u30c3\u30c9",
+        "title": "Method of making anode component by atmospheric pressure plasma deposition, anode component, and lithium ion cell and battery containing this component",
+        "patent_id": "patent/JP2020512677A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2020512677A%2Fen"
+      },
+      {
+        "publication_number": "US10749216B2",
+        "primary_language": "en",
+        "priority_date": "2014-03-31",
+        "publication_date": "2020-08-18",
+        "assignee_original": "Infineon Technologies Ag",
+        "title": "Battery, integrated circuit and method of manufacturing a battery",
+        "patent_id": "patent/US10749216B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10749216B2%2Fen"
+      },
+      {
+        "publication_number": "US10767263B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2014-04-30",
+        "publication_date": "2020-09-08",
+        "assignee_original": "Imec Vzw",
+        "title": "Thin metal-organic framework film",
+        "patent_id": "patent/US10767263B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10767263B2%2Fen"
+      },
+      {
+        "publication_number": "US10840543B2",
+        "primary_language": "en",
+        "priority_date": "2017-03-31",
+        "publication_date": "2020-11-17",
+        "assignee_original": "The Regents Of The University Of Michigan",
+        "title": "System and method for the formation of facile lithium metal anode interface with a solid state electrolyte",
+        "patent_id": "patent/US10840543B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10840543B2%2Fen"
+      },
+      {
+        "publication_number": "US11575125B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-02-05",
+        "publication_date": "2023-02-07",
+        "assignee_original": "Uchicago Argonne, Llc",
+        "title": "Patterned anode for lithium-ion batteries",
+        "patent_id": "patent/US11575125B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11575125B2%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "US9478797B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2013-01-25",
+        "publication_date": "2016-10-25",
+        "assignee_original": "Applejack 199 L.P.",
+        "title": "System, method and apparatus for forming a thin film lithium ion battery",
+        "patent_id": "patent/US9478797B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9478797B2%2Fen"
+      },
+      {
+        "publication_number": "TWI661592B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-10-28",
+        "publication_date": "2019-06-01",
+        "assignee_original": "\u6797\u9038\u6a35",
+        "title": "Secondary battery and manufacturing method thereof",
+        "patent_id": "patent/TWI661592B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FTWI661592B%2Fen"
+      },
+      {
+        "publication_number": "DE102017001097A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-02-07",
+        "publication_date": "2018-08-09",
+        "assignee_original": "Gentherm Gmbh",
+        "title": "Electrically conductive foil",
+        "patent_id": "patent/DE102017001097A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FDE102017001097A1%2Fen"
+      },
+      {
+        "publication_number": "CN107464913B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-07-07",
+        "publication_date": "2019-12-06",
+        "assignee_original": "\u4e2d\u56fd\u822a\u53d1\u5317\u4eac\u822a\u7a7a\u6750\u6599\u7814\u7a76\u9662",
+        "title": "A method of producing all-solid-state thin-film lithium battery",
+        "patent_id": "patent/CN107464913B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN107464913B%2Fen"
+      },
+      {
+        "publication_number": "CN111213271B",
+        "primary_language": "en",
+        "priority_date": "2017-08-14",
+        "publication_date": "2023-12-12",
+        "assignee_original": "\u601d\u5c3c\u5361\u6709\u9650\u516c\u53f8",
+        "title": "Solid-state thin-film hybrid electrochemical cell",
+        "patent_id": "patent/CN111213271B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111213271B%2Fen"
+      },
+      {
+        "publication_number": "JP7646549B2",
+        "primary_language": "en",
+        "priority_date": "2019-08-09",
+        "publication_date": "2025-03-17",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793e\u534a\u5c0e\u4f53\u30a8\u30cd\u30eb\u30ae\u30fc\u7814\u7a76\u6240",
+        "title": "Anode, secondary battery, and solid-state secondary battery",
+        "patent_id": "patent/JP7646549B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP7646549B2%2Fen"
+      },
+      {
+        "publication_number": "GB2590374B",
+        "primary_language": "en",
+        "priority_date": "2019-12-11",
+        "publication_date": "2022-03-30",
+        "assignee_original": "Dyson Technology Ltd",
+        "title": "Energy storage device",
+        "patent_id": "patent/GB2590374B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FGB2590374B%2Fen"
+      },
+      {
+        "publication_number": "US11996540B2",
+        "primary_language": "en",
+        "priority_date": "2019-12-20",
+        "publication_date": "2024-05-28",
+        "assignee_original": "Intecells, Inc.",
+        "title": "Method and apparatus for making lithium ion battery electrodes",
+        "patent_id": "patent/US11996540B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11996540B2%2Fen"
+      },
+      {
+        "publication_number": "US11621411B2",
+        "primary_language": "en",
+        "priority_date": "2019-12-23",
+        "publication_date": "2023-04-04",
+        "assignee_original": "Intecells, Inc.",
+        "title": "Method of insulating lithium ion electrochemical cell components with metal oxide coatings",
+        "patent_id": "patent/US11621411B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11621411B2%2Fen"
+      },
+      {
+        "publication_number": "US12191444B2",
+        "primary_language": "en",
+        "priority_date": "2020-08-06",
+        "publication_date": "2025-01-07",
+        "assignee_original": "Samsung Electronics Co., Ltd.",
+        "title": "All-solid secondary battery and method of manufacturing the same",
+        "patent_id": "patent/US12191444B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS12191444B2%2Fen"
+      },
+      {
+        "publication_number": "KR102568235B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-10-26",
+        "publication_date": "2023-08-17",
+        "assignee_original": "\uc0bc\uc131\uc5d0\uc2a4\ub514\uc544\uc774 \uc8fc\uc2dd\ud68c\uc0ac",
+        "title": "All soilid-state battery",
+        "patent_id": "patent/KR102568235B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102568235B1%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "US10535868B2",
+      "primary_language": "en",
+      "publication_date": "2020-01-14",
+      "title": "System, method and apparatus for forming a thin film lithium ion battery",
+      "patent_id": "patent/US10535868B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10535868B2%2Fen"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "15186860724793437823",
+      "scholar_authors": "Moitzheim et al.",
+      "publication_date": "2019",
+      "title": "Advances in 3D thin\u2010film Li\u2010ion batteries",
+      "patent_id": "scholar/15186860724793437823",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F15186860724793437823"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP7679307B2",
+      "primary_language": "en",
+      "publication_date": "2025-05-19",
+      "title": "Surface protection of lithium metal anodes",
+      "patent_id": "patent/JP7679307B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP7679307B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US8603195B2",
+      "primary_language": "en",
+      "publication_date": "2013-12-10",
+      "title": "3D approach on battery and supercapitor fabrication by initiation chemical vapor deposition techniques",
+      "patent_id": "patent/US8603195B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8603195B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US9105921B2",
+      "primary_language": "en",
+      "publication_date": "2015-08-11",
+      "title": "Porous amorphous silicon\u2014carbon nanotube composite based electrodes for battery applications",
+      "patent_id": "patent/US9105921B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9105921B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR101772133B1",
+      "primary_language": "en",
+      "publication_date": "2017-08-28",
+      "title": "Thin-film battery methods for complexity reduction",
+      "patent_id": "patent/KR101772133B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101772133B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US11876231B2",
+      "primary_language": "en",
+      "publication_date": "2024-01-16",
+      "title": "Diffusion barrier films enabling the stability of lithium",
+      "patent_id": "patent/US11876231B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11876231B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20110212268A1",
+      "primary_language": "en",
+      "publication_date": "2011-09-01",
+      "title": "Method for high volume manufacture of electrochemical cells using physical vapor deposition",
+      "patent_id": "patent/US20110212268A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20110212268A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN113994503B",
+      "primary_language": "en",
+      "publication_date": "2024-08-06",
+      "title": "Protective interface for lithium-ion battery anodes",
+      "patent_id": "patent/CN113994503B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN113994503B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2017506409A",
+      "primary_language": "en",
+      "publication_date": "2017-03-02",
+      "title": "Deposition of solid electrolytes on electrode layers of electrochemical devices",
+      "patent_id": "patent/JP2017506409A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2017506409A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "TW201538769A",
+      "primary_language": "en",
+      "publication_date": "2015-10-16",
+      "title": "Solid state electrolyte and barrier on lithium metal and its methods",
+      "patent_id": "patent/TW201538769A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FTW201538769A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20150079481A1",
+      "primary_language": "en",
+      "publication_date": "2015-03-19",
+      "title": "Solid state electrolyte and barrier on lithium metal and its methods",
+      "patent_id": "patent/US20150079481A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20150079481A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20110200881A1",
+      "primary_language": "en",
+      "publication_date": "2011-08-18",
+      "title": "ELECTRODE FOR HIGH PEFORMANCE Li-ION BATTERIES",
+      "patent_id": "patent/US20110200881A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20110200881A1%2Fen"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "2073791609329451202",
+      "scholar_authors": "Church et al.",
+      "publication_date": "2023",
+      "title": "Thick Architected Silicon Composite Battery Electrodes Using Honeycomb Patterned Carbon Nanotube Forests",
+      "patent_id": "scholar/2073791609329451202",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F2073791609329451202"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "12833373106498541176",
+      "scholar_authors": "Lee et al.",
+      "publication_date": "2015",
+      "title": "One-minute deposition of micrometre-thick porous Si anodes for lithium ion batteries",
+      "patent_id": "scholar/12833373106498541176",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F12833373106498541176"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "12292472773096919888",
+      "scholar_authors": "Lin et al.",
+      "publication_date": "2020",
+      "title": "Effects of Alumina Films on N\u2010Doped Carbon Nanotubes/Graphene Composites as Anode Materials of Lithium\u2010Ion Batteries",
+      "patent_id": "scholar/12292472773096919888",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F12292472773096919888"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "1121056738399184520",
+      "scholar_authors": "Donders et al.",
+      "publication_date": "2010",
+      "title": "All-Solid-State Batteries: A Challenging Route Towards 3D Integration",
+      "patent_id": "scholar/1121056738399184520",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F1121056738399184520"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US9666864B1",
+      "primary_language": "en",
+      "publication_date": "2017-05-30",
+      "title": "Vertically oriented graphene-supported anode",
+      "patent_id": "patent/US9666864B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9666864B1%2Fen"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "10521886246951803397",
+      "scholar_authors": "Westover et al.",
+      "publication_date": "2025",
+      "title": "Thermal evaporation of thin Li films",
+      "patent_id": "scholar/10521886246951803397",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F10521886246951803397"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "TWI618282B",
+      "primary_language": "en",
+      "publication_date": "2018-03-11",
+      "title": "Manufacturing method for polycrystalline electrode",
+      "patent_id": "patent/TWI618282B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FTWI618282B%2Fen"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "8997014109584736851",
+      "scholar_authors": "Mukaibo et al.",
+      "publication_date": "2009",
+      "title": "Nanotechnologies for Li batteries",
+      "patent_id": "scholar/8997014109584736851",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F8997014109584736851"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN106575797A",
+      "primary_language": "en",
+      "publication_date": "2017-04-19",
+      "title": "Special LiPON mask to increase LiPON ionic conductivity and TFB fabrication yield",
+      "patent_id": "patent/CN106575797A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN106575797A%2Fen"
+    }
+  ],
+  "legal_events": [
+    {
+      "date": "2014-10-21",
+      "code": "AS",
+      "title": "Assignment",
+      "attributes": [
+        {
+          "label": "Owner name",
+          "value": "APPLEJACK 199 L,P., CALIFORNIA"
+        },
+        {
+          "label": "Free format text",
+          "value": "ASSIGNMENT OF ASSIGNORS INTEREST;ASSIGNORS:LI, WENMING;YOON, BYUNGHOON;KOO, ANN;SIGNING DATES FROM 20130604 TO 20130605;REEL/FRAME:033993/0161"
+        }
+      ]
+    },
+    {
+      "date": "2016-10-05",
+      "code": "STCF",
+      "title": "Information on status: patent grant",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PATENTED CASE"
+        }
+      ]
+    },
+    {
+      "date": "2019-10-29",
+      "code": "MAFP",
+      "title": "Maintenance fee payment",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PAYMENT OF MAINTENANCE FEE, 4TH YR, SMALL ENTITY (ORIGINAL EVENT CODE: M2551); ENTITY STATUS OF PATENT OWNER: SMALL ENTITY"
+        },
+        {
+          "label": "Year of fee payment",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "date": "2023-12-04",
+      "code": "MAFP",
+      "title": "Maintenance fee payment",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PAYMENT OF MAINTENANCE FEE, 8TH YR, SMALL ENTITY (ORIGINAL EVENT CODE: M2552); ENTITY STATUS OF PATENT OWNER: SMALL ENTITY"
+        },
+        {
+          "label": "Year of fee payment",
+          "value": "8"
+        }
+      ]
+    }
+  ],
+  "concepts": {
+    "match": [
+      {
+        "id": "239000010409",
+        "name": "thin film",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "title",
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 122
+      },
+      {
+        "id": "238000000034",
+        "name": "method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "title",
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 29
+      },
+      {
+        "id": "229910001416",
+        "name": "lithium ion",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "title",
+          "claims",
+          "description"
+        ],
+        "count": 21
+      },
+      {
+        "id": "HBBGRARXTFLTSG-UHFFFAOYSA-N",
+        "name": "Lithium ion",
+        "domain": "Chemical compound",
+        "smiles": "[Li+]",
+        "inchi_key": "HBBGRARXTFLTSG-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "title",
+          "claims",
+          "description"
+        ],
+        "count": 18
+      },
+      {
+        "id": "XUIMIQQOPSSXEZ-UHFFFAOYSA-N",
+        "name": "Silicon",
+        "domain": "Chemical compound",
+        "smiles": "[Si]",
+        "inchi_key": "XUIMIQQOPSSXEZ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 83
+      },
+      {
+        "id": "239000000758",
+        "name": "substrate",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 76
+      },
+      {
+        "id": "239000002001",
+        "name": "electrolyte material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "239000000463",
+        "name": "material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 59
+      },
+      {
+        "id": "239000003792",
+        "name": "electrolyte",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 28
+      },
+      {
+        "id": "238000012545",
+        "name": "processing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 25
+      },
+      {
+        "id": "229910052710",
+        "name": "silicon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 19
+      },
+      {
+        "id": "239000010703",
+        "name": "silicon",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 14
+      },
+      {
+        "id": "229910052718",
+        "name": "tin",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 10
+      },
+      {
+        "id": "OKTJSMMVPCPJKN-UHFFFAOYSA-N",
+        "name": "Carbon",
+        "domain": "Chemical compound",
+        "smiles": "[C]",
+        "inchi_key": "OKTJSMMVPCPJKN-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "229910052799",
+        "name": "carbon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "239000010949",
+        "name": "copper",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "239000007784",
+        "name": "solid electrolyte",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "RYGMFSIKBFXOCR-UHFFFAOYSA-N",
+        "name": "Copper",
+        "domain": "Chemical compound",
+        "smiles": "[Cu]",
+        "inchi_key": "RYGMFSIKBFXOCR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "229910052782",
+        "name": "aluminium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "XAGFODPZIPBFFR-UHFFFAOYSA-N",
+        "name": "aluminium",
+        "domain": "Chemical compound",
+        "smiles": "[Al]",
+        "inchi_key": "XAGFODPZIPBFFR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "229910052802",
+        "name": "copper",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "230000008878",
+        "name": "coupling",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "238000010168",
+        "name": "coupling process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "238000005859",
+        "name": "coupling reaction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "239000010936",
+        "name": "titanium",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "ATJFFYVFTNAWJD-UHFFFAOYSA-N",
+        "name": "Tin",
+        "domain": "Chemical compound",
+        "smiles": "[Sn]",
+        "inchi_key": "ATJFFYVFTNAWJD-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "BQCADISMDOOEFD-UHFFFAOYSA-N",
+        "name": "Silver",
+        "domain": "Chemical compound",
+        "smiles": "[Ag]",
+        "inchi_key": "BQCADISMDOOEFD-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "RTAQQCXQSZGOHL-UHFFFAOYSA-N",
+        "name": "Titanium",
+        "domain": "Chemical compound",
+        "smiles": "[Ti]",
+        "inchi_key": "RTAQQCXQSZGOHL-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910052738",
+        "name": "indium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "APFVFJFRJDLVQX-UHFFFAOYSA-N",
+        "name": "indium atom",
+        "domain": "Chemical compound",
+        "smiles": "[In]",
+        "inchi_key": "APFVFJFRJDLVQX-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910052709",
+        "name": "silver",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000004332",
+        "name": "silver",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910052716",
+        "name": "thallium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "BKVIYDNLLOSFOA-UHFFFAOYSA-N",
+        "name": "thallium",
+        "domain": "Chemical compound",
+        "smiles": "[Tl]",
+        "inchi_key": "BKVIYDNLLOSFOA-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910052719",
+        "name": "titanium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000007787",
+        "name": "solid",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "abstract",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000010410",
+        "name": "layer",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 177
+      },
+      {
+        "id": "238000000151",
+        "name": "deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 44
+      },
+      {
+        "id": "230000008021",
+        "name": "deposition",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 41
+      },
+      {
+        "id": "238000004519",
+        "name": "manufacturing process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 18
+      },
+      {
+        "id": "239000007789",
+        "name": "gas",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 16
+      },
+      {
+        "id": "WHXSMMKQMYFTQS-UHFFFAOYSA-N",
+        "name": "Lithium",
+        "domain": "Chemical compound",
+        "smiles": "[Li]",
+        "inchi_key": "WHXSMMKQMYFTQS-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 14
+      },
+      {
+        "id": "229910052744",
+        "name": "lithium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 14
+      },
+      {
+        "id": "238000003860",
+        "name": "storage",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 13
+      },
+      {
+        "id": "238000004544",
+        "name": "sputter deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 10
+      },
+      {
+        "id": "238000000231",
+        "name": "atomic layer deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "230000000873",
+        "name": "masking effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "238000005229",
+        "name": "chemical vapour deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "229910052751",
+        "name": "metal",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "239000002184",
+        "name": "metal",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "238000000623",
+        "name": "plasma-assisted chemical vapour deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "230000008569",
+        "name": "process",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "238000010586",
+        "name": "diagram",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "239000010408",
+        "name": "film",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "238000004140",
+        "name": "cleaning",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "239000004020",
+        "name": "conductor",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "238000005530",
+        "name": "etching",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "150000002500",
+        "name": "ions",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "238000005240",
+        "name": "physical vapour deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "239000010935",
+        "name": "stainless steel",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910001220",
+        "name": "stainless steel",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910032387",
+        "name": "LiCoO2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000010405",
+        "name": "anode material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000004590",
+        "name": "computer program",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000003780",
+        "name": "insertion",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "230000037431",
+        "name": "insertion",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000012212",
+        "name": "insulator",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000006138",
+        "name": "lithiation reaction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000007769",
+        "name": "metal material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "230000003287",
+        "name": "optical effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "230000002093",
+        "name": "peripheral effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229920001296",
+        "name": "polysiloxane",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000000376",
+        "name": "reactant",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229910008355",
+        "name": "Si-Sn",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910006453",
+        "name": "Si\u2014Sn",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000003575",
+        "name": "carbonaceous material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000013500",
+        "name": "data storage",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000007547",
+        "name": "defect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000013461",
+        "name": "design",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000009792",
+        "name": "diffusion process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "150000002739",
+        "name": "metals",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000002052",
+        "name": "molecular layer",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000002085",
+        "name": "persistent effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000004065",
+        "name": "semiconductor",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000002356",
+        "name": "single layer",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000013519",
+        "name": "translation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "IJGRMHOSHXDMSA-UHFFFAOYSA-N",
+        "name": "Atomic nitrogen",
+        "domain": "Chemical compound",
+        "smiles": "N#N",
+        "inchi_key": "IJGRMHOSHXDMSA-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910002993",
+        "name": "LiMnO2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910003005",
+        "name": "LiNiO2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910002097",
+        "name": "Lithium manganese(III,IV) oxide",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "FBDMJGHBCPNRGF-UHFFFAOYSA-M",
+        "name": "[OH-].[Li+].[O-2].[Mn+2]",
+        "domain": "Chemical compound",
+        "smiles": "[OH-].[Li+].[O-2].[Mn+2]",
+        "inchi_key": "FBDMJGHBCPNRGF-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910045601",
+        "name": "alloy",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000000956",
+        "name": "alloy",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+        "name": "argon",
+        "domain": "Substances",
+        "smiles": "[Ar]",
+        "inchi_key": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052786",
+        "name": "argon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "-1",
+        "name": "argon ion",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000000919",
+        "name": "ceramic",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000006243",
+        "name": "chemical reaction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000003749",
+        "name": "cleanliness",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000000354",
+        "name": "decomposition reaction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000005137",
+        "name": "deposition process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000007599",
+        "name": "discharging",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000009826",
+        "name": "distribution",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000001035",
+        "name": "drying",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000009977",
+        "name": "dual effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000005566",
+        "name": "electron beam evaporation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000000605",
+        "name": "extraction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920005570",
+        "name": "flexible polymer",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000012634",
+        "name": "fragment",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000006870",
+        "name": "function",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000010574",
+        "name": "gas phase reaction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011521",
+        "name": "glass",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910002804",
+        "name": "graphite",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010439",
+        "name": "graphite",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "BHEPBYXIRTUNPN-UHFFFAOYSA-N",
+        "name": "hydridophosphorus(.) (triplet)",
+        "domain": "Chemical compound",
+        "smiles": "[PH]",
+        "inchi_key": "BHEPBYXIRTUNPN-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000007641",
+        "name": "inkjet printing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000000608",
+        "name": "laser ablation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910000625",
+        "name": "lithium cobalt oxide",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910002102",
+        "name": "lithium manganese oxide",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "BFZPBUKRYWOWDV-UHFFFAOYSA-N",
+        "name": "lithium;oxido(oxo)cobalt",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[O-][Co]=O",
+        "inchi_key": "BFZPBUKRYWOWDV-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "VLXXBCXTUVRROQ-UHFFFAOYSA-N",
+        "name": "lithium;oxido-oxo-(oxomanganiooxy)manganese",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[O-][Mn](=O)O[Mn]=O",
+        "inchi_key": "VLXXBCXTUVRROQ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "URIIGZKXFBNRAU-UHFFFAOYSA-N",
+        "name": "lithium;oxonickel",
+        "domain": "Chemical compound",
+        "smiles": "[Li].[Ni]=O",
+        "inchi_key": "URIIGZKXFBNRAU-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000011068",
+        "name": "loading method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000014759",
+        "name": "maintenance of location",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910044991",
+        "name": "metal oxide",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000004706",
+        "name": "metal oxides",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000000203",
+        "name": "mixture",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000012986",
+        "name": "modification",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000004048",
+        "name": "modification",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000006911",
+        "name": "nucleation",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000010899",
+        "name": "nucleation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000001552",
+        "name": "radio frequency sputter deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000002441",
+        "name": "reversible effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000001338",
+        "name": "self-assembly",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000002210",
+        "name": "silicon-based material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000000126",
+        "name": "substance",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000002207",
+        "name": "thermal evaporation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000007736",
+        "name": "thin film deposition technique",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000000427",
+        "name": "thin-film deposition",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000001988",
+        "name": "toxicity",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "231100000419",
+        "name": "toxicity",
+        "domain": "Toxicity",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000012546",
+        "name": "transfer",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      }
+    ]
+  }
+}

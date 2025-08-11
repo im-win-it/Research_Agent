@@ -1,0 +1,2420 @@
+{
+  "search_metadata": {
+    "id": "6894652b1fad364ce639f5aa",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/bd5ac95287079351/6894652b1fad364ce639f5aa.json",
+    "created_at": "2025-08-07 08:34:51 UTC",
+    "processed_at": "2025-08-07 08:34:51 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/US9825302B1/en",
+    "raw_html_file": "https://serpapi.com/searches/bd5ac95287079351/6894652b1fad364ce639f5aa.html",
+    "total_time_taken": 0.89
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/US9825302B1/en"
+  },
+  "title": "Metal foil, metal foil manufacturing method and method for manufacturing electrode using the same",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/24/87/cd/069ab23e00ec8d/US9825302B1.pdf",
+  "publication_number": "US9825302B1",
+  "country": "United States",
+  "prior_art_keywords": [
+    "surface treatment",
+    "treatment solution",
+    "base substrate",
+    "metal base",
+    "conductive resin"
+  ],
+  "prior_art_date": "2016-05-23",
+  "application_number": "US15/196,548",
+  "inventors": [
+    {
+      "name": "Dal Woo SHIN",
+      "link": "https://patents.google.com/?inventor=Dal+Woo+SHIN",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Dal+Woo+SHIN"
+    },
+    {
+      "name": "Mun Soo LEE",
+      "link": "https://patents.google.com/?inventor=Mun+Soo+LEE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Mun+Soo+LEE"
+    },
+    {
+      "name": "Jin Sik SHIN",
+      "link": "https://patents.google.com/?inventor=Jin+Sik+SHIN",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Jin+Sik+SHIN"
+    },
+    {
+      "name": "So Yeon HAN",
+      "link": "https://patents.google.com/?inventor=So+Yeon+HAN",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=So+Yeon+HAN"
+    },
+    {
+      "name": "Rae Cheol Kang",
+      "link": "https://patents.google.com/?inventor=Rae+Cheol+Kang",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Rae+Cheol+Kang"
+    },
+    {
+      "name": "Ji Yoon Park",
+      "link": "https://patents.google.com/?inventor=Ji+Yoon+Park",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Ji+Yoon+Park"
+    }
+  ],
+  "assignees": [
+    "Korea Jcc Co Ltd"
+  ],
+  "priority_date": "2016-05-23",
+  "filing_date": "2016-06-29",
+  "publication_date": "2017-11-21",
+  "worldwide_applications": {
+    "2016": [
+      {
+        "filing_date": "2016-05-23",
+        "country_code": "KR",
+        "application_number": "KR1020160062864A",
+        "document_id": "patent/KR101809189B1/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active"
+      },
+      {
+        "filing_date": "2016-06-29",
+        "country_code": "US",
+        "application_number": "US15/196,548",
+        "document_id": "patent/US9825302B1/en",
+        "legal_status_cat": "active",
+        "legal_status": "Active",
+        "this_app": true
+      },
+      {
+        "filing_date": "2016-11-09",
+        "country_code": "EP",
+        "application_number": "EP16197859.8A",
+        "document_id": "patent/EP3249077A1/en",
+        "legal_status_cat": "not_active",
+        "legal_status": "Withdrawn"
+      },
+      {
+        "filing_date": "2016-12-02",
+        "country_code": "JP",
+        "application_number": "JP2016234631A",
+        "document_id": "patent/JP2017210680A/en",
+        "legal_status_cat": "active",
+        "legal_status": "Pending"
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2016-06-29",
+      "title": "Application filed by Korea Jcc Co Ltd",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "Korea Jcc Co Ltd"
+    },
+    {
+      "date": "2016-06-29",
+      "title": "Assigned to KOREA JCC CO., LTD.",
+      "type": "reassignment",
+      "assignee_search": "KOREA JCC CO., LTD.",
+      "description": [
+        "ASSIGNMENT OF ASSIGNORS INTEREST (SEE DOCUMENT FOR DETAILS).",
+        "Assignors: SHIN, JIN SIK, HAN, SO YEON, KANG, RAE CHEOL, LEE, MUN SOO, PARK, JI YOON, SHIN, DAL WOO"
+      ]
+    },
+    {
+      "date": "2017-11-21",
+      "title": "Application granted",
+      "type": "granted",
+      "critical": true
+    },
+    {
+      "date": "2017-11-21",
+      "title": "Publication of US9825302B1",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US9825302B1/en"
+    },
+    {
+      "date": "2017-11-23",
+      "title": "Publication of US20170338493A1",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US20170338493A1/en"
+    },
+    {
+      "date": "Status",
+      "title": "Active",
+      "type": "legal-status",
+      "critical": true,
+      "current": true
+    },
+    {
+      "date": "2036-06-29",
+      "title": "Anticipated expiration",
+      "type": "legal-status",
+      "critical": true
+    }
+  ],
+  "external_links": [
+    {
+      "text": "USPTO",
+      "link": "https://patft.uspto.gov/netacgi/nph-Parser?Sect1=PTO1&Sect2=HITOFF&p=1&u=/netahtml/PTO/srchnum.html&r=1&f=G&l=50&d=PALL&s1=9825302.PN."
+    },
+    {
+      "text": "USPTO PatentCenter",
+      "link": "https://patentcenter.uspto.gov/applications/15196548"
+    },
+    {
+      "text": "USPTO Assignment",
+      "link": "https://assignment.uspto.gov/patent/index.html#/patent/search/resultFilter?searchInput=9825302"
+    },
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=US&NR=9825302B1&KC=B1&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/US/15196548/1"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/US9825302"
+    }
+  ],
+  "images": [
+    "https://patentimages.storage.googleapis.com/e2/94/13/088ced1c9344b6/US09825302-20171121-D00000.png",
+    "https://patentimages.storage.googleapis.com/c1/57/1b/960bfe87a71cbf/US09825302-20171121-D00001.png",
+    "https://patentimages.storage.googleapis.com/9f/1c/af/a0b85bf7664cc9/US09825302-20171121-D00002.png",
+    "https://patentimages.storage.googleapis.com/e3/69/71/abf32029bee5df/US09825302-20171121-D00003.png",
+    "https://patentimages.storage.googleapis.com/60/71/83/23992587668eb2/US09825302-20171121-D00004.png",
+    "https://patentimages.storage.googleapis.com/f5/dd/9c/0a477225dbe9be/US09825302-20171121-D00005.png",
+    "https://patentimages.storage.googleapis.com/57/c9/52/2d531ce6f5209c/US09825302-20171121-D00006.png"
+  ],
+  "classifications": [
+    {
+      "code": "H01M4/668",
+      "description": "Composites of electroconductive material and synthetic resins",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "B05D7/14",
+      "description": "Processes, other than flocking, specially adapted for applying liquids or other fluent materials to particular surfaces or for applying particular liquids or other fluent materials to metal, e.g. car bodies",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "B05D7/24",
+      "description": "Processes, other than flocking, specially adapted for applying liquids or other fluent materials to particular surfaces or for applying particular liquids or other fluent materials for applying particular liquids or other fluent materials",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C23C22/63",
+      "description": "Treatment of copper or alloys based thereon",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C23C22/66",
+      "description": "Treatment of aluminium or alloys based thereon",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "C23C26/00",
+      "description": "Coating not provided for in groups C23C2/00\u00a0-\u00a0C23C24/00",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01G11/66",
+      "description": "Current collectors",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01G11/68",
+      "description": "Current collectors characterised by their material",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01G11/84",
+      "description": "Processes for the manufacture of hybrid or EDL capacitors, or components thereof",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0525",
+      "description": "Rocking-chair batteries, i.e. batteries with lithium insertion or intercalation in both electrodes; Lithium-ion batteries",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/0404",
+      "description": "Methods of deposition of the material by coating on electrode collectors",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/525",
+      "description": "Selection of substances as active materials, active masses, active liquids of inorganic oxides or hydroxides of nickel, cobalt or iron of mixed oxides or hydroxides containing iron, cobalt or nickel for inserting or intercalating light metals, e.g. LiNiO2, LiCoO2 or LiCoOxFy",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/583",
+      "description": "Carbonaceous material, e.g. graphite-intercalation compounds or CFx",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/623",
+      "description": "Binders being polymers fluorinated polymers",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/661",
+      "description": "Metal or alloys, e.g. alloy coatings",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/663",
+      "description": "Selection of materials containing carbon or carbonaceous materials as conductive part, e.g. graphite, carbon fibres",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M4/667",
+      "description": "Composites in the form of layers, e.g. coatings",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "B05D2502/00",
+      "description": "Acrylic polymers",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/052",
+      "description": "Li-accumulators",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02E60/10",
+      "description": "Energy storage using batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02E60/13",
+      "description": "Energy storage using capacitors",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    }
+  ],
+  "abstract": "Provided are a metal foil, a metal foil manufacturing method and a method for manufacturing an electrode using the same, in which the adhesion between the metal foil and a conductive resin layer and the coating performance of the conductive resin layer can be improved by treating the surface of the metal foil. The metal foil comprises: a metal base substrate; a surface treatment layer formed on at least one surface of the metal base substrate by treating the surface of the metal base substrate; and a conductive resin layer applied to the surface of the surface treatment layer, wherein the surface treatment layer has a surface energy of 34-46 dyne/cm.",
+  "description_link": "https://serpapi.com/searches/6894652b1fad364ce639f5aa/google_patents_details/description.html",
+  "claims": [
+    "1. A method for manufacturing a metal foil, comprising the steps of:\npreparing a surface treatment solution;\ntreating a surface of a metal base substrate by dipping a metal base substrate in the surface treatment solution while spraying the surface treatment solution onto the surface of the metal base substrate, thereby forming a surface treatment layer on the metal base substrate; and\napplying a conductive resin to the surface of the surface treatment layer to form a conductive resin layer,\nwherein the surface treatment solution is prepared by mixing 3-10 wt % of an alkaline metal oxide, 0.1-10 wt % of a surfactant, 0.5-10 wt % of a reducing agent and 70-96.4 wt % of deionized water to prepare an undiluted surface treatment solution, and diluting 3-10 wt % of the undiluted surface treatment solution with 90-97 wt % of deionized water.",
+    "2. The method of claim 1, wherein the alkaline metal oxide that is used in the step of preparing the surface treatment solution is one selected from among sodium hydroxide, sodium carbonate, and sodium metasilicate; the surfactant is selected from among sodium oleate, polyoxyethylene alkylphenyl ether, and sodium myristate; and the reducing agent is selected from among sodium metasilicate, sodium silicate, benzthiazol, and benzimidazole.",
+    "3. The method of claim 1, wherein\nthe surface treatment solution is prepared using sodium hydroxide as the alkaline metal oxide, sodium oleate as the surfactant, and sodium metasilicate as the reducing agent; or\nthe surface treatment solution is prepared using sodium carbonate as the alkaline metal oxide, polyoxyethylene alkylphenyl ether as the surfactant, and sodium silicate as the reducing agent; or\nthe surface treatment solution is prepared using sodium metasilicate as the alkaline metal oxide, sodium myristate as the surfactant, and benzthiazol or benzimidazole as the reducing agent.",
+    "4. The method of claim 1, wherein\nthe surface treatment solution is prepared by mixing 3-8 wt % sodium hydroxide as an alkaline metal oxide, 0.1-1 wt % of sodium oleate as a surfactant, 0.5-3 wt % sodium metasilicate of a reducing agent and 88-96.4 wt % of deionized water to prepare an undiluted surface treatment solution, and diluting 3-10 wt % of the undiluted surface treatment solution with 90-97 wt % of deionized water, and treating the surface of the metal base substrate with the surface treatment solution having the above-described composition is performed by dipping the metal base substrate in the surface treatment solution for 3-13 seconds in a state in which the surface treatment solution is maintained at a temperature of 60 to 70\u00b0 C.;\nthe surface treatment solution is prepared by mixing 4-10 wt % sodium carbonate as as an alkaline metal oxide, 3-10 wt % of polyoxyethylene alkylphenyl ether as the surfactant, 4-6 wt % sodium silicate of a reducing agent and 74-89 wt % of deionized water to prepare an undiluted surface treatment solution, and diluting 3-10 wt % of the undiluted surface treatment solution with 90-97 wt % of deionized water, and treating the surface of the metal base substrate with the surface treatment solution having the above-described composition is performed by dipping the metal base substrate in the surface treatment solution for 5-15 seconds in a state in which the surface treatment solution is maintained at a temperature of 70 to 80\u00b0 C.; or\nthe surface treatment solution is prepared by mixing 5-10 wt % sodium metasilicate as an alkaline metal oxide, 0.1-8 wt % sodium myristate of as the surfactant, 0.1-3 wt % benzthiazol or benzimidazole of a reducing agent and 79-94.8 wt % of deionized water to prepare an undiluted surface treatment solution, and diluting 3-10 wt % of the undiluted surface treatment solution with 90-97 wt % of deionized water, and treating the surface of the metal base substrate with the surface treatment solution having the above-described composition is performed by dipping the metal base substrate in the surface treatment solution for 10-20 seconds in a state in which the surface treatment solution is maintained at a temperature of 75 to 85\u00b0 C.",
+    "5. The method of claim 1, wherein the metal base substrate that is used in the step of treating the surface of the metal base substrate is formed in a foil shape and made of aluminum or copper, and\nthe step of forming the surface treatment layer comprises:\nstoring the surface treatment solution in a surface treatment bath; and\ndipping the metal base substrate in the surface treatment solution for 3-20 seconds while spraying the surface treatment solution onto the surface of the metal base substrate through a nozzle disposed in the surface processing bath, in a state in which the surface processing solution is maintained at a temperature of 60 to 85\u00b0 C., thereby forming a surface treatment layer having a surface energy of 34-46 dyne/cm on at least one surface of the metal base substrate.",
+    "6. A method for manufacturing an electrode, comprising the steps of:\npreparing a surface treatment solution;\ntreating a surface of a metal base substrate by dipping a metal base substrate in the surface treatment solution while spraying the surface treatment solution onto the surface of the metal base substrate, thereby forming a surface treatment layer on the metal base substrate;\napplying a conductive resin to the surface of the surface treatment layer to form a conductive resin layer; and\napplying an electrode material to the surface of the conductive resin layer to form an electrode material layer,\nwherein the surface treatment solution is prepared by mixing 3-10 wt % of an alkaline metal oxide, 0.1-10 wt % of a surfactant, 0.5-10 wt % of a reducing agent and 70-96.4 wt % of deionized water to prepare an undiluted surface treatment solution, and diluting 3-10 wt % of the undiluted surface treatment solution with 90-97 wt % of deionized water.",
+    "7. The method of claim 6, wherein the alkaline metal oxide that is used in the step of preparing the surface treatment solution is one selected from among sodium hydroxide, sodium carbonate, and sodium metasilicate; the surfactant is selected from among sodium oleate, polyoxyethylene alkylphenyl ether, and sodium myristate; and the reducing agent is selected from among sodium metasilicate, sodium silicate, benzthiazol, and benzimidazole.",
+    "8. The method of claim 6, wherein the metal base substrate that is used in the step of treating the surface of the metal base substrate is formed in a foil shape and made of aluminum or copper, and\nthe step of forming the surface treatment layer comprises dipping the metal base substrate in a surface processing bath containing the surface treatment solution while spraying the surface treatment solution onto the surface of the metal base substrate through a nozzle disposed in the surface processing bath, thereby forming a surface treatment layer having a surface energy of 34-46 dyne/cm on at least one surface of the metal base substrate.",
+    "9. The method of claim 6, wherein the electrode material layer that is formed in the step of forming the electrode material layer is formed of one of a cathode material and an anode material,\nwherein the cathode material is one selected from among activated carbon, LCO (lithium cobalt oxide), LMO (lithium manganese oxide), and LFP (lithium iron phosphate), and the anode material is one selected from among activated carbon, graphite, hard carbon, soft carbon, silicone, and Li4Ti5O12, and\nwherein, when activated carbon is selected as the cathode material, one of activated carbon or Li4Ti5O12 is selected and used as the anode material, and when one of LCO, LMO and LFP is selected as the cathode material, one of graphite, hard carbon, soft carbon and silicone is selected and used as the anode material."
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "KR10-2016-0062864",
+      "filing_date": "2016-05-23"
+    },
+    {
+      "application_number": "KR1020160062864A",
+      "representative_publication": "KR101809189B1",
+      "primary_language": "en",
+      "priority_date": "2016-05-23",
+      "filing_date": "2016-05-23",
+      "title": "Metal foil, metal foil manufacturing method and electrode manufacturing method using the same"
+    }
+  ],
+  "family_id": "57485285",
+  "patent_citations": {
+    "original": [
+      {
+        "publication_number": "US20090029255A1",
+        "primary_language": "en",
+        "priority_date": "2005-02-10",
+        "publication_date": "2009-01-29",
+        "assignee_original": "Showa, Denko K.K.",
+        "title": "Secondary-battery current collector, secondary-battery cathode, secondary-battery anode, secondary battery and production method thereof",
+        "patent_id": "patent/US20090029255A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20090029255A1%2Fen"
+      },
+      {
+        "publication_number": "KR101357464B1",
+        "primary_language": "en",
+        "priority_date": "2005-02-10",
+        "publication_date": "2014-02-03",
+        "assignee_original": "\uc1fc\uc640 \ub374\ucf54 \uac00\ubd80\uc2dc\ud0a4\uac00\uc774\uc0e4",
+        "title": "Secondary-battery current collector, secondary-battery cathode, secondary-battery anode, secondary battery and production method thereof",
+        "patent_id": "patent/KR101357464B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101357464B1%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "JPS6036477B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1977-06-27",
+        "publication_date": "1985-08-20",
+        "assignee_original": "\u30c7\u30a4\u30c4\u30d7\u30bd\u2212\u30eb\u682a\u5f0f\u4f1a\u793e",
+        "title": "Alkaline degreasing liquid for copper and copper alloys",
+        "patent_id": "patent/JPS6036477B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJPS6036477B2%2Fen"
+      },
+      {
+        "publication_number": "JP2831564B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1994-03-18",
+        "publication_date": "1998-12-02",
+        "assignee_original": "\u65e5\u672c\u30da\u30a4\u30f3\u30c8\u682a\u5f0f\u4f1a\u793e",
+        "title": "Alkaline cleaning solution",
+        "patent_id": "patent/JP2831564B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2831564B2%2Fen"
+      },
+      {
+        "publication_number": "US5580686A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1995-10-13",
+        "publication_date": "1996-12-03",
+        "assignee_original": "Arthur D. Little, Inc.",
+        "title": "Electrolytic cell and electrolytic process",
+        "patent_id": "patent/US5580686A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS5580686A%2Fen"
+      },
+      {
+        "publication_number": "JP3557863B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1997-08-20",
+        "publication_date": "2004-08-25",
+        "assignee_original": "\u30bd\u30cb\u30fc\u682a\u5f0f\u4f1a\u793e",
+        "title": "Protective film forming apparatus and protective film forming method",
+        "patent_id": "patent/JP3557863B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP3557863B2%2Fen"
+      },
+      {
+        "publication_number": "KR100276966B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "1998-07-31",
+        "publication_date": "2001-02-01",
+        "assignee_original": "\uc774\ubcd1\uae38",
+        "title": "Pretreatment method for metal aluminum and copper current collectors for secondary batteries",
+        "patent_id": "patent/KR100276966B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR100276966B1%2Fen"
+      },
+      {
+        "publication_number": "KR100420980B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2000-12-16",
+        "publication_date": "2004-03-02",
+        "assignee_original": "(\uc8fc)\uc544\uc774\ud2f0\uc5e0 \ucf54\ud37c\ub808\uc774\uc158 \uac74\ucd95\uc0ac\uc0ac\ubb34\uc18c",
+        "title": "Surface cleaner of aluminium ware of buildings and the method of construction",
+        "patent_id": "patent/KR100420980B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR100420980B1%2Fen"
+      },
+      {
+        "publication_number": "AU2002361680A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2001-12-13",
+        "publication_date": "2003-07-09",
+        "assignee_original": "Henkel Kommanditgesellschaft Auf Aktien",
+        "title": "Use of substituted hydroxylamines in metal phosphating processes",
+        "patent_id": "patent/AU2002361680A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FAU2002361680A1%2Fen"
+      },
+      {
+        "publication_number": "JP5249258B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2005-02-10",
+        "publication_date": "2013-07-31",
+        "assignee_original": "\u662d\u548c\u96fb\u5de5\u682a\u5f0f\u4f1a\u793e",
+        "title": "Secondary battery current collector, secondary battery positive electrode, secondary battery negative electrode, secondary battery, and production method thereof",
+        "patent_id": "patent/JP5249258B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5249258B2%2Fen"
+      },
+      {
+        "publication_number": "CN101240420A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2007-02-07",
+        "publication_date": "2008-08-13",
+        "assignee_original": "\u65e5\u4ea7\u81ea\u52a8\u8f66\u682a\u5f0f\u4f1a\u793e",
+        "title": "Surface-modified metal member and method of modifying metal surface",
+        "patent_id": "patent/CN101240420A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN101240420A%2Fen"
+      },
+      {
+        "publication_number": "US20110146064A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-08-31",
+        "publication_date": "2011-06-23",
+        "assignee_original": "Porous Power Technologies, Llc",
+        "title": "Battery Manufacturing Using Laminated Assemblies",
+        "patent_id": "patent/US20110146064A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20110146064A1%2Fen"
+      },
+      {
+        "publication_number": "MX349100B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2010-10-27",
+        "publication_date": "2017-07-11",
+        "assignee_original": "Chemetall Gmbh",
+        "title": "Aqueous composition for pretreating a metal surface before applying another coating or for treating said surface.",
+        "patent_id": "patent/MX349100B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FMX349100B%2Fen"
+      },
+      {
+        "publication_number": "CN102899655A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-09-25",
+        "publication_date": "2013-01-30",
+        "assignee_original": "\u859b\u534e",
+        "title": "Aluminum passivator",
+        "patent_id": "patent/CN102899655A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN102899655A%2Fen"
+      },
+      {
+        "publication_number": "US20150255788A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-09-26",
+        "publication_date": "2015-09-10",
+        "assignee_original": "Showa Denko K.K.",
+        "title": "Negative electrode for secondary battery and secondary battery",
+        "patent_id": "patent/US20150255788A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20150255788A1%2Fen"
+      },
+      {
+        "publication_number": "JP2014211960A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2013-04-17",
+        "publication_date": "2014-11-13",
+        "assignee_original": "\u9032\u548c\u5de5\u696d\u682a\u5f0f\u4f1a\u793e",
+        "title": "Current collector material",
+        "patent_id": "patent/JP2014211960A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2014211960A%2Fen"
+      }
+    ]
+  },
+  "cited_by": {
+    "original": [
+      {
+        "publication_number": "CN112825621A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-09-19",
+        "publication_date": "2021-05-21",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793eLg\u5316\u5b66",
+        "title": "Electrode current collector comprising resistive layer between two or more metal foils, electrode comprising same, and lithium secondary battery",
+        "patent_id": "patent/CN112825621A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN112825621A%2Fen"
+      },
+      {
+        "publication_number": "CN114375512A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-08-30",
+        "publication_date": "2022-04-19",
+        "assignee_original": "\u6b66\u85cf\u80fd\u6e90\u89e3\u51b3\u65b9\u6848\u6709\u9650\u516c\u53f8",
+        "title": "Method for manufacturing doped electrode and method for manufacturing power storage device",
+        "patent_id": "patent/CN114375512A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN114375512A%2Fen"
+      },
+      {
+        "publication_number": "US11515567B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-03-17",
+        "publication_date": "2022-11-29",
+        "assignee_original": "Asahi Kasei Kabushiki Kaisha",
+        "title": "Non-aqueous electrolyte solution, non-aqueous secondary battery, cell pack, and hybrid power system",
+        "patent_id": "patent/US11515567B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11515567B2%2Fen"
+      },
+      {
+        "publication_number": "US11532839B2",
+        "primary_language": "en",
+        "priority_date": "2017-03-17",
+        "publication_date": "2022-12-20",
+        "assignee_original": "Asahi Kasei Kabushiki Kaisha",
+        "title": "Non-aqueous secondary battery",
+        "patent_id": "patent/US11532839B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11532839B2%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "CN110676460B",
+        "primary_language": "en",
+        "priority_date": "2018-12-29",
+        "publication_date": "2022-01-18",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Electrode plate and electrochemical device",
+        "patent_id": "patent/CN110676460B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110676460B%2Fen"
+      },
+      {
+        "publication_number": "CN110661002B",
+        "primary_language": "en",
+        "priority_date": "2018-12-29",
+        "publication_date": "2021-06-29",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Electrode plate and electrochemical device",
+        "patent_id": "patent/CN110661002B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110661002B%2Fen"
+      },
+      {
+        "publication_number": "CN110660957B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-12-29",
+        "publication_date": "2020-12-04",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "An electrode pole piece and electrochemical device",
+        "patent_id": "patent/CN110660957B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110660957B%2Fen"
+      },
+      {
+        "publication_number": "JP7205717B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-01-15",
+        "publication_date": "2023-01-17",
+        "assignee_original": "\u30c8\u30e8\u30bf\u81ea\u52d5\u8eca\u682a\u5f0f\u4f1a\u793e",
+        "title": "positive electrode",
+        "patent_id": "patent/JP7205717B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP7205717B2%2Fen"
+      },
+      {
+        "publication_number": "CN110943222B",
+        "primary_language": "en",
+        "priority_date": "2019-04-15",
+        "publication_date": "2021-01-12",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Electrode plate and electrochemical device",
+        "patent_id": "patent/CN110943222B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110943222B%2Fen"
+      },
+      {
+        "publication_number": "CN110943201B",
+        "primary_language": "en",
+        "priority_date": "2019-04-15",
+        "publication_date": "2021-02-26",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "A positive electrode plate and electrochemical device",
+        "patent_id": "patent/CN110943201B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110943201B%2Fen"
+      },
+      {
+        "publication_number": "CN110943200B",
+        "primary_language": "en",
+        "priority_date": "2019-04-15",
+        "publication_date": "2021-03-09",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "An electrode pole piece and electrochemical device",
+        "patent_id": "patent/CN110943200B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110943200B%2Fen"
+      },
+      {
+        "publication_number": "CN111180665A",
+        "primary_language": "en",
+        "priority_date": "2019-06-28",
+        "publication_date": "2020-05-19",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "An electrode pole piece and electrochemical device",
+        "patent_id": "patent/CN111180665A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111180665A%2Fen"
+      },
+      {
+        "publication_number": "KR20220087033A",
+        "primary_language": "en",
+        "priority_date": "2020-12-17",
+        "publication_date": "2022-06-24",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc5d8\uc9c0\uc5d0\ub108\uc9c0\uc194\ub8e8\uc158",
+        "title": "Device and method for coating electrode slurry capable of measuring residual oil level",
+        "patent_id": "patent/KR20220087033A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20220087033A%2Fen"
+      },
+      {
+        "publication_number": "KR102668804B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2022-10-25",
+        "publication_date": "2024-05-23",
+        "assignee_original": "\ud55c\uad6d\uc81c\uc774\uc528\uc528(\uc8fc)",
+        "title": "Manufacturing method of current collector for preventing high temperature deterioration",
+        "patent_id": "patent/KR102668804B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102668804B1%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "US9825302B1",
+      "primary_language": "en",
+      "publication_date": "2017-11-21",
+      "title": "Metal foil, metal foil manufacturing method and method for manufacturing electrode using the same",
+      "patent_id": "patent/US9825302B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS9825302B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5280313B2",
+      "primary_language": "en",
+      "publication_date": "2013-09-04",
+      "title": "Lithium ion polymer battery comprising a polyolefin microporous membrane surface-modified with a hydrophilic polymer, a surface modification method thereof, and a surface-modified polyolefin microporous membrane as a separator",
+      "patent_id": "patent/JP5280313B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5280313B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN102332359B",
+      "primary_language": "en",
+      "publication_date": "2016-08-24",
+      "title": "Electrode for electrochemical device and manufacture method thereof",
+      "patent_id": "patent/CN102332359B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN102332359B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR101870097B1",
+      "primary_language": "en",
+      "publication_date": "2018-06-22",
+      "title": "Collector for electrodes, method for producing collector for electrodes, electrode, lithium ion secondary battery, redox flow battery and electric double layer capacitor",
+      "patent_id": "patent/KR101870097B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101870097B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2009087731A1",
+      "primary_language": "en",
+      "publication_date": "2009-07-16",
+      "title": "Nonaqueous electrolyte secondary battery and method for manufacturing the same",
+      "patent_id": "patent/WO2009087731A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2009087731A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN101983448B",
+      "primary_language": "en",
+      "publication_date": "2016-09-28",
+      "title": "The positive pole of lithium secondary battery and manufacture method thereof",
+      "patent_id": "patent/CN101983448B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN101983448B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6185984B2",
+      "primary_language": "en",
+      "publication_date": "2017-08-23",
+      "title": "Current collector, electrode structure, non-aqueous electrolyte battery or power storage component",
+      "patent_id": "patent/JP6185984B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6185984B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2009043641A",
+      "primary_language": "en",
+      "publication_date": "2009-02-26",
+      "title": "Nonaqueous electrolyte battery and negative electrode used for the same",
+      "patent_id": "patent/JP2009043641A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2009043641A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN101969114A",
+      "primary_language": "en",
+      "publication_date": "2011-02-09",
+      "title": "Lithium-ion secondary battery and preparation method thereof",
+      "patent_id": "patent/CN101969114A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN101969114A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2013534031A",
+      "primary_language": "en",
+      "publication_date": "2013-08-29",
+      "title": "Improved adhesion of active electrode materials to metal electrode substrates",
+      "patent_id": "patent/JP2013534031A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2013534031A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6529700B1",
+      "primary_language": "en",
+      "publication_date": "2019-06-12",
+      "title": "Current collector for power storage device, method for producing the same, and coating liquid used for the production",
+      "patent_id": "patent/JP6529700B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6529700B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "TW201843870A",
+      "primary_language": "en",
+      "publication_date": "2018-12-16",
+      "title": "Collector for electricity storage devices, method for producing same, and coating liquid used in production of same",
+      "patent_id": "patent/TW201843870A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FTW201843870A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US8298708B2",
+      "primary_language": "en",
+      "publication_date": "2012-10-30",
+      "title": "Lithium secondary battery",
+      "patent_id": "patent/US8298708B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS8298708B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5621867B2",
+      "primary_language": "en",
+      "publication_date": "2014-11-12",
+      "title": "Lithium ion secondary battery",
+      "patent_id": "patent/JP5621867B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5621867B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP5985161B2",
+      "primary_language": "en",
+      "publication_date": "2016-09-06",
+      "title": "Current collector, electrode structure, non-aqueous electrolyte battery, and power storage component",
+      "patent_id": "patent/JP5985161B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP5985161B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "ITMI951650A1",
+      "primary_language": "en",
+      "publication_date": "1997-01-28",
+      "title": "PROCEDURE FOR THE PREPARATION OF A CURRENT COLLECTOR IN CONTACT WITH THE CATHODIC MATERIAL",
+      "patent_id": "patent/ITMI951650A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FITMI951650A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN108155027B",
+      "primary_language": "en",
+      "publication_date": "2019-09-27",
+      "title": "A method for pre-intercalating lithium in the negative electrode of a lithium ion supercapacitor",
+      "patent_id": "patent/CN108155027B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN108155027B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2020533732A",
+      "primary_language": "en",
+      "publication_date": "2020-11-19",
+      "title": "Porous separation membrane and electrochemical device containing it",
+      "patent_id": "patent/JP2020533732A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2020533732A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2013154176A1",
+      "primary_language": "en",
+      "publication_date": "2013-10-17",
+      "title": "Collector, electrode structure, nonaqueous electrolyte battery, and electricity storage component",
+      "patent_id": "patent/WO2013154176A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2013154176A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN102460779A",
+      "primary_language": "en",
+      "publication_date": "2012-05-16",
+      "title": "Electropostive plate, battery, vehicle battery-mounted device, and electropositive plate manufacturing method",
+      "patent_id": "patent/CN102460779A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN102460779A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6233653B2",
+      "primary_language": "en",
+      "publication_date": "2017-11-22",
+      "title": "Method for producing non-aqueous electrolyte secondary battery",
+      "patent_id": "patent/JP6233653B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6233653B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2000182606A",
+      "primary_language": "en",
+      "publication_date": "2000-06-30",
+      "title": "Lithium battery",
+      "patent_id": "patent/JP2000182606A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2000182606A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102571885B1",
+      "primary_language": "en",
+      "publication_date": "2023-08-28",
+      "title": "Evaluation method of secondary battery",
+      "patent_id": "patent/KR102571885B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102571885B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN116072854A",
+      "primary_language": "en",
+      "publication_date": "2023-05-05",
+      "title": "Battery cell",
+      "patent_id": "patent/CN116072854A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN116072854A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP2000286167A",
+      "primary_language": "en",
+      "publication_date": "2000-10-13",
+      "title": "Method for manufacturing electrode for battery / capacitor",
+      "patent_id": "patent/JP2000286167A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP2000286167A%2Fen"
+    }
+  ],
+  "legal_events": [
+    {
+      "date": "2016-06-29",
+      "code": "AS",
+      "title": "Assignment",
+      "attributes": [
+        {
+          "label": "Owner name",
+          "value": "KOREA JCC CO., LTD., KOREA, REPUBLIC OF"
+        },
+        {
+          "label": "Free format text",
+          "value": "ASSIGNMENT OF ASSIGNORS INTEREST;ASSIGNORS:SHIN, DAL WOO;LEE, MUN SOO;SHIN, JIN SIK;AND OTHERS;SIGNING DATES FROM 20160623 TO 20160624;REEL/FRAME:039042/0981"
+        }
+      ]
+    },
+    {
+      "date": "2017-11-01",
+      "code": "STCF",
+      "title": "Information on status: patent grant",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PATENTED CASE"
+        }
+      ]
+    },
+    {
+      "date": "2021-04-28",
+      "code": "MAFP",
+      "title": "Maintenance fee payment",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PAYMENT OF MAINTENANCE FEE, 4TH YR, SMALL ENTITY (ORIGINAL EVENT CODE: M2551); ENTITY STATUS OF PATENT OWNER: SMALL ENTITY"
+        },
+        {
+          "label": "Year of fee payment",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-02",
+      "code": "MAFP",
+      "title": "Maintenance fee payment",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "PAYMENT OF MAINTENANCE FEE, 8TH YR, SMALL ENTITY (ORIGINAL EVENT CODE: M2552); ENTITY STATUS OF PATENT OWNER: SMALL ENTITY"
+        },
+        {
+          "label": "Year of fee payment",
+          "value": "8"
+        }
+      ]
+    }
+  ],
+  "concepts": {
+    "match": [
+      {
+        "id": "229910052751",
+        "name": "metal",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "title",
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 171
+      },
+      {
+        "id": "239000002184",
+        "name": "metal",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "title",
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 171
+      },
+      {
+        "id": "239000011888",
+        "name": "foil",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "title",
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 100
+      },
+      {
+        "id": "238000004519",
+        "name": "manufacturing process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "title",
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 49
+      },
+      {
+        "id": "238000000034",
+        "name": "method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "title",
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 41
+      },
+      {
+        "id": "239000011347",
+        "name": "resin",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 134
+      },
+      {
+        "id": "229920005989",
+        "name": "resin",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 134
+      },
+      {
+        "id": "239000010410",
+        "name": "layer",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 116
+      },
+      {
+        "id": "239000000758",
+        "name": "substrate",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 100
+      },
+      {
+        "id": "239000002335",
+        "name": "surface treatment layer",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 67
+      },
+      {
+        "id": "238000004381",
+        "name": "surface treatment",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 112
+      },
+      {
+        "id": "OKTJSMMVPCPJKN-UHFFFAOYSA-N",
+        "name": "Carbon",
+        "domain": "Chemical compound",
+        "smiles": "[C]",
+        "inchi_key": "OKTJSMMVPCPJKN-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 33
+      },
+      {
+        "id": "239000007772",
+        "name": "electrode material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 33
+      },
+      {
+        "id": "HEMHJVSKTPXQMS-UHFFFAOYSA-M",
+        "name": "Sodium hydroxide",
+        "domain": "Chemical compound",
+        "smiles": "[OH-].[Na+]",
+        "inchi_key": "HEMHJVSKTPXQMS-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 30
+      },
+      {
+        "id": "229910052782",
+        "name": "aluminium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 30
+      },
+      {
+        "id": "XAGFODPZIPBFFR-UHFFFAOYSA-N",
+        "name": "aluminium",
+        "domain": "Chemical compound",
+        "smiles": "[Al]",
+        "inchi_key": "XAGFODPZIPBFFR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 30
+      },
+      {
+        "id": "229910044991",
+        "name": "metal oxide",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 30
+      },
+      {
+        "id": "150000004706",
+        "name": "metal oxides",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 30
+      },
+      {
+        "id": "239000004094",
+        "name": "surface-active agent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 29
+      },
+      {
+        "id": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+        "name": "water",
+        "domain": "Chemical compound",
+        "smiles": "O",
+        "inchi_key": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 29
+      },
+      {
+        "id": "239000003638",
+        "name": "chemical reducing agent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 28
+      },
+      {
+        "id": "239000008367",
+        "name": "deionised water",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 27
+      },
+      {
+        "id": "229910021641",
+        "name": "deionized water",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 27
+      },
+      {
+        "id": "239000004115",
+        "name": "Sodium Silicate",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 26
+      },
+      {
+        "id": "NTHWMYGWWRZVTN-UHFFFAOYSA-N",
+        "name": "sodium silicate",
+        "domain": "Chemical compound",
+        "smiles": "[Na+].[Na+].[O-][Si]([O-])=O",
+        "inchi_key": "NTHWMYGWWRZVTN-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 26
+      },
+      {
+        "id": "229910052911",
+        "name": "sodium silicate",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 26
+      },
+      {
+        "id": "-1",
+        "name": "polyoxyethylene",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 19
+      },
+      {
+        "id": "235000019795",
+        "name": "sodium metasilicate",
+        "domain": "Nutrition",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 18
+      },
+      {
+        "id": "238000007598",
+        "name": "dipping method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 17
+      },
+      {
+        "id": "CDBYLPFSWZWCQE-UHFFFAOYSA-L",
+        "name": "sodium carbonate",
+        "domain": "Substances",
+        "smiles": "[Na+].[Na+].[O-]C([O-])=O",
+        "inchi_key": "CDBYLPFSWZWCQE-UHFFFAOYSA-L",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 16
+      },
+      {
+        "id": "239000010405",
+        "name": "anode material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 14
+      },
+      {
+        "id": "239000010406",
+        "name": "cathode material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 13
+      },
+      {
+        "id": "238000007865",
+        "name": "diluting",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 13
+      },
+      {
+        "id": "238000002156",
+        "name": "mixing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 13
+      },
+      {
+        "id": "238000012545",
+        "name": "processing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 12
+      },
+      {
+        "id": "BCKXLBQYZLBQEK-KVVVOXFISA-M",
+        "name": "Sodium oleate",
+        "domain": "Chemical compound",
+        "smiles": "[Na+].CCCCCCCC\\C=C/CCCCCCCC([O-])=O",
+        "inchi_key": "BCKXLBQYZLBQEK-KVVVOXFISA-M",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "HYZJCKYKOHLVJF-UHFFFAOYSA-N",
+        "name": "1H-benzimidazole",
+        "domain": "Chemical compound",
+        "smiles": "C1=CC=C2NC=NC2=C1",
+        "inchi_key": "HYZJCKYKOHLVJF-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "229920003171",
+        "name": "Poly (ethylene oxide)",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "IOJUPLGTWVMSFF-UHFFFAOYSA-N",
+        "name": "benzothiazole",
+        "domain": "Chemical compound",
+        "smiles": "C1=CC=C2SC=NC2=C1",
+        "inchi_key": "IOJUPLGTWVMSFF-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "RTZKZFJDLAIYFH-UHFFFAOYSA-N",
+        "name": "ether",
+        "domain": "Substances",
+        "smiles": "CCOCC",
+        "inchi_key": "RTZKZFJDLAIYFH-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "229910000625",
+        "name": "lithium cobalt oxide",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "BFZPBUKRYWOWDV-UHFFFAOYSA-N",
+        "name": "lithium;oxido(oxo)cobalt",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[O-][Co]=O",
+        "inchi_key": "BFZPBUKRYWOWDV-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "229910000029",
+        "name": "sodium carbonate",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "229940045845",
+        "name": "sodium myristate",
+        "domain": "Drugs",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "JUQGWKYSEXPRGL-UHFFFAOYSA-M",
+        "name": "sodium;tetradecanoate",
+        "domain": "Chemical compound",
+        "smiles": "[Na+].CCCCCCCCCCCCCC([O-])=O",
+        "inchi_key": "JUQGWKYSEXPRGL-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "238000005507",
+        "name": "spraying",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "239000000203",
+        "name": "mixture",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "GELKBWJHTRAYNV-UHFFFAOYSA-K",
+        "name": "lithium iron phosphate",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[Fe+2].[O-]P([O-])([O-])=O",
+        "inchi_key": "GELKBWJHTRAYNV-UHFFFAOYSA-K",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "229910002102",
+        "name": "lithium manganese oxide",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "VLXXBCXTUVRROQ-UHFFFAOYSA-N",
+        "name": "lithium;oxido-oxo-(oxomanganiooxy)manganese",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[O-][Mn](=O)O[Mn]=O",
+        "inchi_key": "VLXXBCXTUVRROQ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "RYGMFSIKBFXOCR-UHFFFAOYSA-N",
+        "name": "Copper",
+        "domain": "Chemical compound",
+        "smiles": "[Cu]",
+        "inchi_key": "RYGMFSIKBFXOCR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "229910002986",
+        "name": "Li4Ti5O12",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "229910002804",
+        "name": "graphite",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "239000010439",
+        "name": "graphite",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "229910052802",
+        "name": "copper",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000010949",
+        "name": "copper",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910021385",
+        "name": "hard carbon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229920001296",
+        "name": "polysiloxane",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910021384",
+        "name": "soft carbon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000011248",
+        "name": "coating agent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "abstract",
+          "description"
+        ],
+        "count": 12
+      },
+      {
+        "id": "238000000576",
+        "name": "coating method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "abstract",
+          "description"
+        ],
+        "count": 12
+      },
+      {
+        "id": "238000012360",
+        "name": "testing method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 19
+      },
+      {
+        "id": "HBBGRARXTFLTSG-UHFFFAOYSA-N",
+        "name": "Lithium ion",
+        "domain": "Chemical compound",
+        "smiles": "[Li+]",
+        "inchi_key": "HBBGRARXTFLTSG-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 16
+      },
+      {
+        "id": "229910001416",
+        "name": "lithium ion",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 16
+      },
+      {
+        "id": "238000001035",
+        "name": "drying",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 14
+      },
+      {
+        "id": "239000003990",
+        "name": "capacitor",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 12
+      },
+      {
+        "id": "239000000463",
+        "name": "material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 10
+      },
+      {
+        "id": "229920001661",
+        "name": "Chitosan",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "239000002245",
+        "name": "particle",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "SECXISVLQFMRJM-UHFFFAOYSA-N",
+        "name": "N-Methylpyrrolidone",
+        "domain": "Chemical compound",
+        "smiles": "CN1CCCC1=O",
+        "inchi_key": "SECXISVLQFMRJM-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910052799",
+        "name": "carbon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000007788",
+        "name": "liquid",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "230000014759",
+        "name": "maintenance of location",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000003921",
+        "name": "oil",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "238000005096",
+        "name": "rolling process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000002390",
+        "name": "adhesive tape",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000003125",
+        "name": "aqueous solvent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "150000001875",
+        "name": "compounds",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "230000000873",
+        "name": "masking effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000003960",
+        "name": "organic solvent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229920002981",
+        "name": "polyvinylidene fluoride",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000007921",
+        "name": "spray",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000004925",
+        "name": "Acrylic resin",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920000178",
+        "name": "Acrylic resin",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920000742",
+        "name": "Cotton",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "KMTRUDSVKNLOMY-UHFFFAOYSA-N",
+        "name": "Ethylene carbonate",
+        "domain": "Chemical compound",
+        "smiles": "O=C1OCCO1",
+        "inchi_key": "KMTRUDSVKNLOMY-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000000020",
+        "name": "Nitrocellulose",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000000853",
+        "name": "adhesive",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000001070",
+        "name": "adhesive effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000011230",
+        "name": "binding agent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000011247",
+        "name": "coating layer",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000005516",
+        "name": "engineering process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000005259",
+        "name": "measurement",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920001220",
+        "name": "nitrocellulos",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000002360",
+        "name": "preparation method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000007639",
+        "name": "printing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000004804",
+        "name": "winding",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920002101",
+        "name": "Chitin",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910001290",
+        "name": "LiPF6",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000004698",
+        "name": "Polyethylene",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000004743",
+        "name": "Polypropylene",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000001133",
+        "name": "acceleration",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000008065",
+        "name": "acid anhydrides",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000004220",
+        "name": "aggregation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000002776",
+        "name": "aggregation",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000006183",
+        "name": "anode active material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000008901",
+        "name": "benefit",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000015572",
+        "name": "biosynthetic process",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000006229",
+        "name": "carbon black",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "MYWGVEGHKGKUMM-UHFFFAOYSA-N",
+        "name": "carbonic acid;ethene",
+        "domain": "Chemical compound",
+        "smiles": "C=C.C=C.OC(O)=O",
+        "inchi_key": "MYWGVEGHKGKUMM-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000006182",
+        "name": "cathode active material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000008859",
+        "name": "change",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000004020",
+        "name": "conductor",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000001816",
+        "name": "cooling",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011889",
+        "name": "copper foil",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000004132",
+        "name": "cross linking",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000007599",
+        "name": "discharging",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000003792",
+        "name": "electrolyte",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000002474",
+        "name": "experimental method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000004676",
+        "name": "glycans",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011810",
+        "name": "insulating material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "TWNQGVIAIRXVLR-UHFFFAOYSA-N",
+        "name": "oxo(oxoalumanyloxy)alumane",
+        "domain": "Chemical compound",
+        "smiles": "O=[Al]O[Al]=O",
+        "inchi_key": "TWNQGVIAIRXVLR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920000573",
+        "name": "polyethylene",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920000642",
+        "name": "polymer",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920001155",
+        "name": "polypropylene",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920001282",
+        "name": "polysaccharide",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000005017",
+        "name": "polysaccharide",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000005381",
+        "name": "potential energy",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000008569",
+        "name": "process",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010731",
+        "name": "rolling oil",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011877",
+        "name": "solvent mixture",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000003892",
+        "name": "spreading",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000007480",
+        "name": "spreading",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      }
+    ]
+  }
+}

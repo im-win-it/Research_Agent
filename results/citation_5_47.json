@@ -1,0 +1,6439 @@
+{
+  "search_metadata": {
+    "id": "689465293a9206ccd95b679c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/33c489c4d132d5d3/689465293a9206ccd95b679c.json",
+    "created_at": "2025-08-07 08:34:49 UTC",
+    "processed_at": "2025-08-07 08:34:49 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/US20170317385A1/en",
+    "raw_html_file": "https://serpapi.com/searches/33c489c4d132d5d3/689465293a9206ccd95b679c.html",
+    "total_time_taken": 0.66
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/US20170317385A1/en"
+  },
+  "title": "Electrolyte Compositions For Rechargeable Lithium Ion Batteries",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/a4/9c/db/46a0d05e673ba8/US20170317385A1.pdf",
+  "publication_number": "US20170317385A1",
+  "country": "United States",
+  "prior_art_keywords": [
+    "compounds",
+    "group",
+    "composition according",
+    "carbonate",
+    "alkyl"
+  ],
+  "prior_art_date": "2014-12-17",
+  "application_number": "US15/533,668",
+  "inventors": [
+    {
+      "name": "Zhenghua Zhang",
+      "link": "https://patents.google.com/?inventor=Zhenghua+Zhang",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Zhenghua+Zhang"
+    },
+    {
+      "name": "Xueshan HU",
+      "link": "https://patents.google.com/?inventor=Xueshan+HU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Xueshan+HU"
+    },
+    {
+      "name": "Jianfei Zhang",
+      "link": "https://patents.google.com/?inventor=Jianfei+Zhang",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=Jianfei+Zhang"
+    }
+  ],
+  "assignees": [
+    "Shenzhen Capchem Technology Co Ltd"
+  ],
+  "priority_date": "2014-12-17",
+  "filing_date": "2014-12-17",
+  "publication_date": "2017-11-02",
+  "worldwide_applications": {
+    "2014": [
+      {
+        "filing_date": "2014-12-17",
+        "country_code": "WO",
+        "application_number": "PCT/CN2014/094032",
+        "document_id": "patent/WO2016095116A1/en",
+        "legal_status_cat": "active",
+        "legal_status": "Application Filing"
+      },
+      {
+        "filing_date": "2014-12-17",
+        "country_code": "US",
+        "application_number": "US15/533,668",
+        "document_id": "patent/US20170317385A1/en",
+        "legal_status_cat": "not_active",
+        "legal_status": "Abandoned",
+        "this_app": true
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2014-12-17",
+      "title": "Application filed by BASF Corp",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "BASF Corp"
+    },
+    {
+      "date": "2017-06-15",
+      "title": "Assigned to BASF CORPORATION",
+      "type": "reassignment",
+      "assignee_search": "BASF CORPORATION",
+      "description": [
+        "ASSIGNMENT OF ASSIGNORS INTEREST (SEE DOCUMENT FOR DETAILS).",
+        "Assignors: HU, XUESHAN, ZHANG, JIANFEI, ZHANG, ZHENGHUA"
+      ]
+    },
+    {
+      "date": "2017-10-27",
+      "title": "Assigned to SHENZHEN CAPCHEM TECHNOLOGY CO., LTD.",
+      "type": "reassignment",
+      "assignee_search": "SHENZHEN CAPCHEM TECHNOLOGY CO., LTD.",
+      "description": [
+        "ASSIGNMENT OF ASSIGNORS INTEREST (SEE DOCUMENT FOR DETAILS).",
+        "Assignors: BASF CORPORATION"
+      ]
+    },
+    {
+      "date": "2017-11-02",
+      "title": "Publication of US20170317385A1",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/US20170317385A1/en"
+    },
+    {
+      "date": "Status",
+      "title": "Abandoned",
+      "type": "legal-status",
+      "critical": true,
+      "current": true
+    }
+  ],
+  "external_links": [
+    {
+      "text": "USPTO",
+      "link": "https://appft.uspto.gov/netacgi/nph-Parser?Sect1=PTO1&Sect2=HITOFF&p=1&u=/netahtml/PTO/srchnum.html&r=1&f=G&l=50&d=PG01&s1=20170317385.PGNR."
+    },
+    {
+      "text": "USPTO PatentCenter",
+      "link": "https://patentcenter.uspto.gov/applications/15533668"
+    },
+    {
+      "text": "USPTO Assignment",
+      "link": "https://assignment.uspto.gov/patent/index.html#/patent/search/resultFilter?searchInput=20170317385"
+    },
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=US&NR=2017317385A1&KC=A1&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/US/15533668/1"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/US20170317385"
+    }
+  ],
+  "classifications": [
+    {
+      "code": "H01M10/0567",
+      "description": "Liquid materials characterised by the additives",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0525",
+      "description": "Rocking-chair batteries, i.e. batteries with lithium insertion or intercalation in both electrodes; Lithium-ion batteries",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0568",
+      "description": "Liquid materials characterised by the solutes",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/0569",
+      "description": "Liquid materials characterised by the solvents",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M2300/004",
+      "description": "Three solvents",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02E60/10",
+      "description": "Energy storage using batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    }
+  ],
+  "abstract": "One or more additives are selected from the group consisting of a) tertiary amines, b) amides, c) pyridine compounds, d) organophosphorus compounds, e) phosphonitrilic compounds, f) organoboron compounds, g) borate salts, h) anhydrides and i) nitrites are effective towards preventing color formation in electrolyte compositions for secondary Li ion batteries, which electrolyte compositions contain an organic solvent, one or more lithium salts and one or more cyclic sulfate additives. Advantageously, a combination of one or more compounds selected from the group consisting of a) tertiary amines, b) amides, c) pyridine compounds, d) organic phosphorus compounds and e) phosphonitrilic compounds is employed together with one or more compounds selected from the group consisting of f) organoboron compounds, g) borate salts, h) anhydrides and i) nitriles.",
+  "description_link": "https://serpapi.com/searches/689465293a9206ccd95b679c/google_patents_details/description.html",
+  "claims": [
+    "1. An electrolyte composition stabilized against color formation comprising an organic solvent, one or more lithium salts, one or more cyclic sulfate additives and\none or more additives selected from the group consisting of a) tertiary amines, b) amides, c) pyridine compounds, d) organophosphorus compounds, e) phosphonitrilic compounds, f) organoboron compounds, g) borate salts, h) anhydrides and i) nitriles, \n      where the cyclic sulfate additives are of formula\n      \n        \n          \n          \n             \n             \n          \n        \n      \n      where the R groups together are hydrocarbylene.",
+    "2. A composition according to claim 1 where the cyclic sulfate additives are selected from the group consisting of 1,3,2-dioxathiolane 2,2-dioxide, 1,3-propanediol cyclic sulfate, propylene sulfate (4-methyl-1,3,2-dioxathiolane 2,2-dioxide), 4-ethyl-1,3,2-dioxathiolane 2,2-dioxide and 4-propyl-1,3,2-dioxathiolane 2,2-dioxide.",
+    "3. A composition according to claim 1 where the organic solvent comprises one or more solvents selected from the group consisting of organic carbonates, sulfones, sulfoxides, esters, lactones, ethers and glymes.",
+    "4. A composition according to claim 1 where the organic solvent comprises one or more organic carbonates selected from the group consisting of ethylene carbonate, propylene carbonate, trimethylene carbonate, 1,2-butylene carbonate, dimethyl carbonate, diethyl carbonate, ethylmethyl carbonate, dipropyl carbonate, vinylene carbonate, difluoroethylene carbonate and monofluoroethylene carbonate.",
+    "5. A composition according to claim 1 where the lithium salts are selected from the group consisting of LiPF6, LiClO4, LiN(CF3SO2)2, LiAsF6 and LiCF3SO3 and where the lithium salts in total are present in the organic solvent at a level of from about 0.5 M to about 2.5 M.",
+    "6. A composition according to claim 1 comprising one or more additives selected from the group consisting of\na) tertiary amines of formula NR1R2R3 where R1, R2 and R3 are each hydrocarbyl or where R1 and R2 and/or R1 and R3 and/or R2 and R3 together are hydrocarbylene;\nb) phosphoramides or organic amides of formula R1R2NC(O)R3 where R1, R2 and R3 are each hydrogen or hydrocarbyl or R1 and R2 and/or R1 and R3 and/or R2 and R3 together are hydrocarbylene;\nc) pyridine compounds of formula\n\n      \n        \n          \n          \n             \n             \n          \n        \n        where Rx is hydrogen, halogen or hydrocarbyl;\n        d) organophosphorus compounds of formula\n      \n      \n        \n          \n          \n             \n             \n          \n        \n        where R1, R2 and R3 are independently hydrocarbyl or R1 and R2 and/or R1 and R3 and/or R2 and R3 together are hydrocarbylene;\n        e) phosphonitrilic compounds of formula\n      \n      \n        \n          \n          \n             \n             \n          \n        \n        where R4, R5, R6, R7, R8 and R9 are independently alkoxy, halogen or hydrocarbyl;\n        f) organoboron compounds of formula\n      \n      \n        \n          \n          \n             \n             \n          \n        \n        where Ry is hydrogen, alkoxy or hydrocarbyl and R1\u2032, R2\u2032 and R3\u2032 are hydrogen or hydrocarbyl;\n        g) borate salts;\n        h) phosphonic anhydrides or anhydrides of formula\n      \n      \n        \n          \n          \n             \n             \n          \n        \n        where R1 and R2 are independently hydrocarbyl or together are hydrocarbylene; and\n        i) nitriles of formula\n R1\u2014CN or NC\u2014Rz-CN\n\n\n        where R1 is hydrocarbyl and Rz is hydrocarbylene.",
+    "7. A composition according to claim 6 comprising one or more additives selected from the group consisting of\na) triethylamine, tributylamine, N,N,N\u2032,N\u2033,N\u2033-pentamethyldiethylenetriamine, N,N,N\u2032,N\u2033,N\u2032\u2033,N\u2033\u2033-hexamethyltriethylenetetraamine, N,N,N\u2032,N\u2032-tetramethylethylenediamine or triethylenediamine;\nb) N,N-dimethyl acetamide, N,N-dimethyl-trifluoroacetamide, N,N-diethyl-trifluoroacetamide, N-methyl-trifluoracetamide, 1-methyl-2-pyrrolidinone or hexamethylphosphoramide;\nc) pyridine, 2,2-dipyridyl, 4,4\u2032-dipyridyl, 4-bromopyridine, 3-chloropyridine, 2-vinylpyridine or 4-tert-butylpyridine;\nd) triphenylphosphine, triethylphosphine, tripropylphosphine, triisobutylphosphine, trihexylphosphine, trioctylphosphine, tributylphosphine, tris-pentafluorophenylphosphine or tris(4-fluorophenyl) phosphine;\ne) hexamethoxycyclotriphosphazene, phosphonitrilic chloride trimer or phosphonitrilic fluoride trimer;\nf) 4,4,6-trimethyl-1,3,2-dioxaborinane, 2-methoxy-4,4,6-trimethyl-1,3,2-dioxaborinane, 2-ethoxy-4,4,6-trimethyl-1,3,2-dioxaborinane, 2-isopropoxy-4,4,6-trimethyl-1,3,2-dioxaborinane, 2-butoxy-4,4,6-trimethyl-1,3,2-dioxaborinane, vinylboronic acid 2-methyl-2,4-pentanediol ester, phenylboronic acid neopentylglycol ester or phenylboronic acid 1,3-propanediol ester;\ng) alkali metal salts of borates selected from the group consisting of orthoborate, tetrahydroxyborate, tetraborate, tetraphenylborate, [B(3,5-(CF3)2C6H3)4]\u2212, B(C2O4)2 \u2212, difluoro(oxalato)borate, di(trifluoroacetato)oxalatoborate, B(C6F5)4 \u2212 and BF4 \u2212;\nh) succinic anhydride, glutaric anhydride, phthalic anhydride, acetic anhydride, maleic anhydride, naphthalic anhydride, propionic anhydride, citraconic anhydride, butyric anhydride, 3,4,5,6-tetrahydrophthalic anhydride, isatoic anhydride, valeric anhydride or propylphosphonic anhydride; and\ni) acetonitrile, propionitrile, butyronitrile, isobutyronitrile, 1,2-dicyanoethane, succinonitrile, 1,5-dicyanopentane, hexanedinitrile (adiponitrile), glutaronitrile or fumaronitrile.",
+    "8. A composition according to claim 1 where the cyclic sulfate compounds together with the compounds a)-i), in total, are present from about 0.01 to about 15%, by weight, based on the total weight of the electrolyte composition and where the weight:weight ratio of the one or more cyclic sulfate compounds to the one or more additives a)-i) is from about 1:9 to about 9:1.",
+    "9. A composition according to claim 1 comprising\none or more compounds selected from the group consisting of a) tertiary amines, b) amides, c) pyridine compounds, d) organic phosphorus compounds and e) phosphonitrilic compounds\nand\none or more compounds selected from the group consisting of f) organoboron compounds, g) borate salts, h) anhydrides and i) nitriles.",
+    "10. A composition according to claim 9 where the weight:weight ratio of the one or more compounds selected from the group consisting of a) to e) to the one or more compounds selected from the group consisting f) to i) is from about 1:9 to about 9:1.",
+    "11. A composition according to claim 1 further comprising one or more further additives selected from the group consisting of formulae (1) to (12)\n      \n        \n          \n          \n             \n             \n          \n        \n        \n          \n          \n             \n             \n          \n        \n        where\n        R11 and R12 are independently hydrogen, halogen, alkyl or haloalkyl;\n        R13, R14, R15 and R16 are independently hydrogen, halogen, alkyl, haloalkyl, vinyl or allyl, where at least one of R13 to R16 is vinyl or allyl;\n        R17 is hydrogen or alkyl;\n        R21 to R26 are independently hydrogen, halogen, alkyl or haloalkyl, where at least one of R21 to R26 is halogen or haloalkyl;\n        R27 to R30 are independently hydrogen, halogen, alkyl or haloalkyl, where at least one of R27 to R30 is halogen or haloalkyl;\n        R31 is an optionally substituted C1-C6alkylene, an optionally substituted C2-C6alkenylene or an optionally substituted cycloalkylene, A is C\u2550O, SO or SO2, n is 0 or 1 and X is oxygen (O) or sulfur (S);\n        R41 and R42 are independently an optionally substituted C1-C6alkyl, an optionally substituted C2-C6alkenyl or an optionally substituted C2-C6alkynyl and R43 is an optionally substituted C1-C6alkylene, an optionally substituted C2-C6alkenylene, an optionally substituted C2-C6alkynylene or an optionally substituted cycloalkylene, where the substituent is for instance halogen or C1-C6alkyl;\n        R51 to R60 independently are an optionally substituted C1-C18alkyl, alkenyl, alkynyl, alkoxy or alkylamino, or two of R51-R60 together are hydrocarbylene, where the substituent halogen atom or C1-C6alkyl;\n        R71 and R72 are independently alkyl or haloalkyl; and\n        R81 and R82 are independently alkyl.",
+    "12. A composition according to claim 1 comprising one or more further additives selected from the group consisting of vinylene carbonate (1,3-dioxol-2-one), 4-vinyl-1,3-dioxolan-2-one, 4-fluoro-1,3-dioxolan-2-one, methylene ethylene carbonate, 1,3-propane sultone, 1,4-butyl sultone, prop-1-ene-1,3-sultone, 4-(4-methyl)-1,3,2-dioxathiolane-2-oxide), 1,5,2,4-dioxadithiane-2,2,4,4-tetraoxide and ionic liquids.",
+    "13. A composition according to claim 11 where the further additives are present from about 0.01% to about 15%, based on the total weight of the electrolyte composition.",
+    "14. A rechargeable lithium ion battery comprising at least one anode, at least one cathode, a separator disposed between the electrodes and an electrolyte composition according to claim 1 in contact with the electrodes.",
+    "15. (canceled)"
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "PCT/CN2014/094032",
+      "representative_publication": "WO2016095116A1",
+      "primary_language": "en",
+      "priority_date": "2014-12-17",
+      "filing_date": "2014-12-17",
+      "title": "Electrolyte compositions for rechargeable lithium ion batteries"
+    }
+  ],
+  "family_id": "56125580",
+  "patent_citations": {
+    "original": [
+      {
+        "publication_number": "US20050019670A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2003-07-17",
+        "publication_date": "2005-01-27",
+        "assignee_original": "Khalil Amine",
+        "title": "Long life lithium batteries with stabilized electrodes",
+        "patent_id": "patent/US20050019670A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20050019670A1%2Fen"
+      },
+      {
+        "publication_number": "WO2013165077A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-04-30",
+        "publication_date": "2013-11-07",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc5d8\uc9c0\ud654\ud559",
+        "title": "Electrolyte additive, lithium secondary battery and non-aqueous electrolyte comprising additive",
+        "patent_id": "patent/WO2013165077A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2013165077A1%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "KR101111365B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2002-07-15",
+        "publication_date": "2012-03-09",
+        "assignee_original": "\uc6b0\ubca0 \uace0\uc0b0 \uac00\ubd80\uc2dc\ud0a4\uac00\uc774\uc0e4",
+        "title": "Non-aqueous electrolytic solution and lithium battery",
+        "patent_id": "patent/KR101111365B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR101111365B1%2Fen"
+      },
+      {
+        "publication_number": "JP4577482B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2004-02-06",
+        "publication_date": "2010-11-10",
+        "assignee_original": "\u65e5\u672c\u96fb\u6c17\u682a\u5f0f\u4f1a\u793e",
+        "title": "Electrolytic solution for lithium secondary battery and lithium secondary battery using the same",
+        "patent_id": "patent/JP4577482B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP4577482B2%2Fen"
+      },
+      {
+        "publication_number": "WO2009125967A2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2008-04-08",
+        "publication_date": "2009-10-15",
+        "assignee_original": "\uc8fc\uc2dd\ud68c\uc0ac \uc5d8\uc9c0\ud654\ud559",
+        "title": "Non-aqueous electrolyte for lithium secondary batteries and lithium secondary batteries containing the same",
+        "patent_id": "patent/WO2009125967A2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2009125967A2%2Fen"
+      },
+      {
+        "publication_number": "CN102324568A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-09-15",
+        "publication_date": "2012-01-18",
+        "assignee_original": "\u8bfa\u83b1\u7279\u79d1\u6280(\u82cf\u5dde)\u6709\u9650\u516c\u53f8",
+        "title": "A kind of electrolytic solution that improves lithium-ion battery gassing",
+        "patent_id": "patent/CN102324568A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN102324568A%2Fen"
+      },
+      {
+        "publication_number": "CN103378383A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-04-15",
+        "publication_date": "2013-10-30",
+        "assignee_original": "\u4f55\u5fd7\u80dc",
+        "title": "Capacitance-lithium ion secondary battery",
+        "patent_id": "patent/CN103378383A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN103378383A%2Fen"
+      },
+      {
+        "publication_number": "CN103000944B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-12-03",
+        "publication_date": "2015-02-25",
+        "assignee_original": "\u6e56\u5dde\u521b\u4e9a\u52a8\u529b\u7535\u6c60\u6750\u6599\u6709\u9650\u516c\u53f8",
+        "title": "Lithium ion battery electrolyte with high-temperature and low-temperature properties",
+        "patent_id": "patent/CN103000944B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN103000944B%2Fen"
+      },
+      {
+        "publication_number": "CN103904363A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2012-12-28",
+        "publication_date": "2014-07-02",
+        "assignee_original": "\u4e1c\u839e\u5e02\u6749\u6749\u7535\u6c60\u6750\u6599\u6709\u9650\u516c\u53f8",
+        "title": "Phosphite stabilizer and non-aqueous electrolyte containing the stabilizer",
+        "patent_id": "patent/CN103904363A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN103904363A%2Fen"
+      },
+      {
+        "publication_number": "CN103579667B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2013-11-11",
+        "publication_date": "2017-05-24",
+        "assignee_original": "\u4e1c\u839e\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Lithium ion battery",
+        "patent_id": "patent/CN103579667B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN103579667B%2Fen"
+      }
+    ]
+  },
+  "cited_by": {
+    "original": [
+      {
+        "publication_number": "US20180065997A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-09-02",
+        "publication_date": "2018-03-08",
+        "assignee_original": "Samsung Electronics Co., Ltd.",
+        "title": "Electrolyte for lithium secondary battery and lithium secondary battery including the electrolyte",
+        "patent_id": "patent/US20180065997A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20180065997A1%2Fen"
+      },
+      {
+        "publication_number": "CN109065949A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-07-19",
+        "publication_date": "2018-12-21",
+        "assignee_original": "\u5408\u80a5\u56fd\u8f69\u9ad8\u79d1\u52a8\u529b\u80fd\u6e90\u6709\u9650\u516c\u53f8",
+        "title": "High-stability lithium battery electrolyte and lithium ion battery",
+        "patent_id": "patent/CN109065949A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109065949A%2Fen"
+      },
+      {
+        "publication_number": "CN109301326A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-09-21",
+        "publication_date": "2019-02-01",
+        "assignee_original": "\u5b81\u5fb7\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "An electrolyte and electrochemical device",
+        "patent_id": "patent/CN109301326A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109301326A%2Fen"
+      },
+      {
+        "publication_number": "CN110931870A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-12-03",
+        "publication_date": "2020-03-27",
+        "assignee_original": "\u5e7f\u5dde\u5929\u8d50\u9ad8\u65b0\u6750\u6599\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Lithium ion battery electrolyte and battery with high and low temperature performance",
+        "patent_id": "patent/CN110931870A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110931870A%2Fen"
+      },
+      {
+        "publication_number": "US20200373623A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-02-16",
+        "publication_date": "2020-11-26",
+        "assignee_original": "Daikin Industries, Ltd.",
+        "title": "Electrolysis solution, electrochemical device, lithium-ion secondary battery, and module",
+        "patent_id": "patent/US20200373623A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20200373623A1%2Fen"
+      },
+      {
+        "publication_number": "CN113130994A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-12-30",
+        "publication_date": "2021-07-16",
+        "assignee_original": "\u6df1\u5733\u5e02\u7814\u4e00\u65b0\u6750\u6599\u6709\u9650\u8d23\u4efb\u516c\u53f8",
+        "title": "Electrolyte and electrochemical device comprising same",
+        "patent_id": "patent/CN113130994A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN113130994A%2Fen"
+      },
+      {
+        "publication_number": "US20210399342A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-11-21",
+        "publication_date": "2021-12-23",
+        "assignee_original": "Nippon Telegraph And Telephone Corporation",
+        "title": "Lithium Secondary Battery",
+        "patent_id": "patent/US20210399342A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20210399342A1%2Fen"
+      },
+      {
+        "publication_number": "CN113851718A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-10-15",
+        "publication_date": "2021-12-28",
+        "assignee_original": "\u5927\u8fde\u4e2d\u6bd4\u52a8\u529b\u7535\u6c60\u6709\u9650\u516c\u53f8",
+        "title": "Additive for electrolyte capable of improving low-temperature performance of lithium battery and electrolyte",
+        "patent_id": "patent/CN113851718A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN113851718A%2Fen"
+      },
+      {
+        "publication_number": "CN114899483A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2022-04-02",
+        "publication_date": "2022-08-12",
+        "assignee_original": "\u9999\u6cb3\u6606\u4ed1\u65b0\u80fd\u6e90\u6750\u6599\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Electrolyte and battery",
+        "patent_id": "patent/CN114899483A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN114899483A%2Fen"
+      },
+      {
+        "publication_number": "US11515567B2",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-03-17",
+        "publication_date": "2022-11-29",
+        "assignee_original": "Asahi Kasei Kabushiki Kaisha",
+        "title": "Non-aqueous electrolyte solution, non-aqueous secondary battery, cell pack, and hybrid power system",
+        "patent_id": "patent/US11515567B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11515567B2%2Fen"
+      },
+      {
+        "publication_number": "US11532839B2",
+        "primary_language": "en",
+        "priority_date": "2017-03-17",
+        "publication_date": "2022-12-20",
+        "assignee_original": "Asahi Kasei Kabushiki Kaisha",
+        "title": "Non-aqueous secondary battery",
+        "patent_id": "patent/US11532839B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11532839B2%2Fen"
+      },
+      {
+        "publication_number": "WO2023245331A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2022-06-20",
+        "publication_date": "2023-12-28",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Electrolyte, sodium ion secondary battery, battery module, battery pack, and electric apparatus",
+        "patent_id": "patent/WO2023245331A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2023245331A1%2Fen"
+      },
+      {
+        "publication_number": "WO2025111237A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2023-11-20",
+        "publication_date": "2025-05-30",
+        "assignee_original": "Tesla, Inc.",
+        "title": "Cyclic sulfur containing additive compounds for high voltage energy storage device electrolytes, and processes thereof",
+        "patent_id": "patent/WO2025111237A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2025111237A1%2Fen"
+      }
+    ],
+    "family_to_family": [
+      {
+        "publication_number": "CN106099187A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-07-13",
+        "publication_date": "2016-11-09",
+        "assignee_original": "\u4e1c\u839e\u5e02\u51ef\u6b23\u7535\u6c60\u6750\u6599\u6709\u9650\u516c\u53f8",
+        "title": "A kind of wide homogeneous non-aqueous electrolytic solution of warm area",
+        "patent_id": "patent/CN106099187A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN106099187A%2Fen"
+      },
+      {
+        "publication_number": "KR102460956B1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-09-02",
+        "publication_date": "2022-11-08",
+        "assignee_original": "\uc0bc\uc131\uc5d0\uc2a4\ub514\uc544\uc774 \uc8fc\uc2dd\ud68c\uc0ac",
+        "title": "Electrolyte for lithium secondary battery and lithium secondary battery including the electrolyte",
+        "patent_id": "patent/KR102460956B1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102460956B1%2Fen"
+      },
+      {
+        "publication_number": "WO2018224167A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-06-09",
+        "publication_date": "2018-12-13",
+        "assignee_original": "Bayerische Motoren Werke Aktiengesellschaft",
+        "title": "Lithium battery and use of triphenylphosphine oxide as an electrolyte additive therein",
+        "patent_id": "patent/WO2018224167A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2018224167A1%2Fen"
+      },
+      {
+        "publication_number": "CN109428078B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-08-25",
+        "publication_date": "2021-09-17",
+        "assignee_original": "\u5b81\u5fb7\u65f6\u4ee3\u65b0\u80fd\u6e90\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "Battery with a battery cell",
+        "patent_id": "patent/CN109428078B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109428078B%2Fen"
+      },
+      {
+        "publication_number": "CN109546216A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-11-23",
+        "publication_date": "2019-03-29",
+        "assignee_original": "\u73e0\u6d77\u5149\u5b87\u7535\u6c60\u6709\u9650\u516c\u53f8",
+        "title": "A kind of lithium-ion battery electrolytes and the lithium ion battery using the electrolyte",
+        "patent_id": "patent/CN109546216A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109546216A%2Fen"
+      },
+      {
+        "publication_number": "CN109638354B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-12-04",
+        "publication_date": "2021-04-09",
+        "assignee_original": "\u5357\u901a\u65b0\u5b99\u90a6\u7535\u5b50\u6750\u6599\u6709\u9650\u516c\u53f8",
+        "title": "Lithium ion battery electrolyte and lithium ion battery",
+        "patent_id": "patent/CN109638354B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109638354B%2Fen"
+      },
+      {
+        "publication_number": "KR20200137844A",
+        "primary_language": "en",
+        "priority_date": "2019-05-31",
+        "publication_date": "2020-12-09",
+        "assignee_original": "\uc5d0\uc2a4\ucf00\uc774\ucf00\ubbf8\uce7c \uc8fc\uc2dd\ud68c\uc0ac",
+        "title": "Electrolyte for secondary battery and secondary battery comprising same",
+        "patent_id": "patent/KR20200137844A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20200137844A%2Fen"
+      },
+      {
+        "publication_number": "CN111342134B",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-03-13",
+        "publication_date": "2022-09-13",
+        "assignee_original": "\u6cb3\u5357\u7535\u6c60\u7814\u7a76\u9662\u6709\u9650\u516c\u53f8",
+        "title": "Non-aqueous electrolyte for wide temperature range lithium ion battery and preparation method thereof",
+        "patent_id": "patent/CN111342134B/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111342134B%2Fen"
+      },
+      {
+        "publication_number": "WO2022172965A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-02-10",
+        "publication_date": "2022-08-18",
+        "assignee_original": "\uff2d\uff55\u30a2\u30a4\u30aa\u30cb\u30c3\u30af\u30bd\u30ea\u30e5\u30fc\u30b7\u30e7\u30f3\u30ba\u682a\u5f0f\u4f1a\u793e",
+        "title": "Nonaqueous electrolytic solution and nonaqueous electrolytic solution battery",
+        "patent_id": "patent/WO2022172965A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2022172965A1%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "US20170317385A1",
+      "primary_language": "en",
+      "publication_date": "2017-11-02",
+      "title": "Electrolyte Compositions For Rechargeable Lithium Ion Batteries",
+      "patent_id": "patent/US20170317385A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20170317385A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10355310B2",
+      "primary_language": "en",
+      "publication_date": "2019-07-16",
+      "title": "Electrolyte compositions for electrochemical devices",
+      "patent_id": "patent/US10355310B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10355310B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20180269528A1",
+      "primary_language": "en",
+      "publication_date": "2018-09-20",
+      "title": "Electrolyte for lto type lithium ion batteries",
+      "patent_id": "patent/US20180269528A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20180269528A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US7638243B2",
+      "primary_language": "en",
+      "publication_date": "2009-12-29",
+      "title": "Stabilized nonaqueous electrolytes for rechargeable batteries",
+      "patent_id": "patent/US7638243B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS7638243B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102497709B1",
+      "primary_language": "en",
+      "publication_date": "2023-02-09",
+      "title": "Silyl ester phosphinate as electrolyte additive",
+      "patent_id": "patent/KR102497709B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102497709B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20180061322A",
+      "primary_language": "en",
+      "publication_date": "2018-06-07",
+      "title": "Non-aqueous electrolyte for high-energy lithium-ion batteries",
+      "patent_id": "patent/KR20180061322A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20180061322A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20160145723A",
+      "primary_language": "en",
+      "publication_date": "2016-12-20",
+      "title": "Electrolyte compositions containing esters of dicarboxylic acids",
+      "patent_id": "patent/KR20160145723A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20160145723A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20170256819A1",
+      "primary_language": "en",
+      "publication_date": "2017-09-07",
+      "title": "Nonaqueous electrolytic solution and energy storage device using same",
+      "patent_id": "patent/US20170256819A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20170256819A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20150039751A",
+      "primary_language": "en",
+      "publication_date": "2015-04-13",
+      "title": "Non-aqueous electrolyte and power storage device using same",
+      "patent_id": "patent/KR20150039751A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20150039751A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2013187073A1",
+      "primary_language": "en",
+      "publication_date": "2013-12-19",
+      "title": "METHOD FOR STABILIZING LiPF6, ELECTROLYTE SOLUTION FOR NONAQUEOUS SECONDARY BATTERIES HAVING EXCELLENT THERMAL STABILITY, AND NONAQUEOUS SECONDARY BATTERY HAVING EXCELLENT THERMAL STABILITY",
+      "patent_id": "patent/WO2013187073A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2013187073A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US11462771B2",
+      "primary_language": "en",
+      "publication_date": "2022-10-04",
+      "title": "Nonaqueous electrolyte solution and electricity storage device using same",
+      "patent_id": "patent/US11462771B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11462771B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102780193B1",
+      "primary_language": "en",
+      "publication_date": "2025-03-14",
+      "title": "Electrolyte composition comprising oligomeric silyl ester phosphonate",
+      "patent_id": "patent/KR102780193B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102780193B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20210001837A",
+      "primary_language": "en",
+      "publication_date": "2021-01-06",
+      "title": "Electrolyte Solution Additive, Electrolyte Solution For Battery And Secondary Battery Comprising The Same",
+      "patent_id": "patent/KR20210001837A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20210001837A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20160007261A",
+      "primary_language": "en",
+      "publication_date": "2016-01-20",
+      "title": "Electrolyte for rechargeable lithium battery and rechargeable lithium battery including the same",
+      "patent_id": "patent/KR20160007261A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20160007261A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20190049876A",
+      "primary_language": "en",
+      "publication_date": "2019-05-09",
+      "title": "An electrochemical cell comprising a bifunctional phosphonic acid silyl ester",
+      "patent_id": "patent/KR20190049876A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20190049876A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20220000859A",
+      "primary_language": "en",
+      "publication_date": "2022-01-04",
+      "title": "Electrolyte Solution Additive, Electrolyte Solution For Battery And Secondary Battery Comprising The Same",
+      "patent_id": "patent/KR20220000859A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20220000859A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "JP6764345B2",
+      "primary_language": "en",
+      "publication_date": "2020-09-30",
+      "title": "Alkylbenzoate derivatives as electrolyte additives for lithium-based batteries",
+      "patent_id": "patent/JP6764345B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FJP6764345B2%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR102637861B1",
+      "primary_language": "en",
+      "publication_date": "2024-02-19",
+      "title": "Heterocyclic sulfonyl fluoride additives for electrolyte compositions for lithium batteries",
+      "patent_id": "patent/KR102637861B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR102637861B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20200403273A1",
+      "primary_language": "en",
+      "publication_date": "2020-12-24",
+      "title": "Electrolytes for rechargeable metal-sulfur batteries",
+      "patent_id": "patent/US20200403273A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20200403273A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "EP3218950B1",
+      "primary_language": "en",
+      "publication_date": "2019-01-09",
+      "title": "Acetic acid 2-[(methoxycarbonyl)oxy]methyl ester as electrolyte component",
+      "patent_id": "patent/EP3218950B1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FEP3218950B1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "WO2022025241A1",
+      "primary_language": "en",
+      "publication_date": "2022-02-03",
+      "title": "Non-aqueous electrolyte solution and power storage device using same",
+      "patent_id": "patent/WO2022025241A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2022025241A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US20170214097A1",
+      "primary_language": "en",
+      "publication_date": "2017-07-27",
+      "title": "Liquid formulations, processes for their manufacture, and use of such liquid formulations",
+      "patent_id": "patent/US20170214097A1/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS20170214097A1%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20220170456A",
+      "primary_language": "en",
+      "publication_date": "2022-12-30",
+      "title": "Electrolyte solution for battery and secondary battery comprising the same",
+      "patent_id": "patent/KR20220170456A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20220170456A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "KR20210001901A",
+      "primary_language": "en",
+      "publication_date": "2021-01-06",
+      "title": "Electrolyte Solution For Battery And Secondary Battery Comprising The Same",
+      "patent_id": "patent/KR20210001901A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FKR20210001901A%2Fen"
+    }
+  ],
+  "legal_events": [
+    {
+      "date": "2017-06-15",
+      "code": "AS",
+      "title": "Assignment",
+      "attributes": [
+        {
+          "label": "Owner name",
+          "value": "BASF CORPORATION, NEW JERSEY"
+        },
+        {
+          "label": "Free format text",
+          "value": "ASSIGNMENT OF ASSIGNORS INTEREST;ASSIGNORS:ZHANG, ZHENGHUA;HU, XUESHAN;ZHANG, JIANFEI;SIGNING DATES FROM 20170614 TO 20170615;REEL/FRAME:042715/0327"
+        }
+      ]
+    },
+    {
+      "date": "2017-10-27",
+      "code": "AS",
+      "title": "Assignment",
+      "attributes": [
+        {
+          "label": "Owner name",
+          "value": "SHENZHEN CAPCHEM TECHNOLOGY CO., LTD., CHINA"
+        },
+        {
+          "label": "Free format text",
+          "value": "ASSIGNMENT OF ASSIGNORS INTEREST;ASSIGNOR:BASF CORPORATION;REEL/FRAME:043964/0793"
+        },
+        {
+          "label": "Effective date",
+          "value": "20170927"
+        }
+      ]
+    },
+    {
+      "date": "2019-03-30",
+      "code": "STPP",
+      "title": "Information on status: patent application and granting procedure in general",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "RESPONSE TO NON-FINAL OFFICE ACTION ENTERED AND FORWARDED TO EXAMINER"
+        }
+      ]
+    },
+    {
+      "date": "2019-04-09",
+      "code": "STPP",
+      "title": "Information on status: patent application and granting procedure in general",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "FINAL REJECTION MAILED"
+        }
+      ]
+    },
+    {
+      "date": "2019-06-17",
+      "code": "STPP",
+      "title": "Information on status: patent application and granting procedure in general",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "ADVISORY ACTION MAILED"
+        }
+      ]
+    },
+    {
+      "date": "2019-10-24",
+      "code": "STCB",
+      "title": "Information on status: application discontinuation",
+      "attributes": [
+        {
+          "label": "Free format text",
+          "value": "ABANDONED  --  FAILURE TO RESPOND TO AN OFFICE ACTION"
+        }
+      ]
+    }
+  ],
+  "concepts": {
+    "match": [
+      {
+        "id": "239000000203",
+        "name": "mixture",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "title",
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 137
+      },
+      {
+        "id": "239000003792",
+        "name": "electrolyte",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "title",
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 44
+      },
+      {
+        "id": "229910001416",
+        "name": "lithium ion",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "title",
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 12
+      },
+      {
+        "id": "HBBGRARXTFLTSG-UHFFFAOYSA-N",
+        "name": "Lithium ion",
+        "domain": "Chemical compound",
+        "smiles": "[Li+]",
+        "inchi_key": "HBBGRARXTFLTSG-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "title",
+          "claims",
+          "description"
+        ],
+        "count": 10
+      },
+      {
+        "id": "239000000654",
+        "name": "additive",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 75
+      },
+      {
+        "id": "150000001875",
+        "name": "compounds",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 62
+      },
+      {
+        "id": "150000001642",
+        "name": "boronic acid derivatives",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 23
+      },
+      {
+        "id": "150000008064",
+        "name": "anhydrides",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 20
+      },
+      {
+        "id": "239000003960",
+        "name": "organic solvent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 19
+      },
+      {
+        "id": "229910003002",
+        "name": "lithium salt",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 18
+      },
+      {
+        "id": "159000000002",
+        "name": "lithium salts",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 18
+      },
+      {
+        "id": "QAOWNCQODCNURD-UHFFFAOYSA-L",
+        "name": "Sulfate",
+        "domain": "Chemical compound",
+        "smiles": "[O-]S([O-])(=O)=O",
+        "inchi_key": "QAOWNCQODCNURD-UHFFFAOYSA-L",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 15
+      },
+      {
+        "id": "150000002825",
+        "name": "nitriles",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 15
+      },
+      {
+        "id": "150000002903",
+        "name": "organophosphorus compounds",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 15
+      },
+      {
+        "id": "150000003512",
+        "name": "tertiary amines",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 15
+      },
+      {
+        "id": "150000001408",
+        "name": "amides",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 14
+      },
+      {
+        "id": "150000003222",
+        "name": "pyridines",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 14
+      },
+      {
+        "id": "125000004122",
+        "name": "cyclic group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 13
+      },
+      {
+        "id": "230000015572",
+        "name": "biosynthetic process",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "abstract",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "-1",
+        "name": "vinylboronic acid 2-methyl-2,4-pentanediol ester",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 79
+      },
+      {
+        "id": "125000001183",
+        "name": "hydrocarbyl group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 34
+      },
+      {
+        "id": "229910052736",
+        "name": "halogen",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 32
+      },
+      {
+        "id": "150000002367",
+        "name": "halogens",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 32
+      },
+      {
+        "id": "125000000217",
+        "name": "alkyl group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 29
+      },
+      {
+        "id": "125000000743",
+        "name": "hydrocarbylene group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 28
+      },
+      {
+        "id": "229910052739",
+        "name": "hydrogen",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 27
+      },
+      {
+        "id": "239000001257",
+        "name": "hydrogen",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 27
+      },
+      {
+        "id": "125000001188",
+        "name": "haloalkyl group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 22
+      },
+      {
+        "id": "OIFBSDVPJOWBCH-UHFFFAOYSA-N",
+        "name": "Diethyl carbonate",
+        "domain": "Chemical compound",
+        "smiles": "CCOC(=O)OCC",
+        "inchi_key": "OIFBSDVPJOWBCH-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 14
+      },
+      {
+        "id": "JBTWLSYIZRCDFO-UHFFFAOYSA-N",
+        "name": "ethyl methyl carbonate",
+        "domain": "Chemical compound",
+        "smiles": "CCOC(=O)OC",
+        "inchi_key": "JBTWLSYIZRCDFO-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 14
+      },
+      {
+        "id": "ZPFAVCIQZKRBGF-UHFFFAOYSA-N",
+        "name": "1,3,2-dioxathiolane 2,2-dioxide",
+        "domain": "Chemical compound",
+        "smiles": "O=S1(=O)OCCO1",
+        "inchi_key": "ZPFAVCIQZKRBGF-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 13
+      },
+      {
+        "id": "KMTRUDSVKNLOMY-UHFFFAOYSA-N",
+        "name": "Ethylene carbonate",
+        "domain": "Chemical compound",
+        "smiles": "O=C1OCCO1",
+        "inchi_key": "KMTRUDSVKNLOMY-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 13
+      },
+      {
+        "id": "239000002608",
+        "name": "ionic liquid",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 12
+      },
+      {
+        "id": "IMNIMPAHZVJRPE-UHFFFAOYSA-N",
+        "name": "triethylenediamine",
+        "domain": "Chemical compound",
+        "smiles": "C1CN2CCN1CC2",
+        "inchi_key": "IMNIMPAHZVJRPE-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 12
+      },
+      {
+        "id": "BTBUEUYNUDRHOZ-UHFFFAOYSA-N",
+        "name": "Borate",
+        "domain": "Chemical compound",
+        "smiles": "[O-]B([O-])[O-]",
+        "inchi_key": "BTBUEUYNUDRHOZ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 11
+      },
+      {
+        "id": "229910001290",
+        "name": "LiPF6",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 11
+      },
+      {
+        "id": "125000003545",
+        "name": "alkoxy group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 10
+      },
+      {
+        "id": "125000004435",
+        "name": "hydrogen atom",
+        "domain": "Chemical group",
+        "smiles": "[H]*",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 10
+      },
+      {
+        "id": "239000002904",
+        "name": "solvent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 10
+      },
+      {
+        "id": "125000004169",
+        "name": "(C1-C6) alkyl group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "WFDIJRYMOXRFFG-UHFFFAOYSA-N",
+        "name": "Acetic anhydride",
+        "domain": "Chemical compound",
+        "smiles": "CC(=O)OC(C)=O",
+        "inchi_key": "WFDIJRYMOXRFFG-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "WEVYAHXRMPXWCK-UHFFFAOYSA-N",
+        "name": "Acetonitrile",
+        "domain": "Chemical compound",
+        "smiles": "CC#N",
+        "inchi_key": "WEVYAHXRMPXWCK-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "ZMANZCXQSJIPKH-UHFFFAOYSA-N",
+        "name": "Triethylamine",
+        "domain": "Chemical compound",
+        "smiles": "CCN(CC)CC",
+        "inchi_key": "ZMANZCXQSJIPKH-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "150000005677",
+        "name": "organic carbonates",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "KWYHDKDOAIKMQN-UHFFFAOYSA-N",
+        "name": "N,N,N',N'-tetramethylethylenediamine",
+        "domain": "Chemical compound",
+        "smiles": "CN(C)CCN(C)C",
+        "inchi_key": "KWYHDKDOAIKMQN-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "SECXISVLQFMRJM-UHFFFAOYSA-N",
+        "name": "N-Methylpyrrolidone",
+        "domain": "Chemical compound",
+        "smiles": "CN1CCCC1=O",
+        "inchi_key": "SECXISVLQFMRJM-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "125000004093",
+        "name": "cyano group",
+        "domain": "Chemical group",
+        "smiles": "*C#N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "150000002596",
+        "name": "lactones",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "IAHFWCOBPZCAEA-UHFFFAOYSA-N",
+        "name": "succinonitrile",
+        "domain": "Chemical compound",
+        "smiles": "N#CCCC#N",
+        "inchi_key": "IAHFWCOBPZCAEA-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "125000003903",
+        "name": "2-propenyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([*])([H])C([H])=C([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "150000003857",
+        "name": "carboxamides",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "150000002148",
+        "name": "esters",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "229910052760",
+        "name": "oxygen",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "RUOJZAUFBMNUDX-UHFFFAOYSA-N",
+        "name": "propylene carbonate",
+        "domain": "Chemical compound",
+        "smiles": "CC1COC(=O)O1",
+        "inchi_key": "RUOJZAUFBMNUDX-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "229910052717",
+        "name": "sulfur",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "125000003161",
+        "name": "(C1-C6) alkylene group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "PAQZWJGSJMLPMG-UHFFFAOYSA-N",
+        "name": "2,4,6-tripropyl-1,3,5,2$l^{5},4$l^{5},6$l^{5}-trioxatriphosphinane 2,4,6-trioxide",
+        "domain": "Chemical compound",
+        "smiles": "CCCP1(=O)OP(=O)(CCC)OP(=O)(CCC)O1",
+        "inchi_key": "PAQZWJGSJMLPMG-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "SBLRHMKNNHXPHG-UHFFFAOYSA-N",
+        "name": "4-fluoro-1,3-dioxolan-2-one",
+        "domain": "Chemical compound",
+        "smiles": "FC1COC(=O)O1",
+        "inchi_key": "SBLRHMKNNHXPHG-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "OQXNUCOGMMHHNA-UHFFFAOYSA-N",
+        "name": "4-methyl-1,3,2-dioxathiolane 2,2-dioxide",
+        "domain": "Chemical compound",
+        "smiles": "CC1COS(=O)(=O)O1",
+        "inchi_key": "OQXNUCOGMMHHNA-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "UFHFLCQGNIYNRP-UHFFFAOYSA-N",
+        "name": "Hydrogen",
+        "domain": "Chemical compound",
+        "smiles": "[H][H]",
+        "inchi_key": "UFHFLCQGNIYNRP-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "JUJWROOIHBZHMG-UHFFFAOYSA-N",
+        "name": "Pyridine",
+        "domain": "Chemical compound",
+        "smiles": "C1=CC=NC=C1",
+        "inchi_key": "JUJWROOIHBZHMG-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "BTGRAWJCKBQKAO-UHFFFAOYSA-N",
+        "name": "adiponitrile",
+        "domain": "Chemical compound",
+        "smiles": "N#CCCCCC#N",
+        "inchi_key": "BTGRAWJCKBQKAO-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "125000003342",
+        "name": "alkenyl group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "125000000304",
+        "name": "alkynyl group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "125000005717",
+        "name": "substituted cycloalkylene group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "RIOQSEWOXXDEQQ-UHFFFAOYSA-N",
+        "name": "triphenylphosphine",
+        "domain": "Chemical compound",
+        "smiles": "C1=CC=CC=C1P(C=1C=CC=CC=1)C1=CC=CC=C1",
+        "inchi_key": "RIOQSEWOXXDEQQ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "125000000391",
+        "name": "vinyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([*])=C([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "229920002554",
+        "name": "vinyl polymer",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "VAYTZRYEBVHVLE-UHFFFAOYSA-N",
+        "name": "1,3-dioxol-2-one",
+        "domain": "Chemical compound",
+        "smiles": "O=C1OC=CO1",
+        "inchi_key": "VAYTZRYEBVHVLE-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "FALRKNHUBBKYCC-UHFFFAOYSA-N",
+        "name": "2-(chloromethyl)pyridine-3-carbonitrile",
+        "domain": "Chemical compound",
+        "smiles": "ClCC1=NC=CC=C1C#N",
+        "inchi_key": "FALRKNHUBBKYCC-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "FXHOOIRPVKKKFG-UHFFFAOYSA-N",
+        "name": "N,N-Dimethylacetamide",
+        "domain": "Chemical compound",
+        "smiles": "CN(C)C(C)=O",
+        "inchi_key": "FXHOOIRPVKKKFG-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "IEJIGPNLZYLLBP-UHFFFAOYSA-N",
+        "name": "dimethyl carbonate",
+        "domain": "Chemical compound",
+        "smiles": "COC(=O)OC",
+        "inchi_key": "IEJIGPNLZYLLBP-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "GNOIPBMMFNIUFM-UHFFFAOYSA-N",
+        "name": "hexamethylphosphoric triamide",
+        "domain": "Chemical compound",
+        "smiles": "CN(C)P(=O)(N(C)C)N(C)C",
+        "inchi_key": "GNOIPBMMFNIUFM-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "UKODFQOELJFMII-UHFFFAOYSA-N",
+        "name": "pentamethyldiethylenetriamine",
+        "domain": "Chemical compound",
+        "smiles": "CN(C)CCN(C)CCN(C)C",
+        "inchi_key": "UKODFQOELJFMII-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "229940014800",
+        "name": "succinic anhydride",
+        "domain": "Drugs",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "GEPJPYNDFSOARB-UHFFFAOYSA-N",
+        "name": "tris(4-fluorophenyl)phosphane",
+        "domain": "Chemical compound",
+        "smiles": "C1=CC(F)=CC=C1P(C=1C=CC(F)=CC=1)C1=CC=C(F)C=C1",
+        "inchi_key": "GEPJPYNDFSOARB-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "150000002170",
+        "name": "ethers",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "150000003457",
+        "name": "sulfones",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "150000003462",
+        "name": "sulfoxides",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "KYPOHTVBFVELTG-OWOJBTEDSA-N",
+        "name": "(e)-but-2-enedinitrile",
+        "domain": "Chemical compound",
+        "smiles": "N#C\\C=C\\C#N",
+        "inchi_key": "KYPOHTVBFVELTG-OWOJBTEDSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "ZZXUZKXVROWEIF-UHFFFAOYSA-N",
+        "name": "1,2-butylene carbonate",
+        "domain": "Chemical compound",
+        "smiles": "CCC1COC(=O)O1",
+        "inchi_key": "ZZXUZKXVROWEIF-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "OQYOVYWFXHQYOP-UHFFFAOYSA-N",
+        "name": "1,3,2-dioxathiane 2,2-dioxide",
+        "domain": "Chemical compound",
+        "smiles": "O=S1(=O)OCCCO1",
+        "inchi_key": "OQYOVYWFXHQYOP-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "FSSPGSAQUIYDCN-UHFFFAOYSA-N",
+        "name": "1,3-Propane sultone",
+        "domain": "Chemical compound",
+        "smiles": "O=S1(=O)CCCO1",
+        "inchi_key": "FSSPGSAQUIYDCN-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "YROJKJGOXFUPBC-UHFFFAOYSA-N",
+        "name": "1,3-dioxol-2-one",
+        "domain": "Chemical compound",
+        "smiles": "O=C1OC=CO1.O=C1OC=CO1",
+        "inchi_key": "YROJKJGOXFUPBC-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "GWAOOGWHPITOEY-UHFFFAOYSA-N",
+        "name": "1,5,2,4-dioxadithiane 2,2,4,4-tetraoxide",
+        "domain": "Chemical compound",
+        "smiles": "O=S1(=O)CS(=O)(=O)OCO1",
+        "inchi_key": "GWAOOGWHPITOEY-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "WXBWKMLIVXELSF-UHFFFAOYSA-N",
+        "name": "2,2,2-trifluoro-n,n-dimethylacetamide",
+        "domain": "Chemical compound",
+        "smiles": "CN(C)C(=O)C(F)(F)F",
+        "inchi_key": "WXBWKMLIVXELSF-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "IQNHBUQSOSYAJU-UHFFFAOYSA-N",
+        "name": "2,2,2-trifluoro-n-methylacetamide",
+        "domain": "Chemical compound",
+        "smiles": "CNC(=O)C(F)(F)F",
+        "inchi_key": "IQNHBUQSOSYAJU-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "CNQBXJDCTHCEFG-UHFFFAOYSA-N",
+        "name": "2,2,4,4,6,6-hexamethoxy-1,3,5-triaza-2$l^{5},4$l^{5},6$l^{5}-triphosphacyclohexa-1,3,5-triene",
+        "domain": "Chemical compound",
+        "smiles": "COP1(OC)=NP(OC)(OC)=NP(OC)(OC)=N1",
+        "inchi_key": "CNQBXJDCTHCEFG-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "QYEORKBTSMBOOE-UHFFFAOYSA-N",
+        "name": "2-butoxy-4,4,6-trimethyl-1,3,2-dioxaborinane",
+        "domain": "Chemical compound",
+        "smiles": "CCCCOB1OC(C)CC(C)(C)O1",
+        "inchi_key": "QYEORKBTSMBOOE-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "JOHWACCNDCSHCO-UHFFFAOYSA-N",
+        "name": "2-ethoxy-4,4,6-trimethyl-1,3,2-dioxaborinane",
+        "domain": "Chemical compound",
+        "smiles": "CCOB1OC(C)CC(C)(C)O1",
+        "inchi_key": "JOHWACCNDCSHCO-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "KASTZDSYCGXZIB-UHFFFAOYSA-N",
+        "name": "2-methoxy-4,4,6-trimethyl-1,3,2-dioxaborinane",
+        "domain": "Chemical compound",
+        "smiles": "COB1OC(C)CC(C)(C)O1",
+        "inchi_key": "KASTZDSYCGXZIB-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "KGIGUEBEKRSTEW-UHFFFAOYSA-N",
+        "name": "2-vinylpyridine",
+        "domain": "Chemical compound",
+        "smiles": "C=CC1=CC=CC=N1",
+        "inchi_key": "KGIGUEBEKRSTEW-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "GDTSJMKGXGJFGQ-UHFFFAOYSA-N",
+        "name": "3,7-dioxido-2,4,6,8,9-pentaoxa-1,3,5,7-tetraborabicyclo[3.3.1]nonane",
+        "domain": "Chemical compound",
+        "smiles": "O1B([O-])OB2OB([O-])OB1O2",
+        "inchi_key": "GDTSJMKGXGJFGQ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "PWRBCZZQRRPXAB-UHFFFAOYSA-N",
+        "name": "3-chloropyridine",
+        "domain": "Chemical compound",
+        "smiles": "ClC1=CC=CN=C1",
+        "inchi_key": "PWRBCZZQRRPXAB-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "AYKYXWQEBUNJCN-UHFFFAOYSA-N",
+        "name": "3-methylfuran-2,5-dione",
+        "domain": "Chemical compound",
+        "smiles": "CC1=CC(=O)OC1=O",
+        "inchi_key": "AYKYXWQEBUNJCN-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "MWVTWFVJZLCBMC-UHFFFAOYSA-N",
+        "name": "4,4'-bipyridine",
+        "domain": "Chemical group",
+        "smiles": "C1=NC=CC(C=2C=CN=CC=2)=C1",
+        "inchi_key": "MWVTWFVJZLCBMC-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "ARSUQHZDPBOKDP-UHFFFAOYSA-N",
+        "name": "4,4,6-trimethyl-1,3,2-dioxaborinane",
+        "domain": "Chemical compound",
+        "smiles": "CC1CC(C)(C)OBO1",
+        "inchi_key": "ARSUQHZDPBOKDP-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "AHCZPHINTQYKPU-UHFFFAOYSA-N",
+        "name": "4,4,6-trimethyl-2-propan-2-yloxy-1,3,2-dioxaborinane",
+        "domain": "Chemical compound",
+        "smiles": "CC(C)OB1OC(C)CC(C)(C)O1",
+        "inchi_key": "AHCZPHINTQYKPU-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "HMMBJOWWRLZEMI-UHFFFAOYSA-N",
+        "name": "4,5,6,7-tetrahydro-2-benzofuran-1,3-dione",
+        "domain": "Chemical compound",
+        "smiles": "C1CCCC2=C1C(=O)OC2=O",
+        "inchi_key": "HMMBJOWWRLZEMI-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "DSMUTQTWFHVVGQ-UHFFFAOYSA-N",
+        "name": "4,5-difluoro-1,3-dioxolan-2-one",
+        "domain": "Chemical compound",
+        "smiles": "FC1OC(=O)OC1F",
+        "inchi_key": "DSMUTQTWFHVVGQ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "BSDGZUDFPKIYQG-UHFFFAOYSA-N",
+        "name": "4-bromopyridine",
+        "domain": "Chemical compound",
+        "smiles": "BrC1=CC=NC=C1",
+        "inchi_key": "BSDGZUDFPKIYQG-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "BJWMSGRKJIOCNR-UHFFFAOYSA-N",
+        "name": "4-ethenyl-1,3-dioxolan-2-one",
+        "domain": "Chemical compound",
+        "smiles": "C=CC1COC(=O)O1",
+        "inchi_key": "BJWMSGRKJIOCNR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "LHSIBZSEORSTMG-UHFFFAOYSA-N",
+        "name": "4-ethyl-1,3,2-dioxathiolane 2,2-dioxide",
+        "domain": "Chemical compound",
+        "smiles": "CCC1COS(=O)(=O)O1",
+        "inchi_key": "LHSIBZSEORSTMG-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "PXTRGXMFFGBWFT-UHFFFAOYSA-N",
+        "name": "4-propyl-1,3,2-dioxathiolane 2,2-dioxide",
+        "domain": "Chemical compound",
+        "smiles": "CCCC1COS(=O)(=O)O1",
+        "inchi_key": "PXTRGXMFFGBWFT-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "YSHMQTRICHYLGF-UHFFFAOYSA-N",
+        "name": "4-tert-butylpyridine",
+        "domain": "Chemical compound",
+        "smiles": "CC(C)(C)C1=CC=NC=C1",
+        "inchi_key": "YSHMQTRICHYLGF-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "KLLQVNFCMHPYGL-UHFFFAOYSA-N",
+        "name": "5h-oxathiole 2,2-dioxide",
+        "domain": "Chemical compound",
+        "smiles": "O=S1(=O)OCC=C1",
+        "inchi_key": "KLLQVNFCMHPYGL-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "ROFVEXUMMXZLPA-UHFFFAOYSA-N",
+        "name": "Bipyridyl",
+        "domain": "Chemical group",
+        "smiles": "N1=CC=CC=C1C1=CC=CC=N1",
+        "inchi_key": "ROFVEXUMMXZLPA-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "125000003601",
+        "name": "C2-C6 alkynyl group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "KRHYYFGTRYWZRS-UHFFFAOYSA-M",
+        "name": "Fluoride anion",
+        "domain": "Chemical compound",
+        "smiles": "[F-]",
+        "inchi_key": "KRHYYFGTRYWZRS-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229910000552",
+        "name": "LiCF3SO3",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "GRSMWKLPSNHDHA-UHFFFAOYSA-N",
+        "name": "Naphthalic anhydride",
+        "domain": "Chemical compound",
+        "smiles": "C1=CC(C(=O)OC2=O)=C3C2=CC=CC3=C1",
+        "inchi_key": "GRSMWKLPSNHDHA-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "LGRFSURHDFAFJT-UHFFFAOYSA-N",
+        "name": "Phthalic anhydride",
+        "domain": "Natural products",
+        "smiles": "C1=CC=C2C(=O)OC(=O)C2=C1",
+        "inchi_key": "LGRFSURHDFAFJT-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "NINIDFKCEFEMDL-UHFFFAOYSA-N",
+        "name": "Sulfur",
+        "domain": "Chemical compound",
+        "smiles": "[S]",
+        "inchi_key": "NINIDFKCEFEMDL-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229910052783",
+        "name": "alkali metal",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "125000003282",
+        "name": "alkyl amino group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "QVGXLLKOCUKJST-UHFFFAOYSA-N",
+        "name": "atomic oxygen",
+        "domain": "Chemical group",
+        "smiles": "[O]",
+        "inchi_key": "QVGXLLKOCUKJST-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "YHASWHZGWUONAO-UHFFFAOYSA-N",
+        "name": "butanoyl butanoate",
+        "domain": "Chemical compound",
+        "smiles": "CCCC(=O)OC(=O)CCC",
+        "inchi_key": "YHASWHZGWUONAO-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "JHIWVOJDXOSYLW-UHFFFAOYSA-N",
+        "name": "butyl 2,2-difluorocyclopropane-1-carboxylate",
+        "domain": "Chemical compound",
+        "smiles": "CCCCOC(=O)C1CC1(F)F",
+        "inchi_key": "JHIWVOJDXOSYLW-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "KVNRLNFWIYMESJ-UHFFFAOYSA-N",
+        "name": "butyronitrile",
+        "domain": "Chemical compound",
+        "smiles": "CCCC#N",
+        "inchi_key": "KVNRLNFWIYMESJ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "SVTMLGIQJHGGFK-UHFFFAOYSA-N",
+        "name": "carbonic acid;propa-1,2-diene",
+        "domain": "Chemical compound",
+        "smiles": "C=C=C.OC(O)=O",
+        "inchi_key": "SVTMLGIQJHGGFK-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "HXITXNWTGFUOAU-UHFFFAOYSA-N",
+        "name": "dihydroxy-phenylborane",
+        "domain": "Natural products",
+        "smiles": "OB(O)C1=CC=CC=C1",
+        "inchi_key": "HXITXNWTGFUOAU-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "VUPKGFBOKBGHFZ-UHFFFAOYSA-N",
+        "name": "dipropyl carbonate",
+        "domain": "Chemical compound",
+        "smiles": "CCCOC(=O)OCCC",
+        "inchi_key": "VUPKGFBOKBGHFZ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "VANNPISTIUFMLH-UHFFFAOYSA-N",
+        "name": "glutaric anhydride",
+        "domain": "Chemical compound",
+        "smiles": "O=C1CCCC(=O)O1",
+        "inchi_key": "VANNPISTIUFMLH-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "ZTOMUSMDRMJOTH-UHFFFAOYSA-N",
+        "name": "glutaronitrile",
+        "domain": "Chemical compound",
+        "smiles": "N#CCCCC#N",
+        "inchi_key": "ZTOMUSMDRMJOTH-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "LLEVMYXEJUDBTA-UHFFFAOYSA-N",
+        "name": "heptanedinitrile",
+        "domain": "Chemical compound",
+        "smiles": "N#CCCCCCC#N",
+        "inchi_key": "LLEVMYXEJUDBTA-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "UBIJTWDKTYCPMQ-UHFFFAOYSA-N",
+        "name": "hexachlorophosphazene",
+        "domain": "Chemical compound",
+        "smiles": "ClP1(Cl)=NP(Cl)(Cl)=NP(Cl)(Cl)=N1",
+        "inchi_key": "UBIJTWDKTYCPMQ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "VYFOAVADNIHPTR-UHFFFAOYSA-N",
+        "name": "isatoic anhydride",
+        "domain": "Chemical compound",
+        "smiles": "NC1=CC=CC=C1CO",
+        "inchi_key": "VYFOAVADNIHPTR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "LRDFRRGEGBBSRN-UHFFFAOYSA-N",
+        "name": "isobutyronitrile",
+        "domain": "Chemical compound",
+        "smiles": "CC(C)C#N",
+        "inchi_key": "LRDFRRGEGBBSRN-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229910001540",
+        "name": "lithium hexafluoroarsenate(V)",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "MHCFAGZWMAWTNR-UHFFFAOYSA-M",
+        "name": "lithium perchlorate",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[O-]Cl(=O)(=O)=O",
+        "inchi_key": "MHCFAGZWMAWTNR-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229910001486",
+        "name": "lithium perchlorate",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "QSZMZKBZAYQGRS-UHFFFAOYSA-N",
+        "name": "lithium;bis(trifluoromethylsulfonyl)azanide",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].FC(F)(F)S(=O)(=O)[N-]S(=O)(=O)C(F)(F)F",
+        "inchi_key": "QSZMZKBZAYQGRS-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "FPYJFEHAWHCUMM-UHFFFAOYSA-N",
+        "name": "maleic anhydride",
+        "domain": "Chemical compound",
+        "smiles": "O=C1OC(=O)C=C1",
+        "inchi_key": "FPYJFEHAWHCUMM-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "PQIOSYKVBBWRRI-UHFFFAOYSA-N",
+        "name": "methylphosphonyl difluoride",
+        "domain": "Chemical group",
+        "smiles": "CP(F)(F)=O",
+        "inchi_key": "PQIOSYKVBBWRRI-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "CODXZFSZJFCVBE-UHFFFAOYSA-N",
+        "name": "n,n-diethyl-2,2,2-trifluoroacetamide",
+        "domain": "Chemical compound",
+        "smiles": "CCN(CC)C(=O)C(F)(F)F",
+        "inchi_key": "CODXZFSZJFCVBE-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229940117969",
+        "name": "neopentyl glycol",
+        "domain": "Drugs",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000001301",
+        "name": "oxygen",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "DUCKXCGALKOSJF-UHFFFAOYSA-N",
+        "name": "pentanoyl pentanoate",
+        "domain": "Chemical compound",
+        "smiles": "CCCCC(=O)OC(=O)CCCC",
+        "inchi_key": "DUCKXCGALKOSJF-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "150000008039",
+        "name": "phosphoramides",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "WYVAMUWZEOHJOQ-UHFFFAOYSA-N",
+        "name": "propionic anhydride",
+        "domain": "Chemical compound",
+        "smiles": "CCC(=O)OC(=O)CC",
+        "inchi_key": "WYVAMUWZEOHJOQ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "FVSKHRXBFJPNKK-UHFFFAOYSA-N",
+        "name": "propionitrile",
+        "domain": "Chemical compound",
+        "smiles": "CCC#N",
+        "inchi_key": "FVSKHRXBFJPNKK-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "UMJSCPRVCHMLSP-UHFFFAOYSA-N",
+        "name": "pyridine",
+        "domain": "Natural products",
+        "smiles": "COC1=CC=CN=C1",
+        "inchi_key": "UMJSCPRVCHMLSP-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "125000001424",
+        "name": "substituent group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000011593",
+        "name": "sulfur",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "IMFACGCPASFAPR-UHFFFAOYSA-N",
+        "name": "tributylamine",
+        "domain": "Chemical compound",
+        "smiles": "CCCCN(CCCC)CCCC",
+        "inchi_key": "IMFACGCPASFAPR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "TUQOTMZNTHZOKS-UHFFFAOYSA-N",
+        "name": "tributylphosphine",
+        "domain": "Chemical compound",
+        "smiles": "CCCCP(CCCC)CCCC",
+        "inchi_key": "TUQOTMZNTHZOKS-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "RXJKFRMDXUJTEX-UHFFFAOYSA-N",
+        "name": "triethylphosphine",
+        "domain": "Chemical compound",
+        "smiles": "CCP(CC)CC",
+        "inchi_key": "RXJKFRMDXUJTEX-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "FPZZZGJWXOHLDJ-UHFFFAOYSA-N",
+        "name": "trihexylphosphane",
+        "domain": "Chemical compound",
+        "smiles": "CCCCCCP(CCCCCC)CCCCCC",
+        "inchi_key": "FPZZZGJWXOHLDJ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000013638",
+        "name": "trimer",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "YFHICDDUDORKJB-UHFFFAOYSA-N",
+        "name": "trimethylene carbonate",
+        "domain": "Chemical compound",
+        "smiles": "O=C1OCCCO1",
+        "inchi_key": "YFHICDDUDORKJB-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "RMZAYIKUYWXQPB-UHFFFAOYSA-N",
+        "name": "trioctylphosphane",
+        "domain": "Chemical compound",
+        "smiles": "CCCCCCCCP(CCCCCCCC)CCCCCCCC",
+        "inchi_key": "RMZAYIKUYWXQPB-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "KCTAHLRCZMOTKM-UHFFFAOYSA-N",
+        "name": "tripropylphosphane",
+        "domain": "Chemical compound",
+        "smiles": "CCCP(CCC)CCC",
+        "inchi_key": "KCTAHLRCZMOTKM-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "DAGQYUCAQQEEJD-UHFFFAOYSA-N",
+        "name": "tris(2-methylpropyl)phosphane",
+        "domain": "Chemical compound",
+        "smiles": "CC(C)CP(CC(C)C)CC(C)C",
+        "inchi_key": "DAGQYUCAQQEEJD-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "125000000882",
+        "name": "C2-C6 alkenyl group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "claims",
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "150000002826",
+        "name": "nitrites",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "abstract"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000009472",
+        "name": "formulation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 23
+      },
+      {
+        "id": "229910020587",
+        "name": "CmF2m+1",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 18
+      },
+      {
+        "id": "OKTJSMMVPCPJKN-UHFFFAOYSA-N",
+        "name": "Carbon",
+        "domain": "Chemical compound",
+        "smiles": "[C]",
+        "inchi_key": "OKTJSMMVPCPJKN-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 13
+      },
+      {
+        "id": "150000002431",
+        "name": "hydrogen",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 12
+      },
+      {
+        "id": "229910020005",
+        "name": "S(O)2\u2014CmF2m+1",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 10
+      },
+      {
+        "id": "NZQQFMVULBBDSP-FPLPWBNLSA-N",
+        "name": "bis(4-methylpentan-2-yl) (z)-but-2-enedioate",
+        "domain": "Chemical compound",
+        "smiles": "CC(C)CC(C)OC(=O)\\C=C/C(=O)OC(C)CC(C)C",
+        "inchi_key": "NZQQFMVULBBDSP-FPLPWBNLSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 10
+      },
+      {
+        "id": "230000000052",
+        "name": "comparative effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 10
+      },
+      {
+        "id": "150000005676",
+        "name": "cyclic carbonates",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 10
+      },
+      {
+        "id": "229910052744",
+        "name": "lithium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "229910052751",
+        "name": "metal",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "239000002184",
+        "name": "metal",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 9
+      },
+      {
+        "id": "RTZKZFJDLAIYFH-UHFFFAOYSA-N",
+        "name": "Diethyl ether",
+        "domain": "Chemical compound",
+        "smiles": "CCOCC",
+        "inchi_key": "RTZKZFJDLAIYFH-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 8
+      },
+      {
+        "id": "BVKZGUZCCUSVTD-UHFFFAOYSA-L",
+        "name": "Carbonate",
+        "domain": "Chemical compound",
+        "smiles": "[O-]C([O-])=O",
+        "inchi_key": "BVKZGUZCCUSVTD-UHFFFAOYSA-L",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "WHXSMMKQMYFTQS-UHFFFAOYSA-N",
+        "name": "Lithium",
+        "domain": "Chemical group",
+        "smiles": "[Li]",
+        "inchi_key": "WHXSMMKQMYFTQS-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "239000011230",
+        "name": "binding agent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "239000004020",
+        "name": "conductor",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 7
+      },
+      {
+        "id": "XTHFKEDIFFGKHM-UHFFFAOYSA-N",
+        "name": "Dimethoxyethane",
+        "domain": "Chemical compound",
+        "smiles": "COCCOC",
+        "inchi_key": "XTHFKEDIFFGKHM-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "XEKOWRVHYACXOJ-UHFFFAOYSA-N",
+        "name": "Ethyl acetate",
+        "domain": "Chemical compound",
+        "smiles": "CCOC(C)=O",
+        "inchi_key": "XEKOWRVHYACXOJ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "229910052782",
+        "name": "aluminium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "239000011888",
+        "name": "foil",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "150000003949",
+        "name": "imides",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 6
+      },
+      {
+        "id": "150000001450",
+        "name": "anions",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "239000006183",
+        "name": "anode active material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "239000006182",
+        "name": "cathode active material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "125000001495",
+        "name": "ethyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([H])([H])C([H])([H])*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "238000000034",
+        "name": "method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "125000002496",
+        "name": "methyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([H])([H])*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "125000001436",
+        "name": "propyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([*])([H])C([H])([H])C([H])([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 5
+      },
+      {
+        "id": "125000003860",
+        "name": "C1-C20 alkoxy group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "IAZDPXIOMUYVGZ-UHFFFAOYSA-N",
+        "name": "Dimethylsulphoxide",
+        "domain": "Chemical compound",
+        "smiles": "CS(C)=O",
+        "inchi_key": "IAZDPXIOMUYVGZ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910019142",
+        "name": "PO4",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000004698",
+        "name": "Polyethylene",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910020002",
+        "name": "S(O)2F",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "WYURNTSHIVDZCO-UHFFFAOYSA-N",
+        "name": "Tetrahydrofuran",
+        "domain": "Chemical compound",
+        "smiles": "C1CCOC1",
+        "inchi_key": "WYURNTSHIVDZCO-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910052799",
+        "name": "carbon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "150000001768",
+        "name": "cations",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "125000000753",
+        "name": "cycloalkyl group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229910001496",
+        "name": "lithium tetrafluoroborate",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "239000000463",
+        "name": "material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "PGMYKACGEOXYJE-UHFFFAOYSA-N",
+        "name": "pentyl acetate",
+        "domain": "Chemical compound",
+        "smiles": "CCCCCOC(C)=O",
+        "inchi_key": "PGMYKACGEOXYJE-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "235000021317",
+        "name": "phosphate",
+        "domain": "Nutrition",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229920000573",
+        "name": "polyethylene",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "238000005096",
+        "name": "rolling process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "238000003860",
+        "name": "storage",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "ITMCEJHCFYSIIV-UHFFFAOYSA-M",
+        "name": "triflate",
+        "domain": "Chemical compound",
+        "smiles": "[O-]S(=O)(=O)C(F)(F)F",
+        "inchi_key": "ITMCEJHCFYSIIV-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 4
+      },
+      {
+        "id": "229920000049",
+        "name": "Carbon (fiber)",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229910000572",
+        "name": "Lithium Nickel Cobalt Manganese Oxide (NCM)",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000002033",
+        "name": "PVDF binder",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000004743",
+        "name": "Polypropylene",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229910021383",
+        "name": "artificial graphite",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "125000003710",
+        "name": "aryl alkyl group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "125000003118",
+        "name": "aryl group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000004917",
+        "name": "carbon fiber",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000011248",
+        "name": "coating agent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000000576",
+        "name": "coating method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000005260",
+        "name": "corrosion",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "230000007797",
+        "name": "corrosion",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "125000000392",
+        "name": "cycloalkenyl group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "230000008021",
+        "name": "deposition",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000003623",
+        "name": "enhancer",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229940052303",
+        "name": "ethers for general anesthesia",
+        "domain": "Drugs",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000003063",
+        "name": "flame retardant",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229910052731",
+        "name": "fluorine",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000004615",
+        "name": "ingredient",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000003112",
+        "name": "inhibitor",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "VNWKTOKETHGBQD-UHFFFAOYSA-N",
+        "name": "methane",
+        "domain": "Chemical compound",
+        "smiles": "C",
+        "inchi_key": "VNWKTOKETHGBQD-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000002156",
+        "name": "mixing",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000011255",
+        "name": "nonaqueous electrolyte",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229920001155",
+        "name": "polypropylene",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "229920001343",
+        "name": "polytetrafluoroethylene",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000011814",
+        "name": "protection agent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "230000001012",
+        "name": "protector",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000002002",
+        "name": "slurry",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000007784",
+        "name": "solid electrolyte",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "238000007614",
+        "name": "solvation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000003381",
+        "name": "stabilizer",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "HHVIBTZHLRERCL-UHFFFAOYSA-N",
+        "name": "sulfonyldimethane",
+        "domain": "Chemical compound",
+        "smiles": "CS(C)(=O)=O",
+        "inchi_key": "HHVIBTZHLRERCL-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000004034",
+        "name": "viscosity adjusting agent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+        "name": "water",
+        "domain": "Substances",
+        "smiles": "O",
+        "inchi_key": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "239000000080",
+        "name": "wetting agent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 3
+      },
+      {
+        "id": "ZXMGHDIOOHOAAE-UHFFFAOYSA-N",
+        "name": "1,1,1-trifluoro-n-(trifluoromethylsulfonyl)methanesulfonamide",
+        "domain": "Chemical compound",
+        "smiles": "FC(F)(F)S(=O)(=O)NS(=O)(=O)C(F)(F)F",
+        "inchi_key": "ZXMGHDIOOHOAAE-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "150000000185",
+        "name": "1,3-diols",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "HNAGHMKIPMKKBB-UHFFFAOYSA-N",
+        "name": "1-benzylpyrrolidine-3-carboxamide",
+        "domain": "Chemical compound",
+        "smiles": "C1C(C(=O)N)CCN1CC1=CC=CC=C1",
+        "inchi_key": "HNAGHMKIPMKKBB-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "PXELHGDYRQLRQO-UHFFFAOYSA-N",
+        "name": "1-butyl-1-methylpyrrolidin-1-ium",
+        "domain": "Chemical compound",
+        "smiles": "CCCC[N+]1(C)CCCC1",
+        "inchi_key": "PXELHGDYRQLRQO-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "NJMWOUFKYKNWDW-UHFFFAOYSA-N",
+        "name": "1-ethyl-3-methylimidazolium",
+        "domain": "Chemical compound",
+        "smiles": "CCN1C=C[N+](C)=C1",
+        "inchi_key": "NJMWOUFKYKNWDW-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "RVEJOWGVUQQIIZ-UHFFFAOYSA-N",
+        "name": "1-hexyl-3-methylimidazolium",
+        "domain": "Chemical compound",
+        "smiles": "CCCCCCN1C=C[N+](C)=C1",
+        "inchi_key": "RVEJOWGVUQQIIZ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "VXQBJTKSVGFQOL-UHFFFAOYSA-N",
+        "name": "2-(2-butoxyethoxy)ethyl acetate",
+        "domain": "Chemical compound",
+        "smiles": "CCCCOCCOCCOC(C)=O",
+        "inchi_key": "VXQBJTKSVGFQOL-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "JTXMVXSTHSMVQF-UHFFFAOYSA-N",
+        "name": "2-acetyloxyethyl acetate",
+        "domain": "Chemical compound",
+        "smiles": "CC(=O)OCCOC(C)=O",
+        "inchi_key": "JTXMVXSTHSMVQF-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "XLLIQLLCWZCATF-UHFFFAOYSA-N",
+        "name": "2-methoxyethyl acetate",
+        "domain": "Chemical compound",
+        "smiles": "COCCOC(C)=O",
+        "inchi_key": "XLLIQLLCWZCATF-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "HTWIZMNMTWYQRN-UHFFFAOYSA-N",
+        "name": "2-methyl-1,3-dioxolane",
+        "domain": "Chemical compound",
+        "smiles": "CC1OCCO1",
+        "inchi_key": "HTWIZMNMTWYQRN-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "JWUJQDFVADABEY-UHFFFAOYSA-N",
+        "name": "2-methyltetrahydrofuran",
+        "domain": "Chemical compound",
+        "smiles": "CC1CCCO1",
+        "inchi_key": "JWUJQDFVADABEY-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "SBUOHGKIOVRDKY-UHFFFAOYSA-N",
+        "name": "4-methyl-1,3-dioxolane",
+        "domain": "Chemical compound",
+        "smiles": "CC1COCO1",
+        "inchi_key": "SBUOHGKIOVRDKY-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "QGZKDVFQNNGYKY-UHFFFAOYSA-O",
+        "name": "Ammonium",
+        "domain": "Chemical compound",
+        "smiles": "[NH4+]",
+        "inchi_key": "QGZKDVFQNNGYKY-UHFFFAOYSA-O",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "KAKZBPTYRLMSJV-UHFFFAOYSA-N",
+        "name": "Butadiene",
+        "domain": "Chemical compound",
+        "smiles": "C=CC=C",
+        "inchi_key": "KAKZBPTYRLMSJV-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920002134",
+        "name": "Carboxymethyl cellulose",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "LCGLNKUTAGEVQW-UHFFFAOYSA-N",
+        "name": "Dimethyl ether",
+        "domain": "Chemical compound",
+        "smiles": "COC",
+        "inchi_key": "LCGLNKUTAGEVQW-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "RAXXELZNTBOGNW-UHFFFAOYSA-O",
+        "name": "Imidazolium",
+        "domain": "Chemical compound",
+        "smiles": "C1=C[NH+]=CN1",
+        "inchi_key": "RAXXELZNTBOGNW-UHFFFAOYSA-O",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "JGFBQFKZKSSODQ-UHFFFAOYSA-N",
+        "name": "Isothiocyanatocyclopropane",
+        "domain": "Chemical compound",
+        "smiles": "S=C=NC1CC1",
+        "inchi_key": "JGFBQFKZKSSODQ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "MUBZPKHOEPUJKR-UHFFFAOYSA-N",
+        "name": "Oxalic acid",
+        "domain": "Chemical compound",
+        "smiles": "OC(=O)C(O)=O",
+        "inchi_key": "MUBZPKHOEPUJKR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "DTQVDTLACAAQTR-UHFFFAOYSA-M",
+        "name": "Trifluoroacetate",
+        "domain": "Chemical compound",
+        "smiles": "[O-]C(=O)C(F)(F)F",
+        "inchi_key": "DTQVDTLACAAQTR-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000007983",
+        "name": "Tris buffer",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "XLOMVQKBTHCTTD-UHFFFAOYSA-N",
+        "name": "Zinc monoxide",
+        "domain": "Chemical compound",
+        "smiles": "[Zn]=O",
+        "inchi_key": "XLOMVQKBTHCTTD-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000011149",
+        "name": "active material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "125000002015",
+        "name": "acyclic group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000000996",
+        "name": "additive effect",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "150000004645",
+        "name": "aluminates",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "XAGFODPZIPBFFR-UHFFFAOYSA-N",
+        "name": "aluminium",
+        "domain": "Chemical compound",
+        "smiles": "[Al]",
+        "inchi_key": "XAGFODPZIPBFFR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000012300",
+        "name": "argon atmosphere",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "UQWLFOMXECTXNQ-UHFFFAOYSA-N",
+        "name": "bis(trifluoromethylsulfonyl)methylsulfonyl-trifluoromethane",
+        "domain": "Chemical compound",
+        "smiles": "FC(F)(F)S(=O)(=O)[C-](S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F",
+        "inchi_key": "UQWLFOMXECTXNQ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "OBNCKNCVKJNDBV-UHFFFAOYSA-N",
+        "name": "butanoic acid ethyl ester",
+        "domain": "Natural products",
+        "smiles": "CCCC(=O)OCC",
+        "inchi_key": "OBNCKNCVKJNDBV-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "PWLNAUNEAKQYLH-UHFFFAOYSA-N",
+        "name": "butyric acid octyl ester",
+        "domain": "Natural products",
+        "smiles": "CCCCCCCCOC(=O)CCC",
+        "inchi_key": "PWLNAUNEAKQYLH-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000006229",
+        "name": "carbon black",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "125000003178",
+        "name": "carboxy group",
+        "domain": "Chemical group",
+        "smiles": "[H]OC(*)=O",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "150000007942",
+        "name": "carboxylates",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920001577",
+        "name": "copolymer",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000012973",
+        "name": "diazabicyclooctane",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229960004132",
+        "name": "diethyl ether",
+        "domain": "Drugs",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "NKDDWNXOKDWJAK-UHFFFAOYSA-N",
+        "name": "dimethoxymethane",
+        "domain": "Chemical compound",
+        "smiles": "COCOC",
+        "inchi_key": "NKDDWNXOKDWJAK-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000001035",
+        "name": "drying",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "FKRCODPIKNYEAC-UHFFFAOYSA-N",
+        "name": "ethyl propionate",
+        "domain": "Chemical compound",
+        "smiles": "CCOC(=O)CC",
+        "inchi_key": "FKRCODPIKNYEAC-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000000835",
+        "name": "fiber",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000000945",
+        "name": "filler",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000011521",
+        "name": "glass",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "239000003365",
+        "name": "glass fiber",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "238000010438",
+        "name": "heat treatment",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "125000005842",
+        "name": "heteroatom",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "150000008040",
+        "name": "ionic compounds",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "230000014759",
+        "name": "maintenance of location",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "150000002739",
+        "name": "metals",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "LGRLWUINFJPLSH-UHFFFAOYSA-N",
+        "name": "methanide",
+        "domain": "Chemical compound",
+        "smiles": "[CH3-]",
+        "inchi_key": "LGRLWUINFJPLSH-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "125000005525",
+        "name": "methide group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "UUIQMZJEGPQKFD-UHFFFAOYSA-N",
+        "name": "n-butyric acid methyl ester",
+        "domain": "Natural products",
+        "smiles": "CCCC(=O)OC",
+        "inchi_key": "UUIQMZJEGPQKFD-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910021382",
+        "name": "natural graphite",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "125000000449",
+        "name": "nitro group",
+        "domain": "Chemical group",
+        "smiles": "[O-][N+](*)=O",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "125000005010",
+        "name": "perfluoroalkyl group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "150000003013",
+        "name": "phosphoric acid derivatives",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920000642",
+        "name": "polymer",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920002981",
+        "name": "polyvinylidene fluoride",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "LLHKCFNBLRBOGN-UHFFFAOYSA-N",
+        "name": "propylene glycol methyl ether acetate",
+        "domain": "Chemical compound",
+        "smiles": "COCC(C)OC(C)=O",
+        "inchi_key": "LLHKCFNBLRBOGN-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229920003048",
+        "name": "styrene butadiene rubber",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "150000003871",
+        "name": "sulfonates",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "YLQBMQCUIZJEEH-UHFFFAOYSA-N",
+        "name": "tetrahydrofuran",
+        "domain": "Natural products",
+        "smiles": "C=1C=COC=1",
+        "inchi_key": "YLQBMQCUIZJEEH-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "RBYFNZOIUUXJQD-UHFFFAOYSA-J",
+        "name": "tetralithium oxalate",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[Li+].[Li+].[Li+].[O-]C(=O)C([O-])=O.[O-]C(=O)C([O-])=O",
+        "inchi_key": "RBYFNZOIUUXJQD-UHFFFAOYSA-J",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "229910052718",
+        "name": "tin",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "PYVOHVLEZJMINC-UHFFFAOYSA-N",
+        "name": "trihexyl(tetradecyl)phosphanium",
+        "domain": "Chemical compound",
+        "smiles": "CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC",
+        "inchi_key": "PYVOHVLEZJMINC-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 2
+      },
+      {
+        "id": "125000000229",
+        "name": "(C1-C4)alkoxy group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000006729",
+        "name": "(C2-C5) alkenyl group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "LZDKZFUFMNSQCJ-UHFFFAOYSA-N",
+        "name": "1,2-diethoxyethane",
+        "domain": "Chemical compound",
+        "smiles": "CCOCCOCC",
+        "inchi_key": "LZDKZFUFMNSQCJ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "VDFVNEFVBPFDSB-UHFFFAOYSA-N",
+        "name": "1,3-dioxane",
+        "domain": "Chemical compound",
+        "smiles": "C1COCOC1",
+        "inchi_key": "VDFVNEFVBPFDSB-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "WNXJIVFYUVYPPR-UHFFFAOYSA-N",
+        "name": "1,3-dioxolane",
+        "domain": "Chemical compound",
+        "smiles": "C1COCO1",
+        "inchi_key": "WNXJIVFYUVYPPR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "RYHBNJHYFVUHQT-UHFFFAOYSA-N",
+        "name": "1,4-Dioxane",
+        "domain": "Chemical compound",
+        "smiles": "C1COCCO1",
+        "inchi_key": "RYHBNJHYFVUHQT-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "GDXHBFHOEYVPED-UHFFFAOYSA-N",
+        "name": "1-(2-butoxyethoxy)butane",
+        "domain": "Chemical compound",
+        "smiles": "CCCCOCCOCCCC",
+        "inchi_key": "GDXHBFHOEYVPED-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "GEWWCWZGHNIUBW-UHFFFAOYSA-N",
+        "name": "1-(4-nitrophenyl)propan-2-one",
+        "domain": "Chemical compound",
+        "smiles": "CC(=O)CC1=CC=C([N+]([O-])=O)C=C1",
+        "inchi_key": "GEWWCWZGHNIUBW-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "DURPTKYDGMDSBL-UHFFFAOYSA-N",
+        "name": "1-butoxybutane",
+        "domain": "Chemical compound",
+        "smiles": "CCCCOCCCC",
+        "inchi_key": "DURPTKYDGMDSBL-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "RRQYJINTUHWNHW-UHFFFAOYSA-N",
+        "name": "1-ethoxy-2-(2-ethoxyethoxy)ethane",
+        "domain": "Chemical compound",
+        "smiles": "CCOCCOCCOCC",
+        "inchi_key": "RRQYJINTUHWNHW-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "YBJCDTIWNDBNTM-UHFFFAOYSA-N",
+        "name": "1-methylsulfonylethane",
+        "domain": "Chemical compound",
+        "smiles": "CCS(C)(=O)=O",
+        "inchi_key": "YBJCDTIWNDBNTM-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "LTMRRSWNXVJMBA-UHFFFAOYSA-L",
+        "name": "2,2-diethylpropanedioate",
+        "domain": "Chemical compound",
+        "smiles": "CCC(CC)(C([O-])=O)C([O-])=O",
+        "inchi_key": "LTMRRSWNXVJMBA-UHFFFAOYSA-L",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "UHOPWFKONJYLCF-UHFFFAOYSA-N",
+        "name": "2-(2-sulfanylethyl)isoindole-1,3-dione",
+        "domain": "Chemical compound",
+        "smiles": "C1=CC=C2C(=O)N(CCS)C(=O)C2=C1",
+        "inchi_key": "UHOPWFKONJYLCF-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "NQBXSWAWVZHKBZ-UHFFFAOYSA-N",
+        "name": "2-butoxyethyl acetate",
+        "domain": "Chemical compound",
+        "smiles": "CCCCOCCOC(C)=O",
+        "inchi_key": "NQBXSWAWVZHKBZ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "SVONRAPFKPVNKG-UHFFFAOYSA-N",
+        "name": "2-ethoxyethyl acetate",
+        "domain": "Chemical compound",
+        "smiles": "CCOCCOC(C)=O",
+        "inchi_key": "SVONRAPFKPVNKG-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000006176",
+        "name": "2-ethylbutyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([H])([H])C([H])([H])C([H])(C([H])([H])*)C([H])([H])C([H])([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000003229",
+        "name": "2-methylhexyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])(C([H])([H])[H])C([H])([H])*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000000094",
+        "name": "2-phenylethyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C1=C([H])C([H])=C(C([H])=C1[H])C([H])([H])C([H])([H])*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000001494",
+        "name": "2-propynyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C#CC([H])([H])*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000000590",
+        "name": "4-methylphenyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C1=C([H])C(=C([H])C([H])=C1*)C([H])([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "NLHHRLWOUZZQLW-UHFFFAOYSA-N",
+        "name": "Acrylonitrile",
+        "domain": "Chemical compound",
+        "smiles": "C=CC#N",
+        "inchi_key": "NLHHRLWOUZZQLW-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "XMWRBQBLMFGWIX-UHFFFAOYSA-N",
+        "name": "C60 fullerene",
+        "domain": "Chemical compound",
+        "smiles": "C12=C3C(C4=C56)=C7C8=C5C5=C9C%10=C6C6=C4C1=C1C4=C6C6=C%10C%10=C9C9=C%11C5=C8C5=C8C7=C3C3=C7C2=C1C1=C2C4=C6C4=C%10C6=C9C9=C%11C5=C5C8=C3C3=C7C1=C1C2=C4C6=C2C9=C5C3=C12",
+        "inchi_key": "XMWRBQBLMFGWIX-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "RYGMFSIKBFXOCR-UHFFFAOYSA-N",
+        "name": "Copper",
+        "domain": "Chemical compound",
+        "smiles": "[Cu]",
+        "inchi_key": "RYGMFSIKBFXOCR-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920000742",
+        "name": "Cotton",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "ZAFNJMIOTHYJRJ-UHFFFAOYSA-N",
+        "name": "Diisopropyl ether",
+        "domain": "Chemical compound",
+        "smiles": "CC(C)OC(C)C",
+        "inchi_key": "ZAFNJMIOTHYJRJ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "SNRUBQQJIBEYMU-UHFFFAOYSA-N",
+        "name": "Dodecane",
+        "domain": "Natural products",
+        "smiles": "CCCCCCCCCCCC",
+        "inchi_key": "SNRUBQQJIBEYMU-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "YCKRFDGAMUMZLT-UHFFFAOYSA-N",
+        "name": "Fluorine atom",
+        "domain": "Chemical compound",
+        "smiles": "[F]",
+        "inchi_key": "YCKRFDGAMUMZLT-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920002153",
+        "name": "Hydroxypropyl cellulose",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052493",
+        "name": "LiFePO4",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910013710",
+        "name": "LiNixMnyCozO2",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910002097",
+        "name": "Lithium manganese(III,IV) oxide",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "XOBKSJJDNFUZPF-UHFFFAOYSA-N",
+        "name": "Methoxyethane",
+        "domain": "Chemical compound",
+        "smiles": "CCOC",
+        "inchi_key": "XOBKSJJDNFUZPF-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "BZLVMXJERCGZMT-UHFFFAOYSA-N",
+        "name": "Methyl tert-butyl ether",
+        "domain": "Chemical compound",
+        "smiles": "COC(C)(C)C",
+        "inchi_key": "BZLVMXJERCGZMT-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "PXHVJJICTQNCMI-UHFFFAOYSA-N",
+        "name": "Nickel",
+        "domain": "Chemical compound",
+        "smiles": "[Ni]",
+        "inchi_key": "PXHVJJICTQNCMI-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000004677",
+        "name": "Nylon",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "ABLZXFCXXLZCGV-UHFFFAOYSA-N",
+        "name": "Phosphorous acid",
+        "domain": "Chemical class",
+        "smiles": "OP(O)=O",
+        "inchi_key": "ABLZXFCXXLZCGV-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920000265",
+        "name": "Polyparaphenylene",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000004372",
+        "name": "Polyvinyl alcohol",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "RWRDLPDLKQPQOW-UHFFFAOYSA-O",
+        "name": "Pyrrolidinium ion",
+        "domain": "Chemical compound",
+        "smiles": "C1CC[NH2+]C1",
+        "inchi_key": "RWRDLPDLKQPQOW-UHFFFAOYSA-O",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920002472",
+        "name": "Starch",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000004809",
+        "name": "Teflon",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920006362",
+        "name": "Teflon\u00ae",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "ATJFFYVFTNAWJD-UHFFFAOYSA-N",
+        "name": "Tin",
+        "domain": "Chemical compound",
+        "smiles": "[Sn]",
+        "inchi_key": "ATJFFYVFTNAWJD-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "GWEVSGVZZGPLCZ-UHFFFAOYSA-N",
+        "name": "Titan oxide",
+        "domain": "Chemical compound",
+        "smiles": "O=[Ti]=O",
+        "inchi_key": "GWEVSGVZZGPLCZ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "HMDDXIMCDZRSNE-UHFFFAOYSA-N",
+        "name": "[C].[Si]",
+        "domain": "Chemical compound",
+        "smiles": "[C].[Si]",
+        "inchi_key": "HMDDXIMCDZRSNE-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "FBDMTTNVIIVBKI-UHFFFAOYSA-N",
+        "name": "[O-2].[Mn+2].[Co+2].[Ni+2].[Li+]",
+        "domain": "Chemical compound",
+        "smiles": "[O-2].[Mn+2].[Co+2].[Ni+2].[Li+]",
+        "inchi_key": "FBDMTTNVIIVBKI-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000006230",
+        "name": "acetylene black",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000001336",
+        "name": "alkenes",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000004450",
+        "name": "alkenylene group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000002947",
+        "name": "alkylene group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000004419",
+        "name": "alkynylene group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "AZDRQVAHHNSJOQ-UHFFFAOYSA-N",
+        "name": "alumane",
+        "domain": "Chemical compound",
+        "smiles": "[AlH3]",
+        "inchi_key": "AZDRQVAHHNSJOQ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910003481",
+        "name": "amorphous carbon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000006256",
+        "name": "anode slurry",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000001204",
+        "name": "arachidyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([*])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000000732",
+        "name": "arylene group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000000712",
+        "name": "assembly",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000000429",
+        "name": "assembly",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000012298",
+        "name": "atmosphere",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000004429",
+        "name": "atom",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000002511",
+        "name": "behenyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([*])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000001797",
+        "name": "benzyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C1=C([H])C([H])=C(C([H])=C1[H])C([H])([H])*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000005540",
+        "name": "biological transmission",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052797",
+        "name": "bismuth",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052794",
+        "name": "bromium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000001721",
+        "name": "carbon",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000004432",
+        "name": "carbon atom",
+        "domain": "Chemical group",
+        "smiles": "C*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000002041",
+        "name": "carbon nanotube",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910021393",
+        "name": "carbon nanotube",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000002388",
+        "name": "carbon-based active material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000003575",
+        "name": "carbonaceous material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000004649",
+        "name": "carbonic acid derivatives",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000001768",
+        "name": "carboxy methyl cellulose",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "235000010948",
+        "name": "carboxy methyl cellulose",
+        "domain": "Nutrition",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000008112",
+        "name": "carboxymethyl-cellulose",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229940105329",
+        "name": "carboxymethylcellulose",
+        "domain": "Drugs",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000022131",
+        "name": "cell cycle",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000006231",
+        "name": "channel black",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000003610",
+        "name": "charcoal",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052801",
+        "name": "chlorine",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000002131",
+        "name": "composite material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011889",
+        "name": "copper foil",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000008878",
+        "name": "coupling",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000010168",
+        "name": "coupling process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000005859",
+        "name": "coupling reaction",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000002993",
+        "name": "cycloalkylene group",
+        "domain": "Chemical group",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000000582",
+        "name": "cycloheptyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C1([H])C([H])([H])C([H])([H])C([H])([H])C([H])(*)C([H])([H])C1([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000000113",
+        "name": "cyclohexyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C1([H])C([H])([H])C([H])([H])C([H])(*)C([H])([H])C1([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000000640",
+        "name": "cyclooctyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C1([H])C([H])([H])C([H])([H])C([H])([H])C([H])(*)C([H])([H])C([H])([H])C1([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000001511",
+        "name": "cyclopentyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C1([H])C([H])([H])C([H])([H])C([H])(*)C1([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000002704",
+        "name": "decyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "AQEFLFZSWDEAIP-UHFFFAOYSA-N",
+        "name": "di-tert-butyl ether",
+        "domain": "Chemical compound",
+        "smiles": "CC(C)(C)OC(C)(C)C",
+        "inchi_key": "AQEFLFZSWDEAIP-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229940019778",
+        "name": "diethylene glycol diethyl ether",
+        "domain": "Drugs",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "SBZXBUIDTXKZTM-UHFFFAOYSA-N",
+        "name": "diglyme",
+        "domain": "Chemical compound",
+        "smiles": "COCCOCCOC",
+        "inchi_key": "SBZXBUIDTXKZTM-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "QYMFNZIUDRQRSA-UHFFFAOYSA-N",
+        "name": "dimethyl butanedioate;dimethyl hexanedioate;dimethyl pentanedioate",
+        "domain": "Chemical compound",
+        "smiles": "COC(=O)CCC(=O)OC.COC(=O)CCCC(=O)OC.COC(=O)CCCCC(=O)OC",
+        "inchi_key": "QYMFNZIUDRQRSA-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "BEPAFCGSDWSTEL-UHFFFAOYSA-N",
+        "name": "dimethyl malonate",
+        "domain": "Chemical compound",
+        "smiles": "COC(=O)CC(=O)OC",
+        "inchi_key": "BEPAFCGSDWSTEL-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "NJLLQSBAHIKGKF-UHFFFAOYSA-N",
+        "name": "dipotassium dioxido(oxo)titanium",
+        "domain": "Chemical compound",
+        "smiles": "[K+].[K+].[O-][Ti]([O-])=O",
+        "inchi_key": "NJLLQSBAHIKGKF-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000003438",
+        "name": "dodecyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920001971",
+        "name": "elastomer",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "KLKFAASOGCDTDT-UHFFFAOYSA-N",
+        "name": "ethoxymethoxyethane",
+        "domain": "Chemical compound",
+        "smiles": "CCOCOCC",
+        "inchi_key": "KLKFAASOGCDTDT-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000002657",
+        "name": "fibrous material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011737",
+        "name": "fluorine",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910003472",
+        "name": "fullerene",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000006232",
+        "name": "furnace black",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "GAEKPEKOJKCEMS-UHFFFAOYSA-N",
+        "name": "gamma-valerolactone",
+        "domain": "Chemical compound",
+        "smiles": "CC1CCC(=O)O1",
+        "inchi_key": "GAEKPEKOJKCEMS-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910021389",
+        "name": "graphene",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910002804",
+        "name": "graphite",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010439",
+        "name": "graphite",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000007770",
+        "name": "graphite material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000002391",
+        "name": "graphite-based active material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000002887",
+        "name": "hydroxy group",
+        "domain": "Chemical group",
+        "smiles": "[H]O*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000001863",
+        "name": "hydroxypropyl cellulose",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "235000010977",
+        "name": "hydroxypropyl cellulose",
+        "domain": "Nutrition",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229940071676",
+        "name": "hydroxypropylcellulose",
+        "domain": "Drugs",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052738",
+        "name": "indium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000009830",
+        "name": "intercalation",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052740",
+        "name": "iodine",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000002500",
+        "name": "ions",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000000959",
+        "name": "isobutyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([H])([H])C([H])(C([H])([H])[H])C([H])([H])*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000001972",
+        "name": "isopentyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([H])([H])C([H])(C([H])([H])[H])C([H])([H])C([H])([H])*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000001449",
+        "name": "isopropyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([H])([H])C([H])(*)C([H])([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000003273",
+        "name": "ketjen black",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000002655",
+        "name": "kraft paper",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000006233",
+        "name": "lamp black",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010410",
+        "name": "layer",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910000625",
+        "name": "lithium cobalt oxide",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "GELKBWJHTRAYNV-UHFFFAOYSA-K",
+        "name": "lithium iron phosphate",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[Fe+2].[O-]P([O-])([O-])=O",
+        "inchi_key": "GELKBWJHTRAYNV-UHFFFAOYSA-K",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910002102",
+        "name": "lithium manganese oxide",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "BFZPBUKRYWOWDV-UHFFFAOYSA-N",
+        "name": "lithium;oxido(oxo)cobalt",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[O-][Co]=O",
+        "inchi_key": "BFZPBUKRYWOWDV-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "VLXXBCXTUVRROQ-UHFFFAOYSA-N",
+        "name": "lithium;oxido-oxo-(oxomanganiooxy)manganese",
+        "domain": "Chemical compound",
+        "smiles": "[Li+].[O-][Mn](=O)O[Mn]=O",
+        "inchi_key": "VLXXBCXTUVRROQ-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "URIIGZKXFBNRAU-UHFFFAOYSA-N",
+        "name": "lithium;oxonickel",
+        "domain": "Chemical compound",
+        "smiles": "[Li].[Ni]=O",
+        "inchi_key": "URIIGZKXFBNRAU-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052749",
+        "name": "magnesium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000004519",
+        "name": "manufacturing process",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000002960",
+        "name": "margaryl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([*])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000002844",
+        "name": "melting",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "230000008018",
+        "name": "melting",
+        "domain": "Effects",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910044991",
+        "name": "metal oxide",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000004706",
+        "name": "metal oxides",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229940016409",
+        "name": "methylsulfonylmethane",
+        "domain": "Drugs",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000001421",
+        "name": "myristyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([*])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000004108",
+        "name": "n-butyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([H])([H])C([H])([H])C([H])([H])C([H])([H])*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000003136",
+        "name": "n-heptyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000001280",
+        "name": "n-hexyl group",
+        "domain": "Chemical group",
+        "smiles": "C(CCCCC)*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000000740",
+        "name": "n-pentyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "150000004767",
+        "name": "nitrides",
+        "domain": "Chemical class",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910021470",
+        "name": "non-graphitizable carbon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000004745",
+        "name": "nonwoven fabric",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000001400",
+        "name": "nonyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([*])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920001778",
+        "name": "nylon",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "JRZJOMJEPLMPRA-UHFFFAOYSA-N",
+        "name": "olefin",
+        "domain": "Natural products",
+        "smiles": "CCCCCCCC=C",
+        "inchi_key": "JRZJOMJEPLMPRA-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052763",
+        "name": "palladium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000000913",
+        "name": "palmityl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([*])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000002958",
+        "name": "pentadecyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([*])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000001997",
+        "name": "phenyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C1=C([H])C([H])=C(*)C([H])=C1[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052697",
+        "name": "platinum",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920000728",
+        "name": "polyester",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000004810",
+        "name": "polytetrafluoroethylene",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920002451",
+        "name": "polyvinyl alcohol",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920000915",
+        "name": "polyvinyl chloride",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000004800",
+        "name": "polyvinyl chloride",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920000036",
+        "name": "polyvinylpyrrolidone",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000001267",
+        "name": "polyvinylpyrrolidone",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "235000013855",
+        "name": "polyvinylpyrrolidone",
+        "domain": "Nutrition",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011148",
+        "name": "porous material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000000843",
+        "name": "powder",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "238000002360",
+        "name": "preparation method",
+        "domain": "Methods",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000002924",
+        "name": "primary amino group",
+        "domain": "Chemical group",
+        "smiles": "[H]N([H])*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000004627",
+        "name": "regenerated cellulose",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000005060",
+        "name": "rubber",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920006395",
+        "name": "saturated elastomer",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000002914",
+        "name": "sec-butyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([H])([H])C([H])([H])C([H])(*)C([H])([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052710",
+        "name": "silicon",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000002409",
+        "name": "silicon-based active material",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052709",
+        "name": "silver",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000002356",
+        "name": "single layer",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "APSBXTVYXVQYAB-UHFFFAOYSA-M",
+        "name": "sodium docusate",
+        "domain": "Chemical compound",
+        "smiles": "[Na+].CCCCC(CC)COC(=O)CC(S([O-])(=O)=O)C(=O)OCC(CC)CCCC",
+        "inchi_key": "APSBXTVYXVQYAB-UHFFFAOYSA-M",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000008107",
+        "name": "starch",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "235000019698",
+        "name": "starch",
+        "domain": "Nutrition",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000004079",
+        "name": "stearyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([*])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000000446",
+        "name": "sulfanediyl group",
+        "domain": "Chemical group",
+        "smiles": "*S*",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "HXJUTPCZVOIRIF-UHFFFAOYSA-N",
+        "name": "sulfolane",
+        "domain": "Chemical compound",
+        "smiles": "O=S1(=O)CCCC1",
+        "inchi_key": "HXJUTPCZVOIRIF-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229920005608",
+        "name": "sulfonated EPDM",
+        "domain": "Polymers",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "HVZJRWJGKQPSFL-UHFFFAOYSA-N",
+        "name": "tert-Amyl methyl ether",
+        "domain": "Chemical compound",
+        "smiles": "CCC(C)(C)OC",
+        "inchi_key": "HVZJRWJGKQPSFL-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "NUMQCACRALPSHD-UHFFFAOYSA-N",
+        "name": "tert-butyl ethyl ether",
+        "domain": "Chemical compound",
+        "smiles": "CCOC(C)(C)C",
+        "inchi_key": "NUMQCACRALPSHD-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000000999",
+        "name": "tert-butyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([H])([H])C(*)(C([H])([H])[H])C([H])([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "BFKJFAAPBSQJPD-UHFFFAOYSA-N",
+        "name": "tetrafluoroethene",
+        "domain": "Chemical group",
+        "smiles": "FC(F)=C(F)F",
+        "inchi_key": "BFKJFAAPBSQJPD-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "TXEYQDLBPFQVAA-UHFFFAOYSA-N",
+        "name": "tetrafluoromethane",
+        "domain": "Chemical compound",
+        "smiles": "FC(F)(F)F",
+        "inchi_key": "TXEYQDLBPFQVAA-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "ZUHZGEOKBKGPSW-UHFFFAOYSA-N",
+        "name": "tetraglyme",
+        "domain": "Chemical compound",
+        "smiles": "COCCOCCOCCOCCOC",
+        "inchi_key": "ZUHZGEOKBKGPSW-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000002562",
+        "name": "thickening agent",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000010409",
+        "name": "thin film",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052719",
+        "name": "titanium",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000002889",
+        "name": "tridecyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([*])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "YFNKIDBQEZZDLK-UHFFFAOYSA-N",
+        "name": "triglyme",
+        "domain": "Chemical compound",
+        "smiles": "COCCOCCOCCOC",
+        "inchi_key": "YFNKIDBQEZZDLK-UHFFFAOYSA-N",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "125000002948",
+        "name": "undecyl group",
+        "domain": "Chemical group",
+        "smiles": "[H]C([*])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])[H]",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "229910052725",
+        "name": "zinc",
+        "domain": "Inorganic materials",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011701",
+        "name": "zinc",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      },
+      {
+        "id": "239000011787",
+        "name": "zinc oxide",
+        "domain": "Substances",
+        "similarity": 0.0,
+        "sections": [
+          "description"
+        ],
+        "count": 1
+      }
+    ]
+  }
+}

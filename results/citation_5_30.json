@@ -1,0 +1,945 @@
+{
+  "search_metadata": {
+    "id": "68946507304ebaf7d466e02b",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/cbbb3462e85e444b/68946507304ebaf7d466e02b.json",
+    "created_at": "2025-08-07 08:34:15 UTC",
+    "processed_at": "2025-08-07 08:34:15 UTC",
+    "google_patents_details_url": "https://patents.google.com/patent/CN104253283A/en",
+    "raw_html_file": "https://serpapi.com/searches/cbbb3462e85e444b/68946507304ebaf7d466e02b.html",
+    "total_time_taken": 0.61
+  },
+  "search_parameters": {
+    "engine": "google_patents_details",
+    "patent_id": "patent/CN104253283A/en"
+  },
+  "title": "Battery",
+  "type": "patent",
+  "pdf": "https://patentimages.storage.googleapis.com/b3/d2/d8/9eb9d6d4564969/CN104253283A.pdf",
+  "publication_number": "CN104253283A",
+  "country": "China",
+  "prior_art_keywords": [
+    "battery",
+    "positive",
+    "active material",
+    "electrode",
+    "aqueous electrolyte"
+  ],
+  "prior_art_date": "2013-06-28",
+  "application_number": "CN201310346594.7A",
+  "inventors": [
+    {
+      "name": "\u989c\u7ade",
+      "link": "https://patents.google.com/?inventor=%E9%A2%9C%E7%AB%9E",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E9%A2%9C%E7%AB%9E"
+    },
+    {
+      "name": "\u5218\u6d0b",
+      "link": "https://patents.google.com/?inventor=%E5%88%98%E6%B4%8B",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E5%88%98%E6%B4%8B"
+    },
+    {
+      "name": "\u9648\u749e",
+      "link": "https://patents.google.com/?inventor=%E9%99%88%E7%92%9E",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents&inventor=%E9%99%88%E7%92%9E"
+    }
+  ],
+  "assignees": [
+    "Positec Power Tools Suzhou Co Ltd"
+  ],
+  "priority_date": "2013-06-28",
+  "filing_date": "2013-08-09",
+  "publication_date": "2014-12-31",
+  "worldwide_applications": {
+    "2013": [
+      {
+        "filing_date": "2013-08-09",
+        "country_code": "CN",
+        "application_number": "CN201310346594.7A",
+        "document_id": "patent/CN104253283A/en",
+        "legal_status_cat": "active",
+        "legal_status": "Pending",
+        "this_app": true
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2013-08-09",
+      "title": "Application filed by Positec Power Tools Suzhou Co Ltd",
+      "type": "filed",
+      "critical": true,
+      "assignee_search": "Positec Power Tools Suzhou Co Ltd"
+    },
+    {
+      "date": "2013-08-09",
+      "title": "Priority to CN201310346594.7A",
+      "type": "priority",
+      "critical": true,
+      "document_id": "patent/CN104253283A/en"
+    },
+    {
+      "date": "2014-06-27",
+      "title": "Priority to EP14816857.8A",
+      "type": "priority",
+      "document_id": "patent/EP3016199B1/en"
+    },
+    {
+      "date": "2014-06-27",
+      "title": "Priority to EP18207997.0A",
+      "type": "priority",
+      "document_id": "patent/EP3486992B1/en"
+    },
+    {
+      "date": "2014-06-27",
+      "title": "Priority to PCT/CN2014/081029",
+      "type": "priority",
+      "document_id": "patent/WO2014206352A1/en"
+    },
+    {
+      "date": "2014-06-27",
+      "title": "Priority to EP20191208.6A",
+      "type": "priority",
+      "document_id": "patent/EP3758126A1/en"
+    },
+    {
+      "date": "2014-12-31",
+      "title": "Publication of CN104253283A",
+      "type": "publication",
+      "critical": true,
+      "document_id": "patent/CN104253283A/en"
+    },
+    {
+      "date": "2015-12-28",
+      "title": "Priority to US14/980,257",
+      "type": "priority",
+      "document_id": "patent/US9812738B2/en"
+    },
+    {
+      "date": "2017-10-13",
+      "title": "Priority to US15/783,460",
+      "type": "priority",
+      "document_id": "patent/US10418666B2/en"
+    },
+    {
+      "date": "2019-08-07",
+      "title": "Priority to US16/534,555",
+      "type": "priority",
+      "document_id": "patent/US10854928B2/en"
+    },
+    {
+      "date": "Status",
+      "title": "Pending",
+      "type": "legal-status",
+      "critical": true,
+      "current": true
+    }
+  ],
+  "external_links": [
+    {
+      "text": "Espacenet",
+      "link": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=CN&NR=104253283A&KC=A&FT=D"
+    },
+    {
+      "text": "Global Dossier",
+      "link": "https://globaldossier.uspto.gov/result/application/CN/201310346594/1"
+    },
+    {
+      "text": "Discuss",
+      "link": "https://patents.stackexchange.com/questions/tagged/CN104253283A"
+    }
+  ],
+  "classifications": [
+    {
+      "code": "H01M10/36",
+      "description": "Accumulators not provided for in groups H01M10/05-H01M10/34",
+      "leaf": true,
+      "first_code": true,
+      "is_cpc": true
+    },
+    {
+      "code": "H01M10/38",
+      "description": "Construction or manufacture",
+      "leaf": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02E60/10",
+      "description": "Energy storage using batteries",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    },
+    {
+      "code": "Y02P70/50",
+      "description": "Manufacturing or production processes characterised by the final manufactured product",
+      "leaf": true,
+      "additional": true,
+      "is_cpc": true
+    }
+  ],
+  "abstract": "The invention discloses a battery, which includes an anode, a cathode and an aqueous electrolyte solution. The anode comprises a composite current collector and an anode sheet. The composite current collector comprises an anode current collector and a conductive film coating the anode current collector. The anode sheet includes an anode active substance, which can realize reversible prolapse and embedding of ions. The cathode is a metal, alloy or carbon based material. The aqueous electrolyte solution includes an electrolyte, which can at least ionize active ions. The active ions are reduced and deposited at the cathode to form a cathode active substance during charging, and the cathode active substance is oxidized and dissolved in the aqueous electrolyte solution during discharging. The battery provided by the invention has good cycle performance and high energy, and is hopeful to be widely applied in large energy storage, power grid peak shaving and other fields.",
+  "description_link": "https://serpapi.com/searches/68946507304ebaf7d466e02b/google_patents_details/description.html",
+  "claims": [
+    "1. a battery, comprise positive pole, negative pole and aqueous electrolyte, described positive pole comprises composite current collector and positive plate, described composite current collector comprises plus plate current-collecting body and is coated on the conducting film on described plus plate current-collecting body, described positive plate comprises positive active material, described positive active material can reversible deviate from-embedded ion; Described negative pole is selected from metal, alloy or carbon-based material; Described aqueous electrolyte comprises electrolyte, described electrolyte at least can ionize out active ion, described active ion is reduced when charging and is deposited on described negative pole formation negative electrode active material, and described negative electrode active material is oxidized when discharging to be dissolved in described aqueous electrolyte.",
+    "2. a battery, comprise positive pole, two negative poles and aqueous electrolyte, described positive pole comprises composite current collector and positive plate, described composite current collector comprises plus plate current-collecting body and is coated on the conducting film on described plus plate current-collecting body, described positive plate comprises positive active material, described positive active material can reversible deviate from-embedded ion, described composite current collector has the first surface and second that are oppositely arranged, and described positive plate is arranged on described first surface and second; Described two negative poles share described positive pole, and described negative pole is selected from metal, alloy or carbon-based material; Described aqueous electrolyte comprises electrolyte, described electrolyte at least can ionize out active ion, described active ion is reduced when charging and is deposited on described negative pole formation negative electrode active material, and described negative electrode active material is oxidized when discharging to be dissolved in described aqueous electrolyte.",
+    "3. a battery, comprise two positive poles, negative pole and aqueous electrolytes, described positive pole comprises composite current collector and positive plate, described composite current collector comprises plus plate current-collecting body and is coated on the conducting film on described plus plate current-collecting body, described positive plate comprises positive active material, described positive active material can reversible deviate from-embedded ion, described composite current collector has the first surface and second that are oppositely arranged, described first surface is relative with described negative pole, and at least described first surface is provided with described positive plate; Described two positive poles share described negative pole, and described negative pole is selected from metal, alloy or carbon-based material; Described aqueous electrolyte comprises electrolyte, described electrolyte at least can ionize out active ion, described active ion is reduced when charging and is deposited on described negative pole formation negative electrode active material, and described negative electrode active material is oxidized when discharging to be dissolved in described aqueous electrolyte.",
+    "4. a battery, comprise positive pole, negative pole and aqueous electrolyte, described positive pole comprises composite current collector and positive plate, described composite current collector comprises plus plate current-collecting body and is coated on the conducting film on described plus plate current-collecting body, described positive plate comprises positive active material, described positive active material can reversible deviate from-embedded ion, described composite current collector has the two sides be oppositely arranged, wherein, the one side that at least described composite current collector is relative with described negative pole is provided with described positive plate; Described negative pole is selected from metal, alloy or carbon-based material; Described battery n to described positive pole and negative pole, n >=2, described positive pole, negative pole are arranged alternately, and two adjacent positive poles share the negative pole between two positive poles, and two adjacent negative poles share the positive pole between two negative poles; Described aqueous electrolyte comprises electrolyte, described electrolyte at least can ionize out active ion, described active ion is reduced when charging and is deposited on described negative pole formation negative electrode active material, and described negative electrode active material is oxidized when discharging to be dissolved in described aqueous electrolyte.",
+    "5. according to the battery in claim 1-4 described in any one, it is characterized in that: described battery also comprises the additive joined in described negative pole and/or aqueous electrolyte, described additive is bismuth oxide and/or bismuth nitrate.",
+    "6. according to the battery in claim 1-4 described in any one, it is characterized in that: described negative pole is selected from Metal Zn, Ni, Cu, Ag, Pb, Sn, Fe, Al or at least one in the described metal of Passivation Treatment, or containing at least one in the alloy of above-mentioned metal, or graphite foil, graphite flake, carbon cloth, carbon felt, at least one in carbon fiber, or copper is zinc-plated, or brass.",
+    "7. a battery, comprise positive extraction electrode, at least one bipolar electrode, negative extraction electrode and aqueous electrolyte, described positive extraction electrode comprises composite current collector and is arranged on the positive plate of described composite current collector one side, described composite current collector comprises plus plate current-collecting body and is coated on the conducting film on described plus plate current-collecting body, described positive plate comprises positive active material, described positive active material can reversible deviate from-embedded ion; Described bipolar electrode is arranged between described positive extraction electrode and negative extraction electrode, described bipolar electrode comprises bipolar current collector and described positive plate, described bipolar current collector has the first surface and second that are oppositely arranged, and described positive plate is arranged on the first surface of described bipolar current collector; Described aqueous electrolyte comprises electrolyte, described electrolyte at least can ionize out active ion, described active ion is reduced second the formation negative electrode active material being deposited on described bipolar current collector when charging, described negative electrode active material is oxidized when discharging to be dissolved in described aqueous electrolyte; Described negative extraction electrode is selected from metal, alloy or carbon-based material; Described aqueous electrolyte is arranged between described positive extraction electrode and negative extraction electrode.",
+    "8. battery according to claim 7, is characterized in that: described battery also comprises the additive joined in described negative extraction electrode and/or aqueous electrolyte, and described additive is bismuth oxide and/or bismuth nitrate.",
+    "9. battery according to claim 7, is characterized in that: the peripheral part of described bipolar current collector is provided with the sealing for sealing described aqueous electrolyte.",
+    "10. battery according to claim 7, is characterized in that: the material of described bipolar current collector comprises conductive plastics, stainless steel or the stainless steel through Passivation Treatment.",
+    "11. batteries according to claim 10, is characterized in that: the material of described conductive plastics is selected from conducting polymer.",
+    "12. batteries according to claim 10, is characterized in that: the material of described conductive plastics comprises polymer and conductive agent.",
+    "13. batteries according to claim 7, it is characterized in that: material selected from metal Zn, Ni, Cu, Ag, Pb, Sn, Fe, Al of described negative extraction electrode or at least one in the described metal of Passivation Treatment, or containing at least one in the alloy of above-mentioned metal, or graphite foil, graphite flake, carbon cloth, carbon felt, at least one in carbon fiber, or copper is zinc-plated, or brass.",
+    "14., according to the battery in claim 1-13 described in any one, is characterized in that: described positive plate also comprises the carrier of electrochemicaUy inert, and described positive active material is formed on the carrier.",
+    "15. batteries according to claim 14, is characterized in that: described carriers electron insulate and has loose structure.",
+    "16. batteries according to claim 15, is characterized in that: the range of aperture size of described carrier is 50-200 order.",
+    "17. batteries according to claim 14, is characterized in that: described carrier can conduction electron.",
+    "18. batteries according to claim 14, is characterized in that: the material of described carrier is selected from least one in polyethylene terephthalate, polybutylene terephthalate, polyethylene, polypropylene, polyamide, polyurethanes, polyacrylonitrile.",
+    "19. batteries according to claim 14, is characterized in that: described carrier is nonwoven fabrics.",
+    "20. batteries according to claim 14, is characterized in that: the thickness of described carrier is less than 1mm.",
+    "21. batteries according to claim 14, is characterized in that: described carrier has the first surface and second that are oppositely arranged, and the first surface of described carrier and second are all formed with described positive active material.",
+    "22. batteries according to claim 14, is characterized in that: described positive active material is formed on the carrier by slurry.",
+    "23., according to the battery in claim 1-13 described in any one, is characterized in that: described positive active material has spinel structure, layer structure or olivine structural.",
+    "24., according to the battery in claim 1-13 described in any one, is characterized in that: described conducting film comprises thermoplastic polymer.",
+    "25., according to the battery in claim 1-13 described in any one, is characterized in that: described conducting film is attached on described plus plate current-collecting body by hot pressing compound, the mode that vacuumizes or spray.",
+    "26., according to the battery in claim 1-13 described in any one, is characterized in that: described positive plate is attached on described composite current collector by hot pressing compound or bonding mode.",
+    "27. according to the battery in claim 1-13 described in any one, it is characterized in that: the material of described plus plate current-collecting body is selected from the one in vitreous carbon, graphite foil, graphite flake, carbon cloth, carbon felt, carbon fiber, or Al, Fe, Cu, Pb, Ti, Cr, Mo, Co, Ag or the one in the above-mentioned metal of Passivation Treatment, or stainless steel, carbon steel, Al alloy, Ni alloy, Ti alloy, Cu alloy, Co alloy, Ti-Pt alloy, Pt-Rh alloy or the one in the above-mentioned alloy of Passivation Treatment.",
+    "28., according to the battery in claim 1-13 described in any one, is characterized in that: described active ion comprises metal ion, and metal is selected from least one in Zn, Fe, Cr, Cu, Mn, Ni, Sn.",
+    "29., according to the battery in claim 1-13 described in any one, is characterized in that: described active ion is present in described aqueous electrolyte with at least one form in hydrochloride, sulfate, acetate, nitrate, formates or alkylsulfonate.",
+    "30., according to the battery in claim 29 described in any one, is characterized in that: described alkylsulfonate is metilsulfate.",
+    "31., according to the battery in claim 1-13 described in any one, is characterized in that: described aqueous electrolyte also comprise with described positive active material can reversible deviate from-the corresponding ion of embedded ion.",
+    "32., according to the battery in claim 1-13 described in any one, is characterized in that: described battery also comprises barrier film, and described barrier film keeps described aqueous electrolyte.",
+    "33. 1 kinds of battery pack, comprise several as the battery in claim 1-32 as described in any one.",
+    "34. 1 kinds of uninterrupted power supplys, comprise as the battery in claim 1-32 as described in any one.",
+    "35. 1 kinds of vehicles, comprise if the battery in claim 1-32 as described in any one is as motor driven power supply."
+  ],
+  "priority_applications": [
+    {
+      "application_number": "CN201310346594.7A",
+      "representative_publication": "CN104253283A",
+      "primary_language": "en",
+      "priority_date": "2013-06-28",
+      "filing_date": "2013-08-09",
+      "title": "Battery"
+    },
+    {
+      "application_number": "EP14816857.8A",
+      "representative_publication": "EP3016199B1",
+      "primary_language": "en",
+      "priority_date": "2013-06-28",
+      "filing_date": "2014-06-27",
+      "title": "Electrolytic solution and battery"
+    },
+    {
+      "application_number": "EP18207997.0A",
+      "representative_publication": "EP3486992B1",
+      "primary_language": "en",
+      "priority_date": "2013-06-28",
+      "filing_date": "2014-06-27",
+      "title": "Battery"
+    },
+    {
+      "application_number": "PCT/CN2014/081029",
+      "representative_publication": "WO2014206352A1",
+      "primary_language": "en",
+      "priority_date": "2013-06-28",
+      "filing_date": "2014-06-27",
+      "title": "Electrolytic solution and battery"
+    },
+    {
+      "application_number": "EP20191208.6A",
+      "representative_publication": "EP3758126A1",
+      "primary_language": "en",
+      "priority_date": "2013-06-28",
+      "filing_date": "2014-06-27",
+      "title": "Battery"
+    },
+    {
+      "application_number": "US14/980,257",
+      "representative_publication": "US9812738B2",
+      "primary_language": "en",
+      "priority_date": "2013-06-28",
+      "filing_date": "2015-12-28",
+      "title": "Battery"
+    },
+    {
+      "application_number": "US15/783,460",
+      "representative_publication": "US10418666B2",
+      "primary_language": "en",
+      "priority_date": "2013-06-28",
+      "filing_date": "2017-10-13",
+      "title": "Battery"
+    },
+    {
+      "application_number": "US16/534,555",
+      "representative_publication": "US10854928B2",
+      "primary_language": "en",
+      "priority_date": "2013-06-28",
+      "filing_date": "2019-08-07",
+      "title": "Electrolyte and battery"
+    }
+  ],
+  "applications_claiming_priority": [
+    {
+      "application_number": "CN201310269723",
+      "filing_date": "2013-06-28"
+    },
+    {
+      "application_number": "CN201310269723.7",
+      "filing_date": "2013-06-28"
+    },
+    {
+      "application_number": "CN201310268836",
+      "filing_date": "2013-06-28"
+    },
+    {
+      "application_number": "CN201310268836.5",
+      "filing_date": "2013-06-28"
+    },
+    {
+      "application_number": "CN201310296251",
+      "filing_date": "2013-07-15"
+    },
+    {
+      "application_number": "CN201310296251.4",
+      "filing_date": "2013-07-15"
+    },
+    {
+      "application_number": "CN201310346594.7A",
+      "representative_publication": "CN104253283A",
+      "primary_language": "en",
+      "priority_date": "2013-06-28",
+      "filing_date": "2013-08-09",
+      "title": "Battery"
+    }
+  ],
+  "family_id": "52187975",
+  "patent_citations": {
+    "original": [
+      {
+        "publication_number": "CN1419307A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2002-12-10",
+        "publication_date": "2003-05-21",
+        "assignee_original": "\u5929\u6d25\u5927\u5b66",
+        "title": "Multi-layer double-electrode monomer cel and making method thereof",
+        "patent_id": "patent/CN1419307A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN1419307A%2Fen"
+      },
+      {
+        "publication_number": "CN101208818A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2005-04-26",
+        "publication_date": "2008-06-25",
+        "assignee_original": "\u9c8d\u5c14\u70ed\u5c3c\u7cfb\u7edf\u516c\u53f8",
+        "title": "Nickel zinc battery design",
+        "patent_id": "patent/CN101208818A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN101208818A%2Fen"
+      },
+      {
+        "publication_number": "CN101783416A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2010-01-28",
+        "publication_date": "2010-07-21",
+        "assignee_original": "\u6df1\u5733\u5e02\u521b\u660e\u7535\u6c60\u6280\u672f\u6709\u9650\u516c\u53f8",
+        "title": "Method for manufacturing lithium ion battery",
+        "patent_id": "patent/CN101783416A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN101783416A%2Fen"
+      },
+      {
+        "publication_number": "CN102110839A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-12-29",
+        "publication_date": "2011-06-29",
+        "assignee_original": "\u4e07\u5411\u7535\u52a8\u6c7d\u8f66\u6709\u9650\u516c\u53f8",
+        "title": "Battery",
+        "patent_id": "patent/CN102110839A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN102110839A%2Fen"
+      },
+      {
+        "publication_number": "CN102169999A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-04-02",
+        "publication_date": "2011-08-31",
+        "assignee_original": "\u5357\u660c\u5927\u5b66",
+        "title": "Paper type battery formed by metallic nano-material",
+        "patent_id": "patent/CN102169999A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN102169999A%2Fen"
+      },
+      {
+        "publication_number": "CN202084599U",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2009-12-04",
+        "publication_date": "2011-12-21",
+        "assignee_original": "\u65e5\u4ea7\u81ea\u52a8\u8f66\u682a\u5f0f\u4f1a\u793e",
+        "title": "Lithium-ion secondary battery electrode, lithium-ion secondary battery and battery system",
+        "patent_id": "patent/CN202084599U/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN202084599U%2Fen"
+      },
+      {
+        "publication_number": "WO2012163300A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2011-06-03",
+        "publication_date": "2012-12-06",
+        "assignee_original": "\u82cf\u5dde\u5b9d\u65f6\u5f97\u7535\u52a8\u5de5\u5177\u6709\u9650\u516c\u53f8",
+        "title": "Battery",
+        "patent_id": "patent/WO2012163300A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2012163300A1%2Fen"
+      }
+    ]
+  },
+  "cited_by": {
+    "original": [
+      {
+        "publication_number": "CN105070901A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-07-16",
+        "publication_date": "2015-11-18",
+        "assignee_original": "\u5f20\u5bb6\u6e2f\u667a\u7535\u82b3\u534e\u84c4\u7535\u7814\u7a76\u6240\u6709\u9650\u516c\u53f8",
+        "title": "Method for preparing secondary battery of zinc-lithium-manganese water system",
+        "patent_id": "patent/CN105070901A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN105070901A%2Fen"
+      },
+      {
+        "publication_number": "CN105977058A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-06-14",
+        "publication_date": "2016-09-28",
+        "assignee_original": "\u5c71\u4e1c\u7cbe\u5de5\u7535\u5b50\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Supercapacitor electrode plate and preparation method thereof",
+        "patent_id": "patent/CN105977058A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN105977058A%2Fen"
+      },
+      {
+        "publication_number": "CN106099022A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-07-11",
+        "publication_date": "2016-11-09",
+        "assignee_original": "\u4e0a\u6d77\u7eb3\u6676\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "A kind of high power capacity lightweight carbon back energy storage device",
+        "patent_id": "patent/CN106099022A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN106099022A%2Fen"
+      },
+      {
+        "publication_number": "WO2016202276A1",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-06-18",
+        "publication_date": "2016-12-22",
+        "assignee_original": "\u82cf\u5dde\u5b9d\u65f6\u5f97\u7535\u52a8\u5de5\u5177\u6709\u9650\u516c\u53f8",
+        "title": "Anode material and battery",
+        "patent_id": "patent/WO2016202276A1/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FWO2016202276A1%2Fen"
+      },
+      {
+        "publication_number": "CN106299494A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-08-31",
+        "publication_date": "2017-01-04",
+        "assignee_original": "\u6d59\u6c5f\u8d85\u5a01\u521b\u5143\u5b9e\u4e1a\u6709\u9650\u516c\u53f8",
+        "title": "A kind of water base lithium rechargeable battery",
+        "patent_id": "patent/CN106299494A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN106299494A%2Fen"
+      },
+      {
+        "publication_number": "CN106328950A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2015-06-18",
+        "publication_date": "2017-01-11",
+        "assignee_original": "\u82cf\u5dde\u5b9d\u65f6\u5f97\u7535\u52a8\u5de5\u5177\u6709\u9650\u516c\u53f8",
+        "title": "Positive electrode material and battery",
+        "patent_id": "patent/CN106328950A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN106328950A%2Fen"
+      },
+      {
+        "publication_number": "CN107268025A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-07-21",
+        "publication_date": "2017-10-20",
+        "assignee_original": "\u5218\u79cb\u96f7",
+        "title": "One kind electrolyzes table salt water electrode",
+        "patent_id": "patent/CN107268025A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN107268025A%2Fen"
+      },
+      {
+        "publication_number": "CN107949931A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2016-01-12",
+        "publication_date": "2018-04-20",
+        "assignee_original": "\u682a\u5f0f\u4f1a\u793eLg\u5316\u5b66",
+        "title": "Battery pack for devices minimizing installation space",
+        "patent_id": "patent/CN107949931A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN107949931A%2Fen"
+      },
+      {
+        "publication_number": "CN108110257A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-12-29",
+        "publication_date": "2018-06-01",
+        "assignee_original": "\u66a8\u5357\u5927\u5b66",
+        "title": "A kind of bipolar current collector and the bipolarity solid lithium secondary cell by its assembling",
+        "patent_id": "patent/CN108110257A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN108110257A%2Fen"
+      },
+      {
+        "publication_number": "CN108110332A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-01-05",
+        "publication_date": "2018-06-01",
+        "assignee_original": "\u6cc9\u5dde\u52b2\u946b\u7535\u5b50\u6709\u9650\u516c\u53f8",
+        "title": "A kind of shelf-stable type battery and preparation method thereof",
+        "patent_id": "patent/CN108110332A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN108110332A%2Fen"
+      },
+      {
+        "publication_number": "CN109004287A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-08-09",
+        "publication_date": "2018-12-14",
+        "assignee_original": "\u73e0\u6d77\u5149\u5b87\u7535\u6c60\u6709\u9650\u516c\u53f8",
+        "title": "A kind of preparation method of the lithium ion battery containing PTC effect collector",
+        "patent_id": "patent/CN109004287A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109004287A%2Fen"
+      },
+      {
+        "publication_number": "CN109309191A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-07-26",
+        "publication_date": "2019-02-05",
+        "assignee_original": "\u6210\u90fd\u7279\u9686\u7f8e\u50a8\u80fd\u6280\u672f\u6709\u9650\u516c\u53f8",
+        "title": "A kind of novel long-life energy storage lithium ion battery pole piece and lithium ion battery",
+        "patent_id": "patent/CN109309191A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109309191A%2Fen"
+      },
+      {
+        "publication_number": "CN109390614A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-10-25",
+        "publication_date": "2019-02-26",
+        "assignee_original": "\u4e2d\u76d0\u91d1\u575b\u76d0\u5316\u6709\u9650\u8d23\u4efb\u516c\u53f8",
+        "title": "Symmetric form flow battery, control method and its application based on salt cave",
+        "patent_id": "patent/CN109390614A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109390614A%2Fen"
+      },
+      {
+        "publication_number": "CN109599528A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-11-14",
+        "publication_date": "2019-04-09",
+        "assignee_original": "\u94f6\u9686\u65b0\u80fd\u6e90\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+        "title": "A kind of pole piece coiled strip production method",
+        "patent_id": "patent/CN109599528A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN109599528A%2Fen"
+      },
+      {
+        "publication_number": "CN110352527A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2017-03-17",
+        "publication_date": "2019-10-18",
+        "assignee_original": "\u65ed\u5316\u6210\u682a\u5f0f\u4f1a\u793e",
+        "title": "Non-aqueous electrolyte, non-aqueous secondary battery, battery pack and hybrid power system",
+        "patent_id": "patent/CN110352527A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110352527A%2Fen"
+      },
+      {
+        "publication_number": "CN110690512A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-10-24",
+        "publication_date": "2020-01-14",
+        "assignee_original": "\u90a6\u6cf0\u5b8f\u56fe\uff08\u6df1\u5733\uff09\u79d1\u6280\u6709\u9650\u8d23\u4efb\u516c\u53f8",
+        "title": "Bipolar zinc-ion battery",
+        "patent_id": "patent/CN110690512A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN110690512A%2Fen"
+      },
+      {
+        "publication_number": "CN111129419A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-01-21",
+        "publication_date": "2020-05-08",
+        "assignee_original": "\u745e\u6d77\u6cca(\u9752\u5c9b)\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Battery tab structure, preparation method thereof and water-based battery",
+        "patent_id": "patent/CN111129419A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111129419A%2Fen"
+      },
+      {
+        "publication_number": "CN111193032A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-03-17",
+        "publication_date": "2020-05-22",
+        "assignee_original": "\u7ecd\u5174\u671b\u7af9\u65b0\u80fd\u6e90\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "title": "Current collector of lithium battery",
+        "patent_id": "patent/CN111193032A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111193032A%2Fen"
+      },
+      {
+        "publication_number": "CN111293352A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2018-12-06",
+        "publication_date": "2020-06-16",
+        "assignee_original": "\u4e09\u661f\u7535\u5b50\u682a\u5f0f\u4f1a\u793e",
+        "title": "All-solid-state secondary battery and method of manufacturing all-solid-state secondary battery",
+        "patent_id": "patent/CN111293352A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111293352A%2Fen"
+      },
+      {
+        "publication_number": "CN111653834A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-06-05",
+        "publication_date": "2020-09-11",
+        "assignee_original": "\u6069\u529b\u80fd\u6e90\u79d1\u6280(\u5b89\u5fbd)\u6709\u9650\u516c\u53f8",
+        "title": "Aqueous electrolyte, aqueous metal ion battery, and method for producing same",
+        "patent_id": "patent/CN111653834A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111653834A%2Fen"
+      },
+      {
+        "publication_number": "CN111740141A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2020-05-20",
+        "publication_date": "2020-10-02",
+        "assignee_original": "\u6e56\u5357\u79d1\u9738\u6c7d\u8f66\u52a8\u529b\u7535\u6c60\u6709\u9650\u8d23\u4efb\u516c\u53f8",
+        "title": "Bipolar accumulator",
+        "patent_id": "patent/CN111740141A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111740141A%2Fen"
+      },
+      {
+        "publication_number": "CN111755741A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-03-29",
+        "publication_date": "2020-10-09",
+        "assignee_original": "\u4e09\u661f\u7535\u5b50\u682a\u5f0f\u4f1a\u793e",
+        "title": "All-solid-state lithium secondary battery, its manufacturing method, its use method, and its charging method",
+        "patent_id": "patent/CN111755741A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN111755741A%2Fen"
+      },
+      {
+        "publication_number": "CN112259776A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2019-07-02",
+        "publication_date": "2021-01-22",
+        "assignee_original": "\u90b1\u745e\u5149",
+        "title": "Electricity storage unit, electricity storage module, and battery",
+        "patent_id": "patent/CN112259776A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN112259776A%2Fen"
+      },
+      {
+        "publication_number": "CN112864347A",
+        "primary_language": "en",
+        "examiner_cited": "*",
+        "priority_date": "2021-01-15",
+        "publication_date": "2021-05-28",
+        "assignee_original": "\u6b66\u6c49\u8239\u7528\u7535\u529b\u63a8\u8fdb\u88c5\u7f6e\u7814\u7a76\u6240\uff08\u4e2d\u56fd\u8239\u8236\u91cd\u5de5\u96c6\u56e2\u516c\u53f8\u7b2c\u4e03\u4e00\u4e8c\u7814\u7a76\u6240\uff09",
+        "title": "Conductive framework for positive electrode of zinc-silver oxide battery and manufacturing method thereof",
+        "patent_id": "patent/CN112864347A/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN112864347A%2Fen"
+      },
+      {
+        "publication_number": "US11515567B2",
+        "primary_language": "en",
+        "priority_date": "2017-03-17",
+        "publication_date": "2022-11-29",
+        "assignee_original": "Asahi Kasei Kabushiki Kaisha",
+        "title": "Non-aqueous electrolyte solution, non-aqueous secondary battery, cell pack, and hybrid power system",
+        "patent_id": "patent/US11515567B2/en",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS11515567B2%2Fen"
+      }
+    ]
+  },
+  "similar_documents": [
+    {
+      "is_patent": true,
+      "publication_number": "CN104253283A",
+      "primary_language": "en",
+      "publication_date": "2014-12-31",
+      "title": "Battery",
+      "patent_id": "patent/CN104253283A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN104253283A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "US10854928B2",
+      "primary_language": "en",
+      "publication_date": "2020-12-01",
+      "title": "Electrolyte and battery",
+      "patent_id": "patent/US10854928B2/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FUS10854928B2%2Fen"
+    },
+    {
+      "is_scholar": true,
+      "scholar_id": "142796977506424313",
+      "scholar_authors": "Goodenough et al.",
+      "publication_date": "2014",
+      "title": "A perspective on electrical energy storage",
+      "patent_id": "scholar/142796977506424313",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=scholar%2F142796977506424313"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN107293811B",
+      "primary_language": "en",
+      "publication_date": "2019-11-26",
+      "title": "Battery",
+      "patent_id": "patent/CN107293811B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN107293811B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN105810895A",
+      "primary_language": "en",
+      "publication_date": "2016-07-27",
+      "title": "Positive electrode, and battery containing same",
+      "patent_id": "patent/CN105810895A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN105810895A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN107681115A",
+      "primary_language": "en",
+      "publication_date": "2018-02-09",
+      "title": "A kind of negative plate of lithium slurry battery",
+      "patent_id": "patent/CN107681115A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN107681115A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN105470460A",
+      "primary_language": "en",
+      "publication_date": "2016-04-06",
+      "title": "Negative electrode piece of lithium ion battery and fabrication method of negative electrode piece",
+      "patent_id": "patent/CN105470460A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN105470460A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN102082290A",
+      "primary_language": "en",
+      "publication_date": "2011-06-01",
+      "title": "High-voltage high-energy-density lithium ion battery and manufacturing method thereof",
+      "patent_id": "patent/CN102082290A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN102082290A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN104157827A",
+      "primary_language": "en",
+      "publication_date": "2014-11-19",
+      "title": "Lithium ion battery negative film and preparation method thereof",
+      "patent_id": "patent/CN104157827A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN104157827A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN101630728A",
+      "primary_language": "en",
+      "publication_date": "2010-01-20",
+      "title": "High energy density lithium secondary battery electrode and preparation method thereof",
+      "patent_id": "patent/CN101630728A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN101630728A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN101567469A",
+      "primary_language": "en",
+      "publication_date": "2009-10-28",
+      "title": "Power polymer lithium ion battery and fabricating process thereof",
+      "patent_id": "patent/CN101567469A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN101567469A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN108270005B",
+      "primary_language": "en",
+      "publication_date": "2020-06-09",
+      "title": "Lithium iron phosphate composite positive pole piece and preparation method thereof",
+      "patent_id": "patent/CN108270005B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN108270005B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN104347894A",
+      "primary_language": "en",
+      "publication_date": "2015-02-11",
+      "title": "A sedimentary type aqueous lithium ion battery",
+      "patent_id": "patent/CN104347894A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN104347894A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN117637988A",
+      "primary_language": "en",
+      "publication_date": "2024-03-01",
+      "title": "Negative electrode plate of high-energy-density battery, preparation method of negative electrode plate, battery and power utilization device",
+      "patent_id": "patent/CN117637988A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN117637988A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN212571048U",
+      "primary_language": "en",
+      "publication_date": "2021-02-19",
+      "title": "Lithium ion battery",
+      "patent_id": "patent/CN212571048U/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN212571048U%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN217239504U",
+      "primary_language": "en",
+      "publication_date": "2022-08-19",
+      "title": "Lithium-ion battery positive electrode and lithium-ion battery",
+      "patent_id": "patent/CN217239504U/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN217239504U%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN104882629B",
+      "primary_language": "en",
+      "publication_date": "2018-04-06",
+      "title": "Aluminize, the secondary lithium battery of nickel, copper Graphite cloth as collector",
+      "patent_id": "patent/CN104882629B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN104882629B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN118431485A",
+      "primary_language": "en",
+      "publication_date": "2024-08-02",
+      "title": "Composite current collector and preparation method and application thereof",
+      "patent_id": "patent/CN118431485A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN118431485A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN104733774A",
+      "primary_language": "en",
+      "publication_date": "2015-06-24",
+      "title": "Battery",
+      "patent_id": "patent/CN104733774A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN104733774A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN103746146A",
+      "primary_language": "en",
+      "publication_date": "2014-04-23",
+      "title": "Cathode module and lithium battery applying same",
+      "patent_id": "patent/CN103746146A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN103746146A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN105633353A",
+      "primary_language": "en",
+      "publication_date": "2016-06-01",
+      "title": "Preparation method of positive pole piece of high-rate lithium-ion battery",
+      "patent_id": "patent/CN105633353A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN105633353A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN105336956A",
+      "primary_language": "en",
+      "publication_date": "2016-02-17",
+      "title": "Battery",
+      "patent_id": "patent/CN105336956A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN105336956A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN112786950B",
+      "primary_language": "en",
+      "publication_date": "2022-05-20",
+      "title": "Composite solid electrolyte, preparation method thereof and solid battery",
+      "patent_id": "patent/CN112786950B/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN112786950B%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN102956886A",
+      "primary_language": "en",
+      "publication_date": "2013-03-06",
+      "title": "Lithium iron phosphate battery and preparation method thereof",
+      "patent_id": "patent/CN102956886A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN102956886A%2Fen"
+    },
+    {
+      "is_patent": true,
+      "publication_number": "CN108400374A",
+      "primary_language": "en",
+      "publication_date": "2018-08-14",
+      "title": "A kind of high specific energy lithium ion battery",
+      "patent_id": "patent/CN108400374A/en",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_patents_details&patent_id=patent%2FCN108400374A%2Fen"
+    }
+  ],
+  "legal_events": [
+    {
+      "date": "2014-12-31",
+      "code": "C06",
+      "title": "Publication"
+    },
+    {
+      "date": "2014-12-31",
+      "code": "PB01",
+      "title": "Publication"
+    },
+    {
+      "date": "2015-01-21",
+      "code": "C10",
+      "title": "Entry into substantive examination"
+    },
+    {
+      "date": "2015-01-21",
+      "code": "SE01",
+      "title": "Entry into force of request for substantive examination"
+    },
+    {
+      "date": "2018-10-09",
+      "code": "RJ01",
+      "title": "Rejection of invention patent application after publication"
+    },
+    {
+      "date": "2018-10-09",
+      "code": "RJ01",
+      "title": "Rejection of invention patent application after publication",
+      "attributes": [
+        {
+          "label": "Application publication date",
+          "value": "20141231"
+        }
+      ]
+    }
+  ]
+}
