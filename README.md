@@ -1,8 +1,6 @@
 # Patent Innovation Predictor
 
-A powerful agentic AI system for patent trend analysis and future technology prediction using Ollama, OpenSearch, and CrewAI.
-
-[![Product Research AI Agent](https://img.shields.io/badge/Product%20Research%20AI%20Agent-FF0000?logo=youtube&logoColor=white&style=for-the-badge)](https://www.youtube.com/watch?v=uhWXMrpS8Gg&list=PL0x86ZW374m3yeuDQ0iJ7KWRoYo1RqhvF)
+A powerful agentic AI system for patent trend analysis and future technology prediction using Ollama, OpenSearch, Docker installed in Ubuntu wsl and CrewAI.
 
 ## Overview
 
@@ -52,6 +50,7 @@ This system analyzes patent data to identify trends and predict future innovatio
 - [Ollama](https://ollama.com/) for running local LLM models
 - OpenSearch instance running (default: `localhost:9200`)
 - Access to patent data (pre-loaded in OpenSearch)
+- docker
 
 ## Installation
 
